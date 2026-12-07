@@ -1,0 +1,54 @@
+[
+ {
+  "node": "planner",
+  "seconds": 1.4,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the key architectural differences between the Transformer and state-space models?",
+   "How do the Transformer and state-space models compare in terms of computational efficiency?",
+   "What are the typical applications and use cases for each type of model?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 16.3,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 13,
+  "new_urls": [
+   "https://aithinkerlab.com/transformers-vs-state-space-models/",
+   "https://datadaily.news/state-space-models-mamba-transformer-alternatives/",
+   "https://suhasbhairav.com/blog/transformer-models-vs-state-space-models-attention-based-context-modeling-vs-efficient-sequence-processing",
+   "https://neuraldeeplearnacademy.com/state-space-models-vs-transformers-ai-2026/",
+   "https://medium.com/@archybald9/transformers-vs-state-space-models-choosing-the-right-ai-architecture-for-your-next-project-f17e60faf4d0",
+   "https://arxiv.org/html/2601.01237v1",
+   "https://arxiv.org/abs/2601.01237",
+   "https://uplatz.com/blog/the-new-wave-of-sequence-modeling-a-comparative-analysis-of-state-space-models-and-transformers-2/",
+   "https://www.tredence.com/blog/machine-learning-models",
+   "https://www.rudderstack.com/blog/data-models/",
+   "https://blog.intimetec.com/types-of-ai-models-with-use-cases",
+   "https://smartdev.com/ai-model-type/",
+   "https://www.edstellar.com/blog/ai-models-comparison"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 11.2,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 13
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 20.4,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 13
+ }
+]

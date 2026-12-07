@@ -1,0 +1,69 @@
+{
+ "question": "What are the main differences between static-centralised, dynamic-centralised and dynamic-decentralised coordination in multi-agent LLM systems?",
+ "plan": [
+  "What are the key characteristics of static-centralised coordination in multi-agent LLM systems?",
+  "How do dynamic-centralised and dynamic-decentralised coordination approaches differ in terms of scalability and adaptability?",
+  "What are the advantages and disadvantages of each coordination approach in terms of system performance and complexity?"
+ ],
+ "sources": [
+  {
+   "title": "AdPrinciples of Agentic Design - Design Multi-Agent AI Systems",
+   "url": "https://www.bing.com/aclick?ld=e88hKY8-ph-inxArJ0gjBZqjVUCUxIEmp1HecXbJnkXtEenWPyJUWPtBHMTeQsoJb9LxDW6cZYgsIyRwdlpxLJSXoIGr6oz7W3bk9dnV6Vc0MRVrA1m7HJ7snvt_cW2D3lVPjrLsN7GOA3wrdDOzWfcUwf70jSd4dGlyXHCwqQS5tDH-28JpQtf3pCZWBVHE6pKkP0kajlnk0MsDN0ZHzHZ9dnZFc&u=aHR0cHMlM2ElMmYlMmZzb2xhY2UuY29tJTJmbHAlMmZwcmluY2lwbGVzLWFnZW50aWMtZGVzaWduJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX2NhbXBhaWduJTNkaW50ZWdyYXRpb25fcmVpbWFnaW5lZF9hZ2VudGljX2FpX2Z5MjclMjZ1dG1fY29udGVudCUzZGJpbmctc2VhcmNoLXdwLXByaW5jaXBsZXMtb2YtYWdlbnRpYy1kZXNpZ24tYXBhYyUyNnV0bV90ZXJtJTNkbXVsdGklMjUyMGFnZW50JTI1MjBzeXN0ZW0lMjZtc2Nsa2lkJTNkYzRmY2RmY2RjYzg0MTg2OTZmNWViNTIxZWRiOTk3YTQ&rlid=c4fcdfcdcc8418696f5eb521edb997a4",
+   "snippet": "Design agents with clear roles, apply schema discipline, and secure agentic systems. Learn why event-driven architecture outperforms point-to-point for multi-agent AI Content Types, AI System Frameworks, Best Practices, Governance Patterns and more"
+  },
+  {
+   "title": "Centralized vs Decentralized Agent Coordination: How Orchestration ...",
+   "url": "https://www.arionresearch.com/blog/gynk4fb1ckxc42ld1iazcyaaqcbkmb",
+   "snippet": "Centralized coordination offers efficiency, visibility, and predictability. Decentralized coordination delivers resilience, adaptability, and emergent behavior. Most enterprises will land somewhere in between, but understanding these poles helps you design the right coordination architecture for your specific needs."
+  },
+  {
+   "title": "AMR Decentralized vs Centralized Coordination: Scalability",
+   "url": "https://eureka.patsnap.com/report-research-on-amr-decentralized-vs-centralized-coordination-scalability",
+   "snippet": "The primary objective of this research is to systematically evaluate how centralized and decentralized coordination architectures scale with increasing fleet sizes and operational complexity. This investigation aims to identify critical performance thresholds, quantify trade-offs between architectural approaches, and establish guidelines for selecting appropriate coordination strategies based ..."
+  },
+  {
+   "title": "PDF Centralized Vs. Decentralized Coordination: Two Application Case Studies",
+   "url": "https://link.springer.com/content/pdf/10.1007/1-4020-7868-4_4.pdf",
+   "snippet": "Abstract This paper examines two approaches to multi-agent coordination. One approach is primarily decentralized, but has some centralized aspects, the other is pri-marily centralized, but has some decentralized aspects. The approaches are de-scribed within the context of the applications that motivated them and are com-pared and contrasted in terms of application coordination requirements and ..."
+  },
+  {
+   "title": "Centralized VS. Decentralized Coordination: Two Application Case ...",
+   "url": "https://link.springer.com/chapter/10.1007/1-4020-7868-4_4",
+   "snippet": "This paper examines two approaches to multi-agent coordination. One approach is primarily decentralized, but has some centralized aspects, the other is primarily centralized, but has some decentralized aspects. The approaches are described within the context of the applications that motivated them and are compared and contrasted in terms of application coordination requirements and other ..."
+  },
+  {
+   "title": "Comparative study of orchestrated, centralised and decentralised ...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1319157818301940",
+   "snippet": "The results show that the orchestrated approach has respective advantages over both the centralised and decentralised approaches in terms of communication overload, task execution time and communication bandwidth and performances' consistency."
+  },
+  {
+   "title": "Architecture Styles in Distributed Systems - GeeksforGeeks",
+   "url": "https://www.geeksforgeeks.org/computer-networks/architecture-styles-in-distributed-systems/",
+   "snippet": "Jan 8, 2026 \u00b7 Performance Overhead: Each layer introduces additional overhead due to data passing and processing between layers. Complexity: Managing interactions between layers and ensuring proper integration can be complex, particularly in large-scale systems."
+  },
+  {
+   "title": "The Three Dimensions of System Design: Coordination Models",
+   "url": "https://buildsimple.substack.com/p/the-three-dimensions-of-system-design-370",
+   "snippet": "Nov 4, 2024 \u00b7 Orchestration provides better visibility and control but can become a bottleneck. Choreography offers better scalability but can make it harder to understand and debug the system as a whole. Choosing between orchestration and choreography is about finding the right balance for your specific context."
+  },
+  {
+   "title": "On the use of coordination strategies in complex engineered...",
+   "url": "https://www.cambridge.org/core/journals/design-science/article/on-the-use-of-coordination-strategies-in-complex-engineered-system-design-projects/12133CFC8D0349316EF044E19A856F2C",
+   "snippet": "While coordination in the literature typically refers to system- or organization-level coordination, we find that both system-level coordination rules followed by individuals and coordination driven by behaviours or actions are required in order to coordinate complex tasks."
+  },
+  {
+   "title": "Comparing Three Approaches to Large-Scale Coordination",
+   "url": "https://www.cs.cmu.edu/~pscerri/papers/SMVBook05.pdf",
+   "snippet": "ical complexity of coordinating a large group of robots. In this chapter, we look at three successful approaches to coordination to f. nd commonalities and differences in the techniques used. The aim is to identify ideas that gen-eralize across approaches as well as issue."
+  },
+  {
+   "title": "Coordination Approaches and Systems \u2013 Part I: A Strategic...",
+   "url": "https://pureportal.strath.ac.uk/files-asset/79858191/strathprints006391.pdf",
+   "snippet": "Three types of coordination technology were reviewed; process management, conflict management, and rationale capture and the advantages and disadvantages of each type of method were highlighted."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 0,
+ "final_report": "# Research report: What are the main differences between static-centralised, dynamic-centralised and dynamic-decentralised coordination in multi-agent LLM systems?\n\n## Summary\nCentralized coordination offers efficiency, visibility, and predictability [1]. Dynamic-decentralised coordination delivers resilience, adaptability, and emergent behavior [1]. The orchestrated approach has respective advantages over both the centralised and decentralised approaches [2].\n\n## Findings\n\n### What are the key characteristics of static-centralised coordination in multi-agent LLM systems?\n- Centralized coordination offers efficiency, visibility, and predictability. [1]\n\n### How do dynamic-centralised and dynamic-decentralised coordination approaches differ in terms of scalability and adaptability?\n- Dynamic-decentralised coordination delivers resilience, adaptability, and emergent behavior. [1]\n\n### What are the advantages and disadvantages of each coordination approach in terms of system performance and complexity?\n- Decentralized coordination delivers resilience, adaptability, and emergent behavior. [1]\n- The orchestrated approach has respective advantages over both the centralised and decentralised approaches in terms of communication overload, task execution time and communication bandwidth and performances' consistency. [2]\n\n## References\n[1] Centralized vs Decentralized Agent Coordination: How Orchestration ... - https://www.arionresearch.com/blog/gynk4fb1ckxc42ld1iazcyaaqcbkmb\n[2] Comparative study of orchestrated, centralised and decentralised ... - https://www.sciencedirect.com/science/article/pii/S1319157818301940"
+}

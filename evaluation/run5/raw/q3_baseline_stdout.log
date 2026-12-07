@@ -1,0 +1,5 @@
+[search] first run, 1 query(s) from the plan
+[search] searching: How does the Model Context Protocol (MCP) work and what problems does it solve for LLM tool use? -site:reddit.com -site:quora.com
+[search] search failed (DDGSException: No results found.)
+[search] searching: How does the Model Context Protocol (MCP) work and what problems does it solve for LLM tool use?
+[search] 5 source(s) in total (5 new)

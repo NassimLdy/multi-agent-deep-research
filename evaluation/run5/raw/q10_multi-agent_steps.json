@@ -1,0 +1,56 @@
+[
+ {
+  "node": "planner",
+  "seconds": 2.0,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the current energy consumption estimates for training large language models, and how do they compare to other machine learning tasks?",
+   "What are the most effective techniques for reducing energy consumption during the training process, such as model pruning, knowledge distillation, or quantization?",
+   "How do different hardware architectures, such as GPUs, TPUs, or cloud-based services, impact the energy efficiency of training large language models?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 13.1,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 15,
+  "new_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S1364032125008329",
+   "https://stats.web2ai.eu/ai-model-training-statistics",
+   "https://thefocusdigital.com/posts/environmental-cost-training-llms-2026/",
+   "https://arxiv.org/html/2504.06307",
+   "https://arxiv.org/html/2504.06307v1",
+   "https://www.sciencedirect.com/science/article/pii/S2590005625002796",
+   "https://www.sciencedirect.com/science/article/pii/S2949823626000668",
+   "https://www.researchgate.net/publication/387790479_SUSTAINABLE_MACHINE_LEARNING_REDUCING_ENERGY_CONSUMPTION_IN_MODEL_TRAINING_Background_Sustainable_Machine_Learning_and_Energy_Consumption",
+   "https://arxiv.org/html/2506.01869v1",
+   "https://www.researchgate.net/publication/386451888_Energy-Efficient_Machine_Learning_Strategies_for_Reducing_Computational_Costs_in_AI_Applications",
+   "https://link.springer.com/article/10.1007/s44443-026-00900-6",
+   "https://www.researchgate.net/publication/392908333_Energy-Efficient_Training_and_Inference_in_Large_Language_Models_Optimizing_Computational_and_Energy_Costs",
+   "https://link.springer.com/content/pdf/10.1007/s44443-026-00900-6_reference.pdf",
+   "https://www.researchgate.net/publication/388454770_Powering_Intelligence_The_Future_of_AI_Hardware_for_Training_Inference_and_Innovation",
+   "https://arxiv.org/pdf/1909.06842v6"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 5.0,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 15
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 15.7,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 15
+ }
+]

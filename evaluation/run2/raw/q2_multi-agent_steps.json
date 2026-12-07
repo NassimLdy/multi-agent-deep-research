@@ -1,0 +1,52 @@
+[
+ {
+  "node": "planner",
+  "seconds": 2.1,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the key characteristics of static-centralised coordination in multi-agent LLM systems?",
+   "How do dynamic-centralised and dynamic-decentralised coordination approaches differ in terms of scalability and adaptability?",
+   "What are the advantages and disadvantages of each coordination approach in terms of system performance and complexity?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 18.1,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 11,
+  "new_urls": [
+   "https://www.bing.com/aclick?ld=e88hKY8-ph-inxArJ0gjBZqjVUCUxIEmp1HecXbJnkXtEenWPyJUWPtBHMTeQsoJb9LxDW6cZYgsIyRwdlpxLJSXoIGr6oz7W3bk9dnV6Vc0MRVrA1m7HJ7snvt_cW2D3lVPjrLsN7GOA3wrdDOzWfcUwf70jSd4dGlyXHCwqQS5tDH-28JpQtf3pCZWBVHE6pKkP0kajlnk0MsDN0ZHzHZ9dnZFc&u=aHR0cHMlM2ElMmYlMmZzb2xhY2UuY29tJTJmbHAlMmZwcmluY2lwbGVzLWFnZW50aWMtZGVzaWduJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX2NhbXBhaWduJTNkaW50ZWdyYXRpb25fcmVpbWFnaW5lZF9hZ2VudGljX2FpX2Z5MjclMjZ1dG1fY29udGVudCUzZGJpbmctc2VhcmNoLXdwLXByaW5jaXBsZXMtb2YtYWdlbnRpYy1kZXNpZ24tYXBhYyUyNnV0bV90ZXJtJTNkbXVsdGklMjUyMGFnZW50JTI1MjBzeXN0ZW0lMjZtc2Nsa2lkJTNkYzRmY2RmY2RjYzg0MTg2OTZmNWViNTIxZWRiOTk3YTQ&rlid=c4fcdfcdcc8418696f5eb521edb997a4",
+   "https://www.arionresearch.com/blog/gynk4fb1ckxc42ld1iazcyaaqcbkmb",
+   "https://eureka.patsnap.com/report-research-on-amr-decentralized-vs-centralized-coordination-scalability",
+   "https://link.springer.com/content/pdf/10.1007/1-4020-7868-4_4.pdf",
+   "https://link.springer.com/chapter/10.1007/1-4020-7868-4_4",
+   "https://www.sciencedirect.com/science/article/pii/S1319157818301940",
+   "https://www.geeksforgeeks.org/computer-networks/architecture-styles-in-distributed-systems/",
+   "https://buildsimple.substack.com/p/the-three-dimensions-of-system-design-370",
+   "https://www.cambridge.org/core/journals/design-science/article/on-the-use-of-coordination-strategies-in-complex-engineered-system-design-projects/12133CFC8D0349316EF044E19A856F2C",
+   "https://www.cs.cmu.edu/~pscerri/papers/SMVBook05.pdf",
+   "https://pureportal.strath.ac.uk/files-asset/79858191/strathprints006391.pdf"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 4.1,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 11
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 16.6,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 11
+ }
+]

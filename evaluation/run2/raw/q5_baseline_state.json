@@ -1,0 +1,31 @@
+{
+ "question": "How is memory used in multi-agent LLM systems?",
+ "sources": [
+  {
+   "title": "Memory in LLM-Based Multi-agent Systems: Mechanisms ... - Springer",
+   "url": "https://link.springer.com/chapter/10.1007/978-981-92-1468-6_10",
+   "snippet": "Abstract Memory plays a central role in transforming Large Language Model (LLM)-based agents from reactive predictors into consistent, context-aware collaborators. While LLM-based single-agent memory has been extensively studied, memory in LLM-based Multi-Agent Systems (LLM-MAS) lacks a systematic taxonomy and review."
+  },
+  {
+   "title": "(PDF) Memory in LLM-based Multi-agent Systems ... - ResearchGate",
+   "url": "https://www.researchgate.net/publication/398392208_Memory_in_LLM-based_Multi-agent_Systems_Mechanisms_Challenges_and_Collective_Intelligence",
+   "snippet": "While LLM-based single-agent memory has been extensively studied, memory in LLM-based Multi-Agent Systems (LLM-MAS) lacks a systematic taxonomy and review."
+  },
+  {
+   "title": "Multi-Agent Memory from a Computer Architecture Perspective: Visions ...",
+   "url": "https://www.sigarch.org/multi-agent-memory-from-a-computer-architecture-perspective-visions-and-challenges-ahead/",
+   "snippet": "Large language model (LLM) agents are quickly moving from \"single agent\" to *multi-agent systems*: tool-using agents, planner-orchestrator, debate teams, specialized sub-agents that collaborate to solve tasks. At the same time, the *context* these agents must operate within is becoming more complex: longer histories, multiple modalities, structured traces, and customized environments. This ..."
+  },
+  {
+   "title": "A Survey on the Memory Mechanism of Large Language Model-based Agents",
+   "url": "https://dl.acm.org/doi/full/10.1145/3748302",
+   "snippet": "The exploration of memory mechanisms within LLMs has burgeoned into the dynamic domain of multi-agent systems (MAS), marking significant advancements in the realms of synchronization, communication, and the management of information asymmetry."
+  },
+  {
+   "title": "Building persistent memory for multi-agent AI systems with Amazon S3 ...",
+   "url": "https://aws.amazon.com/blogs/storage/building-persistent-memory-for-multi-agent-ai-systems-with-amazon-s3-vectors/",
+   "snippet": "In this post, we explore why memory engineering is the foundational discipline for production multi-agent systems, show how Amazon S3 Vectors meets the architectural requirements for agent memory, and walk through implementation patterns that help agents coordinate among themselves, avoid redundant work, and improve over time."
+  }
+ ],
+ "body": "Title: The Role of Memory in Multi-Agent Large Language Model (LLM) Systems\n\nAbstract:\nMemory plays a crucial role in transforming LLM-based agents from reactive predictors into consistent, context-aware collaborators [1]. In multi-agent systems, memory is essential for synchronization, communication, and managing information asymmetry [4]. This report provides an overview of the current state of memory mechanisms in LLM-based multi-agent systems.\n\nIntroduction:\nLLM-based agents are transitioning from single-agent to multi-agent systems, requiring more complex context-awareness and collaboration [3]. Memory mechanisms are essential for these systems to operate effectively.\n\nMemory in LLM-MAS:\nWhile single-agent memory has been extensively studied, memory in LLM-based Multi-Agent Systems (LLM-MAS) lacks a systematic taxonomy and review [2]. However, recent advancements have marked significant progress in synchronization, communication, and information management [4].\n\nImplementation:\nTo build persistent memory for multi-agent AI systems, Amazon S3 Vectors can be used to meet the architectural requirements for agent memory [5]. This approach enables agents to coordinate among themselves, avoid redundant work, and improve over time.\n\nConclusion:\nMemory is a critical component of LLM-based multi-agent systems, enabling context-aware collaboration and synchronization. Further research is needed to develop a systematic taxonomy and review of memory mechanisms in LLM-MAS.\n\nReferences:\n\n[1] Memory in LLM-Based Multi-agent Systems: Mechanisms ... - Springer\n[2] (PDF) Memory in LLM-based Multi-agent Systems ... - ResearchGate\n[3] Multi-Agent Memory from a Computer Architecture Perspective: Visions ...\n[4] A Survey on the Memory Mechanism of Large Language Model-based Agents\n[5] Building persistent memory for multi-agent AI systems with Amazon S3 ..."
+}

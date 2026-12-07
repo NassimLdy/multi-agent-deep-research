@@ -1,0 +1,26 @@
+[planner] Generated 3 sub-questions
+[planner] 1. What are the primary memory architectures used in multi-agent LLM systems?
+[planner] 2. How do multi-agent LLM systems manage memory allocation and deallocation?
+[planner] 3. What are the trade-offs between memory usage and performance in multi-agent LLM systems?
+[orchestrator] planner finished in 1.6s
+[search] first run, 3 query(s) from the plan
+[search] searching: What are the primary memory architectures used in multi-agent LLM systems? -site:reddit.com -site:quora.com
+[search] searching: How do multi-agent LLM systems manage memory allocation and deallocation? -site:reddit.com -site:quora.com
+[search] searching: What are the trade-offs between memory usage and performance in multi-agent LLM systems? -site:reddit.com -site:quora.com
+[search] 11 source(s) in total (11 new)
+[orchestrator] search finished in 13.3s
+[verifier] sources: 7 trusted, 3 normal, 0 doubtful
+[verifier] skipped 1 source(s) from blocked sites: www.bing.com
+[verifier] answered by source 2 (trusted): 'What are the primary memory architectures used in multi-agent LLM systems?' (quote: "Current multi-agent frameworks handle shared memory in one of two ways: either all memory is shared (simple but leaks private information) or each agent maintains its own store with no cross-agent access (isolated but prevents knowledge transfer).")
+[verifier] answered by source 2 (trusted): 'How do multi-agent LLM systems manage memory allocation and deallocation?' (quote: "Current multi-agent frameworks handle shared memory in one of two ways: either all memory is shared (simple but leaks private information) or each agent maintains its own store with no cross-agent access (isolated but prevents knowledge transfer).")
+[verifier] answered by source 1 (trusted): 'What are the trade-offs between memory usage and performance in multi-agent LLM systems?' (quote: "This survey provides the first comprehensive review of memory in LLM-MAS, synthesizing research across memory architectures, management and operations, evaluation, and application, while formalizing key definitions and introducing the design space.")
+[verifier] Llama said sources 3 and 9 disagree, but its quotes don't check out, ignoring
+[verifier] ok
+[orchestrator] verifier finished in 7.1s
+[synthesizer] 3 checked fact(s) for: 'What are the primary memory architectures used in multi-agent LLM systems?'
+[synthesizer] dropped, does not answer 'How do multi-agent LLM systems manage memory allocation and deallocation?': "The INteractive Memory Sharing (INMS) framework establishes a shared conversational memory pool."
+[synthesizer] 2 checked fact(s) for: 'How do multi-agent LLM systems manage memory allocation and deallocation?'
+[synthesizer] 3 checked fact(s) for: 'What are the trade-offs between memory usage and performance in multi-agent LLM systems?'
+[synthesizer] summary sentence dropped: "Memory is used in multi-agent LLM systems to enable knowledge transfer between agents, which can be achieved through shared memory or isolated memory, depending on the framework [2]."
+[synthesizer] report written: 8 fact(s), 4 source(s) cited
+[orchestrator] synthesizer finished in 19.6s

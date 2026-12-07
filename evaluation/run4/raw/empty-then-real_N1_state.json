@@ -1,0 +1,64 @@
+{
+ "question": "What are the main differences between static and dynamic orchestration in multi-agent LLM systems?",
+ "plan": [
+  "What are the key characteristics of static orchestration in multi-agent LLM systems?",
+  "How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?",
+  "What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?"
+ ],
+ "sources": [
+  {
+   "title": "[2505.19591] Multi-Agent Collaboration via Evolving Orchestration",
+   "url": "https://arxiv.org/abs/2505.19591",
+   "snippet": "Large language models (LLMs) have achieved remarkable results across diverse downstream tasks, but their monolithic nature restricts scalability and efficiency in complex problem-solving. While recent research explores multi-agent collaboration among LLMs, most approaches rely on static organizational structures that struggle to adapt as task complexity and agent numbers grow, resulting in ..."
+  },
+  {
+   "title": "LLM-Based Multi-Agent Orchestration: A Survey of Frameworks ... - MDPI",
+   "url": "https://www.mdpi.com/1999-5903/18/6/326",
+   "snippet": "The proliferation of large language model (LLM) agents has enabled increasingly complex multi-step automation; however, composing multiple agents into coherent systems introduces significant orchestration challenges that remain poorly documented. This survey examines LLM-based multi-agent orchestration from 2023 through early 2026 (literature cutoff: March 2026), with explicit attention to the ..."
+  },
+  {
+   "title": "AdaptOrch: Task-Adaptive Multi-Agent Orchestration in the Era of LLM ...",
+   "url": "https://arxiv.org/html/2602.16873v1",
+   "snippet": "We present AdaptOrch, a formal framework for task-adaptive multi-agent orchestration that dynamically selects among four canonical topologies (parallel, sequential, hierarchical, and hybrid) based on task dependency graphs and empirically derived domain characteristics."
+  },
+  {
+   "title": "The Systems Architecture of LLM Multi-Agent Systems: Routing, Memory ...",
+   "url": "https://publishingindia.com/archive/ijkbcs/the-systems-architecture-of-llm-multi-agent-systems-routing-memory-and-resource-optimisation",
+   "snippet": "Large Language Model (LLM)-based Multi-Agent Systems (MAS) have attracted significant research attention due to their ability to coordinate specialised agents for complex reasoning tasks. Their deployment within static, sequential multi-agent pipelines introduces communication overhead, KV cache management challenges, and increased token consumption. Recent empirical studies report that ..."
+  },
+  {
+   "title": "LLM-Based Multi-Agent Orchestration: A Survey of Frameworks ...",
+   "url": "https://www.researchgate.net/publication/404583267_LLM-Based_Multi-Agent_Orchestration_A_Survey_of_Frameworks_Communication_Protocols_and_Emerging_Patterns",
+   "snippet": "To offer an overview of this dynamic field, we present this survey to offer an in-depth discussion on the essential aspects and challenges of LLM-based multi-agent (LLM-MA) systems."
+  },
+  {
+   "title": "AdAgentic Orchestration Platform - Integrate AI with Anything",
+   "url": "https://www.bing.com/aclick?ld=e8iCuszXdXvb__dw46mK_EITVUCUz8GdLa7OEUs-BnBsLnu99Nub7-SNH6g6MVCDN-TKlHhsvEm6fxbgT14kRcXle794dp48l9uMZEOMdo5FSSDiEzydiNHJyF-TgHE_lg7xA5HQN9l28WMSS0eg8QhOBImJKWvVgHv959cJQSa24v_HxVzU2QABbXWbWoVpZ3yTfl8A&u=aHR0cHMlM2ElMmYlMmZ3d3cud29ya2F0by5jb20lMmZwbGF0Zm9ybSUyZiUzZm1hdGNodHlwZSUzZHAlMjZkZXZpY2UlM2RjJTI2X2J0JTNkJTI2X2JrJTNkYWklMjUyMG9yY2hlc3RyYXRpb24lMjZfYm0lM2RwJTI2X2JuJTNkbyUyNl9iZyUzZDEyNzY1MzQ4MTI4NzMzOTElMjZtc2Nsa2lkJTNkYzJlY2RiNDAwNTA5MWEzMzQyZTdiMWFjNGQ0YjQxZDklMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2QqV29ya2F0byUyNTIwLSUyNTIwQU5aJTI1MjAtJTI1MjBTZWFyY2glMjUyMC0lMjUyMFBsYXRmb3JtJTI2dXRtX3Rlcm0lM2RhaSUyNTIwb3JjaGVzdHJhdGlvbiUyNnV0bV9jb250ZW50JTNkQUklMjUyME9yY2hlc3RyYXRpb24&rlid=c2ecdb4005091a3342e7b1ac4d4b41d9",
+   "snippet": "The Enterprise Context, Trust & Accuracy Required to Make AI work. Built on the #1 iPaaS. Workato Dynamically Orchestrates Your Workflows To Take Actions In Any App or System. SaaS Integration \u00b7 iPaaS Automation \u00b7 Automation made easy \u00b7 Trusted by Business & IT"
+  },
+  {
+   "title": "AdDrive Workflow Automation - ServiceNow\u00ae AI Orchestration",
+   "url": "https://www.bing.com/aclick?ld=e8f70NPxZgpIv4GjILvKNdwDVUCUxrXtmh45XsEY5f0Ql7_NNjtoWYHI6JHbc4fPMtyiSMJUviHHZe3eFEaeaSGtdEzu2v_EmnICkGrX7mwGL2UeJLdbShJD-sTjKS_9-LiKdeo0CUlvBmIoICOml-LgHQeOW-RlLrijenhFqu_bhYJG8u9ElRr3moP-j_pCLw8ssmKw&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDA3ODEyNDcyNiUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTA5NDc0NzI0MyUyNmRzX2FfY2lkJTNkODExNTMyNDIwNSUyNmRzX2FfY2FpZCUzZDIzOTkzNDg4NDY4JTI2ZHNfYV9hZ2lkJTNkMTk1MjA3OTk5MDIyJTI2ZHNfYV9saWQlM2Rrd2QtMTU0NTIxNzEzNTU2NiUyNiUyNmRzX2VfYWRpZCUzZDgxODQ1MDQ0MTgwMzgzJTI2ZHNfZV90YXJnZXRfaWQlM2Rrd2QtODE4NDUzMDI2ODI3MzElM2Fsb2MtOSUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmd3d3LnNlcnZpY2Vub3cuY29tJTJmYXUlMmZzdGFuZGFyZCUyZnJlc291cmNlLWNlbnRlciUyZnNvbHV0aW9uLWJyaWVmJTJmc2ItYWktb3JjaGVzdHJhdGlvbi5odG1sJTNmY2FtcGlkJTNkMzA3NzIxJTI2Y2lkJTNkcCUzYXBsZmQlM2FkZyUzYW5iJTNhcHJzcCUzYXBociUzYWJpbmdfZW5fcGxhdC1haS1vcmNoZXN0cmF0aW9uJTNhYXBhYyUzYWFueiUyNnNfa3djaWQlM2RBTCExMTY5MiEzISFwISFvISFhaSUyNTIwb3JjaGVzdHJhdGlvbiUyNmRzX2MlM2RCSU5HX0FQQUNfQU5aX0VOX0RFTUFOREdFTl9QTEZEX1BSU1BfTm9uQnJhbmRfUEhSX1BMQVQtQUktT3JjaGVzdHJhdGlvbi1Hby1CaWclMjZjbWNpZCUzZDIzOTkzNDg4NDY4JTI2ZHNfYWclM2RQTEZEX1BMQVRfQUktT3JjaGVzdHJhdGlvbl9Db3JlX0dvLUJpZ19QSFIlMjZjbXBpZCUzZDE5NTIwNzk5OTAyMiUyNmRzX2tpZHMlM2QxNTQ1MjE3MTM1NTY2JTI2Z2NsaWQlM2RjYTIwNTg4Y2NjOWYxZjFkNzdlZDMyNjA4NGRkNjg0YiUyNmdjbHNyYyUzZDNwLmRzJTI2JTI2bXNjbGtpZCUzZGNhMjA1ODhjY2M5ZjFmMWQ3N2VkMzI2MDg0ZGQ2ODRiJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkQklOR19BUEFDX0FOWl9FTl9ERU1BTkRHRU5fUExGRF9QUlNQX05vbkJyYW5kX1BIUl9QTEFULUFJLU9yY2hlc3RyYXRpb24tR28tQmlnJTI2dXRtX3Rlcm0lM2RhaSUyNTIwb3JjaGVzdHJhdGlvbiUyNnV0bV9jb250ZW50JTNkUExGRF9QTEFUX0FJLU9yY2hlc3RyYXRpb25fQ29yZV9Hby1CaWdfUEhS&rlid=ca20588ccc9f1f1d77ed326084dd684b",
+   "snippet": "Manage enterprise operations with end-to-end workflow orchestration at any scale. Deliver faster results through integrated workflows and automation. Services: AI Governance, Increased Productivity, CIO Strategy, AI Implementation"
+  },
+  {
+   "title": "From Static Inference to Dynamic Interaction:",
+   "url": "https://arxiv.org/html/2603.04592v2",
+   "snippet": "Standard Large Language Models (LLMs) are predominantly designed for static inference with pre-defined inputs, which limits their applicability in dynamic, real-time scenarios. To address this gap, the streaming LLM paradigm has emerged."
+  },
+  {
+   "title": "From Static Inference to Dynamic Interaction: A Survey of...",
+   "url": "https://arxiv.org/pdf/2603.04592",
+   "snippet": "Building on this definition, we propose a systematic taxonomy of current streaming LLMs and provide an in-depth discussion of their underlying methodologies across text, speech, and video streaming scenarios."
+  },
+  {
+   "title": "From Static Inference to Dynamic Interaction: A Survey of...",
+   "url": "https://en.papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/",
+   "snippet": "This paper provides the first systematic survey of Streaming Large Language Models (Streaming LLMs)."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 1,
+ "final_report": "# Research report: What are the main differences between static and dynamic orchestration in multi-agent LLM systems?\n\n## Summary\nStatic orchestration in multi-agent LLM systems relies on static organizational structures [1] and introduces communication overhead, KV cache management challenges, and increased token consumption [2]. In contrast, dynamic orchestration approaches can dynamically select among different topologies based on task dependency graphs and domain characteristics [3].\n\n## Findings\n\n### What are the key characteristics of static orchestration in multi-agent LLM systems?\n- Static orchestration in multi-agent LLM systems relies on static organizational structures. [1]\n\n### How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?\n- Static orchestration approaches struggle to adapt as task complexity and agent numbers grow. [1]\n- Dynamic orchestration approaches can dynamically select among different topologies based on task dependency graphs and domain characteristics. [3]\n\n### What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?\n- Static orchestration struggles to adapt as task complexity and agent numbers grow. [1]\n- Dynamic orchestration can select among different topologies based on task dependency graphs and domain characteristics. [3]\n- Static orchestration introduces communication overhead, KV cache management challenges, and increased token consumption. [2]\n\n## References\n[1] [2505.19591] Multi-Agent Collaboration via Evolving Orchestration - https://arxiv.org/abs/2505.19591\n[2] The Systems Architecture of LLM Multi-Agent Systems: Routing, Memory ... - https://publishingindia.com/archive/ijkbcs/the-systems-architecture-of-llm-multi-agent-systems-routing-memory-and-resource-optimisation\n[3] AdaptOrch: Task-Adaptive Multi-Agent Orchestration in the Era of LLM ... - https://arxiv.org/html/2602.16873v1"
+}

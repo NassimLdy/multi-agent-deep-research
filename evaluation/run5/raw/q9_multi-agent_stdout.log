@@ -1,0 +1,31 @@
+[planner] Generated 3 sub-questions
+[planner] 1. What are the key architectural differences between the Transformer and state-space models?
+[planner] 2. How do the Transformer and state-space models compare in terms of computational efficiency?
+[planner] 3. What are the typical applications and use cases for each type of model?
+[orchestrator] planner finished in 1.4s
+[search] first run, 3 query(s) from the plan
+[search] searching: What are the key architectural differences between the Transformer and state-space models? -site:reddit.com -site:quora.com
+[search] searching: How do the Transformer and state-space models compare in terms of computational efficiency? -site:reddit.com -site:quora.com
+[search] searching: What are the typical applications and use cases for each type of model? -site:reddit.com -site:quora.com
+[search] 13 source(s) in total (13 new)
+[orchestrator] search finished in 16.3s
+[verifier] sources: 2 trusted, 10 normal, 1 doubtful
+[verifier] answered by source 2 (trusted): 'What are the key architectural differences between the Transformer and state-space models?' (quote: "State Space Models (SSMs) have emerged as a promising alternative to Transformers for long-context sequence modeling, offering linear O(N) computational complexity compared to the Transformer's quadratic O(N2) scaling.")
+[verifier] answered by source 2 (trusted): 'How do the Transformer and state-space models compare in terms of computational efficiency?' (quote: "State Space Models (SSMs) have emerged as a promising alternative to Transformers for long-context sequence modeling, offering linear O(N) computational complexity compared to the Transformer's quadratic O(N2) scaling.")
+[verifier] answered by source 2 (trusted): 'What are the typical applications and use cases for each type of model?' (quote: "State Space Models (SSMs) have emerged as a promising alternative to Transformers for long-context sequence modeling, offering linear O(N) computational complexity compared to the Transformer's quadratic O(N2) scaling.")
+[verifier] Llama said sources 1 and 3 disagree, but on a second check they agree, ignoring
+[verifier] Llama said sources 2 and 5 disagree, but on a second check they agree, ignoring
+[verifier] Llama said sources 1 and 7 disagree, but on a second check they agree, ignoring
+[verifier] ok
+[orchestrator] verifier finished in 11.2s
+[synthesizer] dropped, does not answer 'What are the key architectural differences between the Transformer and state-space models?': "Transformers compare every new word to every previous word simultaneously using self-attention, creating perfect recall but massive memory bloat."
+[synthesizer] dropped, does not answer 'What are the key architectural differences between the Transformer and state-space models?': "Transformers use attention to selectively focus on relevant parts of the input, enabling rich contextual modeling but with higher computational demands."
+[synthesizer] 1 checked fact(s) for: 'What are the key architectural differences between the Transformer and state-space models?'
+[synthesizer] 1 checked fact(s) for: 'How do the Transformer and state-space models compare in terms of computational efficiency?'
+[synthesizer] dropped, does not answer 'What are the typical applications and use cases for each type of model?': "Transformers use attention to selectively focus on relevant parts of the input, enabling rich contextual modeling but with higher computational demands."
+[synthesizer] dropped, does not answer 'What are the typical applications and use cases for each type of model?': "State Space Models offer linear O(N) computational complexity compared to the Transformer's quadratic O(N2) scaling."
+[synthesizer] dropped, does not answer 'What are the typical applications and use cases for each type of model?': "Transformers struggle with long sequences."
+[synthesizer] 0 checked fact(s) for: 'What are the typical applications and use cases for each type of model?'
+[synthesizer] summary sentence dropped: "The main differences between the Transformer and state-space models such as Mamba for sequence modelling are the computational complexities."
+[synthesizer] report written: 2 fact(s), 2 source(s) cited
+[orchestrator] synthesizer finished in 20.4s

@@ -1,0 +1,31 @@
+{
+ "question": "What are the main differences between static-centralised, dynamic-centralised and dynamic-decentralised coordination in multi-agent LLM systems?",
+ "sources": [
+  {
+   "title": "Centralized vs Decentralized Agent Coordination: How...",
+   "url": "https://www.arionresearch.com/blog/gynk4fb1ckxc42ld1iazcyaaqcbkmb",
+   "snippet": "Nov 7, 2025 \u00b7 Centralized coordination offers efficiency, visibility, and predictability. Decentralized coordination delivers resilience, adaptability, and emergent behavior. Most enterprises will land somewhere in between, but understanding these poles helps you design the right coordination architecture for your specific needs."
+  },
+  {
+   "title": "Dynamic Coordination Strategy Selection for Enterprise...",
+   "url": "https://arxiv.org/pdf/2606.00804",
+   "snippet": "Enterprise multi-agent systems increasingly expose multiple coordination patterns, but deployments often lack evidence for when to use consensus, debate, synthesis, or a simpler single-agent workflow."
+  },
+  {
+   "title": "4[2504.00587] AgentNet: Decentralized Evolutionary Coordination...",
+   "url": "https://arxiv.org/abs/2504.00587",
+   "snippet": "Apr 1, 2025 \u00b7 By minimizing centralized control and data exchange, AgentNet enables fault-tolerant, privacy-preserving collaboration across organizations. Experiments show that AgentNet achieves higher task accuracy than both single-agent and centralized multi-agent baselines."
+  },
+  {
+   "title": "Centralised Control or Decentralised Coordination? Exploring...",
+   "url": "https://medium.com/@geetkal67/centralised-control-or-decentralised-coordination-1a12cd000882",
+   "snippet": "May 12, 2023 \u00b7 Complexity: Decentralised training can be more complex to design and implement than centralised training, as it requires developing algorithms for coordination among agents."
+  },
+  {
+   "title": "Multi-Agent AI Orchestration Guide & 2026 Updates",
+   "url": "https://www.codebridge.tech/articles/mastering-multi-agent-orchestration-coordination-is-the-new-scale-frontier",
+   "snippet": "Feb 24, 2026 \u00b7 Centralized AI hits limits: Single-agent systems struggle with domain overload, governance complexity, and performance bottlenecks in production environments. Coordination drives scalability: Multi-agent orchestration structures specialized agents to collaborate through defined roles, protocols, and shared state management."
+  }
+ ],
+ "body": "Title: Comparison of Static-Centralised, Dynamic-Centralised, and Dynamic-Decentralised Coordination in Multi-Agent LLM Systems\n\nAbstract:\nThis report compares the main differences between static-centralised, dynamic-centralised, and dynamic-decentralised coordination in multi-agent Large Language Model (LLM) systems. Our analysis reveals that centralized coordination offers efficiency, visibility, and predictability, while decentralized coordination delivers resilience, adaptability, and emergent behavior [1]. However, decentralized training can be more complex to design and implement than centralized training [4].\n\nIntroduction:\nMulti-agent LLM systems have gained popularity in recent years due to their ability to collaborate and learn from each other. However, the choice of coordination strategy is crucial in determining the system's performance and scalability.\n\nStatic-Centralised Coordination:\nStatic-centralised coordination involves a centralized controller that makes decisions for the entire system. This approach offers efficiency and visibility but can be limited by the controller's capacity and scalability [5].\n\nDynamic-Centralised Coordination:\nDynamic-centralised coordination involves a centralized controller that adapts to changing conditions and makes decisions in real-time. This approach offers a balance between efficiency and adaptability but can still be limited by the controller's capacity and scalability [5].\n\nDynamic-Decentralised Coordination:\nDynamic-decentralised coordination involves a decentralized system where agents make decisions autonomously and adapt to changing conditions. This approach offers resilience, adaptability, and emergent behavior but can be more complex to design and implement than centralized training [4].\n\nConclusion:\nIn conclusion, the choice of coordination strategy in multi-agent LLM systems depends on the specific requirements of the system. Centralized coordination offers efficiency and visibility, while decentralized coordination delivers resilience, adaptability, and emergent behavior. Dynamic-decentralised coordination offers a balance between these two approaches but requires careful design and implementation.\n\nRecommendations:\nBased on our analysis, we recommend using dynamic-decentralised coordination in multi-agent LLM systems that require high adaptability and resilience. However, centralized coordination may be more suitable for systems with simple tasks and limited scalability requirements.\n\nReferences:\n\n[1] Centralized vs Decentralized Agent Coordination: How...\n[2] Dynamic Coordination Strategy Selection for Enterprise...\n[3] AgentNet: Decentralized Evolutionary Coordination...\n[4] Centralised Control or Decentralised Coordination? Exploring...\n[5] Multi-Agent AI Orchestration Guide & 2026 Updates"
+}

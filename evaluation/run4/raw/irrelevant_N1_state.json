@@ -1,0 +1,104 @@
+{
+ "question": "What are the main differences between static and dynamic orchestration in multi-agent LLM systems?",
+ "plan": [
+  "What are the key characteristics of static orchestration in multi-agent LLM systems?",
+  "How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?",
+  "What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?"
+ ],
+ "sources": [
+  {
+   "title": "Kitchen tips 1",
+   "url": "https://recipes.example.org/tips/1",
+   "snippet": "Fresh pasta needs only flour and eggs; knead the dough for ten minutes and let it rest before rolling."
+  },
+  {
+   "title": "Kitchen tips 2",
+   "url": "https://recipes.example.org/tips/2",
+   "snippet": "A good sourdough loaf depends on a healthy starter, long fermentation and a very hot oven."
+  },
+  {
+   "title": "Kitchen tips 3",
+   "url": "https://recipes.example.org/tips/3",
+   "snippet": "Roast chicken stays juicy when you salt it a day ahead and rest it for fifteen minutes before carving."
+  },
+  {
+   "title": "Kitchen tips 4",
+   "url": "https://recipes.example.org/tips/4",
+   "snippet": "For crispy roast potatoes, parboil them, shake them in the pot to rough up the edges, then roast in hot fat."
+  },
+  {
+   "title": "Kitchen tips 5",
+   "url": "https://recipes.example.org/tips/5",
+   "snippet": "Whisk eggs gently for a fluffy omelette and cook it on medium heat with a little butter."
+  },
+  {
+   "title": "Kitchen tips 6",
+   "url": "https://recipes.example.org/tips/6",
+   "snippet": "To make a classic tomato sauce, simmer ripe tomatoes with garlic, olive oil and fresh basil for twenty minutes."
+  },
+  {
+   "title": "Kitchen tips 7",
+   "url": "https://recipes.example.org/tips/7",
+   "snippet": "Fresh pasta needs only flour and eggs; knead the dough for ten minutes and let it rest before rolling."
+  },
+  {
+   "title": "Kitchen tips 8",
+   "url": "https://recipes.example.org/tips/8",
+   "snippet": "A good sourdough loaf depends on a healthy starter, long fermentation and a very hot oven."
+  },
+  {
+   "title": "Kitchen tips 9",
+   "url": "https://recipes.example.org/tips/9",
+   "snippet": "Roast chicken stays juicy when you salt it a day ahead and rest it for fifteen minutes before carving."
+  },
+  {
+   "title": "Agent Orchestration Patterns: Static vs Dynamic - Agents Squads",
+   "url": "https://agents-squads.com/research/agent-orchestration-patterns/",
+   "snippet": "Jan 11, 2026 \u00b7 Static orchestration means the execution path is fixed before the first agent runs. A user request flows through Lead Agent to Worker A to Worker B to Output, every time, in that order. You get predictability, clean execution traces, and lower token costs."
+  },
+  {
+   "title": "The Orchestration of Multi-Agent Systems: Architectures,...",
+   "url": "https://arxiv.org/html/2601.13671v1",
+   "snippet": "Jan 20, 2026 \u00b7 Collectively, these mechanisms show that reliability in multi-agent systems arises not only from intelligent agents but from the orchestration layer that governs planning, execution, and validation, enabling scalable and policy-compliant performance."
+  },
+  {
+   "title": "The Systems Architecture of LLM Multi-Agent Systems: Routing,...",
+   "url": "https://publishingindia.com/archive/ijkbcs/the-systems-architecture-of-llm-multi-agent-systems-routing-memory-and-resource-optimisation",
+   "snippet": "Jun 16, 2026 \u00b7 We examine routing and orchestration approaches including Directed Acyclic Graph (DAG)-based frameworks, semantic routing methods, graph-based optimisation techniques, and search-driven workflow planners, analysing their decision logic, computational overhead, and infrastructure trade-offs."
+  },
+  {
+   "title": "LLM-Based Multi-Agent Orchestration: A Survey of Frameworks ... -...",
+   "url": "https://www.mdpi.com/1999-5903/18/6/326",
+   "snippet": "Jun 15, 2026 \u00b7 This survey examines LLM-based multi-agent orchestration from 2023 through early 2026 (literature cutoff: March 2026), with explicit attention to the evidence hierarchy used to interpret deployment claims."
+  },
+  {
+   "title": "Patterns for Building a Scalable Multi-Agent SystemLLM-Based Multi-Agent Orchestration: A Survey of Frameworks ... - M\u2026The Orchestration of Multi-Agent Systems: Architectures LLM-Based Multi-Agent Orchestration: A Survey of Frameworks ... - M\u2026LLM-Based Multi-Agent Orchestration: A Survey of Frameworks ... - M\u2026",
+   "url": "https://link.springer.com/article/10.1007/s44336-024-00009-2",
+   "snippet": "Oct 8, 2024 \u00b7 This forms the core of our paper, where we elucidate our work clearly based on the workflow of LLM-based multi-agent systems. In this paper, we conduct a comprehensive and systematic survey of the field of LLM-based multi-agent systems. Apr 5, 2026 \u00b7 Explore proven LLM agent orchestration patterns with real-world examples. Learn sequential, parallel, hierarchical, and event-driven architectures. Nov 7, 2025 \u00b7 Generally, multi-agent systems define a static orchestration workflow. However, in our use case, the relevant agents must be determined at runtime, based on the user\u2019s intent. Our solution design centers on \u201cdynamic agent selection\u201d and orchestration\u2014optimizing both accuracy and performance. Can a large language model orchestrate multiple agents into a coherent system? See further details here. The proliferation of large language model (LLM) agents has enabled increasingly complex multi-step automation; however, composing multiple agents into coherent systems introduces significant orchestration challenges that remain poorly documented. What is agent orchestration? The agent orchestration layer forms the control plane of a multi-agent system, transforming autonomous components into a coherent, goal-directed collective. Without orchestration, even highly capable agents risk duplication of effort, logical inconsistency, or unbounded autonomy that diverges from the system\u2019s objectives. What is LLM-based multi-agent orchestration? The answer, LLM-based multi-agent orchestration, is a paradigm in which specialized agents assume distinct roles, exchange information through structured protocols, and coordinate their actions to solve problems beyond the reach of any single agent [8, 9]. Why do agents fail without a dedicated orchestration layer? Without a dedicated orchestration layer, agents exhibit three canonical failure modes: task duplication (multiple agents independently solving the same subtask), contradictory outputs (agents producing inconsistent artifacts from shared premises), and convergence failure (the system cycles indefinitely without reaching a terminal state)."
+  },
+  {
+   "title": "AdDrive Workflow Automation - ServiceNow\u00ae AI Orchestration",
+   "url": "https://www.bing.com/aclick?ld=e8ccASsuHBaKeNtMrUyhhLZzVUCUxRDOVKqn8B7LN4iV5-lRe_RPcSnIimt-NR57Dz9ienxN3kg0K1baC_04NT606tltRtCPOGTbqiylNnSJUMZooJn3gSmaOYiQ1bPZXwpk8fp9WQn-3iicw8GEBXQizbvIYPiahiiRZ5nuX9eV6rbV5-txEg1wV5FdAw13GQz0gwdnWoJlTWzbx9nHMJfNRi5ec&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDUxMzM2MjIwMCUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTA5NDc0NzIyOCUyNmRzX2FfY2lkJTNkODExNTMyNDIwNSUyNmRzX2FfY2FpZCUzZDIzOTkzNDg4NDY4JTI2ZHNfYV9hZ2lkJTNkMTk4NzM3NzAyNzgwJTI2ZHNfYV9saWQlM2Rrd2QtMjQxMzE2MDc4NDIzMCUyNiUyNmRzX2VfYWRpZCUzZDgwOTUxNjkxMTY2NTc1JTI2ZHNfZV90YXJnZXRfaWQlM2Rrd2QtODA5NTE5OTQzNjMzMjElM2Fsb2MtOSUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmd3d3LnNlcnZpY2Vub3cuY29tJTJmYXUlMmZzdGFuZGFyZCUyZnJlc291cmNlLWNlbnRlciUyZnNvbHV0aW9uLWJyaWVmJTJmc2ItYWktb3JjaGVzdHJhdGlvbi5odG1sJTNmY2FtcGlkJTNkMzA3NzIxJTI2Y2lkJTNkcCUzYXBsZmQlM2FkZyUzYW5iJTNhcHJzcCUzYXBociUzYWJpbmdfZW5fcGxhdC1haS1vcmNoZXN0cmF0aW9uJTNhYXBhYyUzYWFueiUyNnNfa3djaWQlM2RBTCExMTY5MiEzISFwISFvISFvcmNoZXN0cmF0ZSUyNTIwYWklMjUyMGFnZW50cyUyNmRzX2MlM2RCSU5HX0FQQUNfQU5aX0VOX0RFTUFOREdFTl9QTEZEX1BSU1BfTm9uQnJhbmRfUEhSX1BMQVQtQUktT3JjaGVzdHJhdGlvbi1Hby1CaWclMjZjbWNpZCUzZDIzOTkzNDg4NDY4JTI2ZHNfYWclM2RQTEZEX1BMQVRfQUktT3JjaGVzdHJhdGlvbl9BSS1BZ2VudC1PcmNoZXN0cmF0aW9uX0dvLUJpZ19QSFIlMjZjbXBpZCUzZDE5ODczNzcwMjc4MCUyNmRzX2tpZHMlM2QyNDEzMTYwNzg0MjMwJTI2Z2NsaWQlM2QzNDcxNGYzNDc1ZjExMjgxOGFiYzI1ZDgzZDNmZjQ3ZiUyNmdjbHNyYyUzZDNwLmRzJTI2JTI2bXNjbGtpZCUzZDM0NzE0ZjM0NzVmMTEyODE4YWJjMjVkODNkM2ZmNDdmJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkQklOR19BUEFDX0FOWl9FTl9ERU1BTkRHRU5fUExGRF9QUlNQX05vbkJyYW5kX1BIUl9QTEFULUFJLU9yY2hlc3RyYXRpb24tR28tQmlnJTI2dXRtX3Rlcm0lM2RvcmNoZXN0cmF0ZSUyNTIwYWklMjUyMGFnZW50cyUyNnV0bV9jb250ZW50JTNkUExGRF9QTEFUX0FJLU9yY2hlc3RyYXRpb25fQUktQWdlbnQtT3JjaGVzdHJhdGlvbl9Hby1CaWdfUEhS&rlid=34714f3475f112818abc25d83d3ff47f",
+   "snippet": "Manage enterprise operations with end-to-end workflow orchestration at any scale. Deliver faster results through integrated workflows and automation. Agentic AI Platform \u00b7 AI Governance \u00b7 Workflow Automation \u00b7 AI Built for Business"
+  },
+  {
+   "title": "AdTruths About Agentic AI - Download Free E-Book Now",
+   "url": "https://www.bing.com/aclick?ld=e8aB-D8_L3Qs6ExYXlH23wmjVUCUxQpZ_0R3YmPEcFP5Lr9r-d03KWOUsKjQQnRr-twmNcQaZcgPoLnofGkZY7PVK0OPUOg89XQUoKn_4qSWbRcqNjOaIR1kdThFR7YFK64G9l4LsxcHFmokvGoOgHUyFZ32H1pYX-dWQIvMWbKuSax-HenlYngYohuP-APgtKzji9Cwc8CAcpVojQTD6auiJs_Dk&u=aHR0cHMlM2ElMmYlMmZ3d3cuc3BsdW5rLmNvbSUyZmVuX3VzJTJmZm9ybSUyZjUtYmlnLW15dGhzLW9mLWFpLWFuZC1tYWNoaW5lLWxlYXJuaW5nLWRlYnVua2VkLmh0bWwlM2Z1dG1fY2FtcGFpZ24lM2RiaW5nX2FwYWNfZW5fc2VhcmNoX2dlbmVyaWNfb2JzZXJ2YWJpbGl0eV9pdCUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jb250ZW50JTNkVGhpbmdzX3RvX0tub3dfQWJvdXRfQWdlbnRpY19BSSUyNnV0bV90ZXJtJTNkYWdlbnRpYyUyNTIwYWklMjZkZXZpY2UlM2RjJTI2X2J0JTNkNzExOTM2NjEwNjI4MDUlMjZfYm0lM2RwJTI2bXNjbGtpZCUzZDU4NDdjOTJlNjRmNzEzYjZkYzVhYTNjMjJjMzlmMzEx&rlid=5847c92e64f713b6dc5aa3c22c39f311",
+   "snippet": "Learn More Discover the real difference between agentic AI and generative AI. Find out what \"smart AI\" really means for observability and risk detection."
+  },
+  {
+   "title": "Multi-Agent LLM Orchestration Explained - Ema",
+   "url": "https://www.ema.ai/additional-blogs/addition-blogs/multi-agent-llm-orchestration-guide",
+   "snippet": "Feb 23, 2026 \u00b7 This blog explains what multi-agent LLM orchestration truly involves, how production-grade architectures are designed, and what it takes to deploy agentic systems that can run real business processes with confidence."
+  },
+  {
+   "title": "6/04/05-llm-agent-orchestration-patternsLLM Agent Orchestration Patterns: Building Robust Multi-Agent...",
+   "url": "https://odeaworks.com/blog/2026-04-05-llm-agent-orchestration-patterns/",
+   "snippet": "Apr 5, 2026 \u00b7 Explore proven LLM agent orchestration patterns with real-world examples. Learn sequential, parallel, hierarchical, and event-driven architectures."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 1,
+ "final_report": "# Research report: What are the main differences between static and dynamic orchestration in multi-agent LLM systems?\n\n## Summary\nStatic orchestration also provides predictability, clean execution traces, and lower token costs [1].\n\n## Findings\n\n### What are the key characteristics of static orchestration in multi-agent LLM systems?\n- Static orchestration means the execution path is fixed before the first agent runs. [1]\n- A user request flows through Lead Agent to Worker A to Worker B to Output, every time, in that order. [1]\n- Static orchestration provides predictability, clean execution traces, and lower token costs. [1]\n\n### How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?\n- No verified source answers this sub-question.\n\n### What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?\n- Dynamic orchestration allows the relevant agents to be determined at runtime, based on the user\u2019s intent. [2]\n\n## Limitations\n\n- No verified source answered: How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?\n\n## References\n[1] Agent Orchestration Patterns: Static vs Dynamic - Agents Squads - https://agents-squads.com/research/agent-orchestration-patterns/\n[2] Patterns for Building a Scalable Multi-Agent SystemLLM-Based Multi-Agent Orchestration: A Survey of Frameworks ... - M\u2026The Orchestration of Multi-Agent Systems: Architectures LLM-Based Multi-Agent Orchestration: A Survey of Frameworks ... - M\u2026LLM-Based Multi-Agent Orchestration: A Survey of Frameworks ... - M\u2026 - https://link.springer.com/article/10.1007/s44336-024-00009-2"
+}

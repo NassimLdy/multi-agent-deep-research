@@ -1,0 +1,56 @@
+[
+ {
+  "node": "planner",
+  "seconds": 1.2,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the most common types of prompt injection attacks on LLM agents?",
+   "How do different defense mechanisms, such as input filtering and sanitization, impact the performance of LLM agents?",
+   "Can adversarial training or other machine learning techniques be used to improve the robustness of LLM agents against prompt injection?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 24.6,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 15,
+  "new_urls": [
+   "https://www.bing.com/aclick?ld=e8SQR_NcRk6FzXoKO6EbrE4zVUCUzojjqC9Yi2K6JXkypPHe6_xCHN8feyrsw_TeDm8pF2vDiInw57_qzE-zr0-2jg3KhBZZxeDcYJACnjmuB02DBWPOEKNNeTWj2hxsfMGege3ysEi1cecGXLxXcOPHR3u8rFUB7CKuXWI982pwONgFP8zTaP3-Bp9ISbbcd6Qd6dSCjxLTD1QsRxG19bDKOq7rw&u=aHR0cHMlM2ElMmYlMmZ3d3cuc3BsdW5rLmNvbSUyZmVuX3VzJTJmZm9ybSUyZnRvcC01MC1zZWN1cml0eS10aHJlYXRzLmh0bWwlM2Z1dG1fY2FtcGFpZ24lM2RiaW5nX2FwYWNfZW5fc2VhcmNoX2dlbmVyaWNfc2VjdXJpdHklMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY29udGVudCUzZFRvcDUwQ3liZXJzZWN1cml0eTI2X0VCJTI2dXRtX3Rlcm0lM2RjeWJlcnNlY3VyaXR5JTI1MjBhdHRhY2tzJTI2ZGV2aWNlJTNkYyUyNl9idCUzZDcxMTkzNjI1NTM5MDUyJTI2X2JtJTNkcCUyNm1zY2xraWQlM2Q2ODcwYzQ4MWJmMWMxODI4ZDhmMGFlNmRlYzY5NGJmMQ&rlid=6870c481bf1c1828d8f0ae6dec694bf1",
+   "https://www.bing.com/aclick?ld=e8WJpMtYU60ez1XISu6hsdRTVUCUzpQLIDzbOX7gIBXG2Oz_sRRKk8IYMuA9wS0S20T59hvtsoZcDKwrluhKXVcLAN5UHTigk4qi7ZKOfHI0r5_o1YQxvReSDJdj4QOBlY9fGKYAoFeslh8QQ_YXI-WQkm-VsC-MXi3Ucc1ke6sBGCAw5zlV7ptktHkzMLV3-CSjNRnx2Q-2mD6eWZnx2Lsi3UJB0&u=aHR0cHMlM2ElMmYlMmZ3d3cuc2VudGluZWxvbmUuY29tJTJmbHAlMmZyZXF1ZXN0LXByb21wdC1kZW1vJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkcGFpZC1zZWFyY2glMjZ1dG1fY2FtcGFpZ24lM2RhcGotYXUtYWktc2VjdXJpdHklMjZ1dG1fdGVybSUzZGN5YmVyJTI1MjBzZWN1cml0eSUyNTIwYXJ0aWZpY2lhbCUyNTIwaW50ZWxsaWdlbmNlJTI2Y2FtcGFpZ25faWQlM2Q2MDczNjk3OTglMjZhZF9pZCUzZCUyNmhzdGtfY3JlYXRpdmUlM2Q4MzM1NzE4MTAzNTUwNiUyNmhzdGtfY2FtcGFpZ24lM2Q2MDczNjk3OTglMjZoc3RrX25ldHdvcmslM2RiaW5nQWRzJTI2bXNjbGtpZCUzZGQ1ZTFjOGNiZmM4ZDFmZTM0YzY5YTIyN2FmZjg4ODQ5&rlid=d5e1c8cbfc8d1fe34c69a227aff88849",
+   "https://aisecurityandsafety.org/en/guides/prompt-injection/",
+   "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+   "https://dev.to/pockit_tools/llm-prompt-injection-attacks-the-complete-security-guide-for-developers-building-ai-applications-bg9",
+   "https://www.sciencedirect.com/science/article/pii/S2667345226000015",
+   "https://inferensys.com/differences/ai-driven-cybersecurity-operations-soc/adversarial-ml-defense-toolkits/input-sanitization-vs-output-filtering",
+   "https://www.sciencedirect.com/science/article/pii/S0893608025012699",
+   "https://link.springer.com/article/10.1007/s11416-026-00622-3",
+   "https://link.springer.com/chapter/10.1007/978-3-032-32636-2_39",
+   "https://arxiv.org/html/2511.04316v1",
+   "https://link.springer.com/article/10.1007/s10462-026-11558-x",
+   "https://www.sciencedirect.com/org/science/article/pii/S1546221826001384",
+   "https://arxiv.org/html/2505.00976",
+   "https://dl.acm.org/doi/full/10.1145/3803628.3807972"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 8.8,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 15
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 17.9,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 15
+ }
+]

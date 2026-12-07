@@ -1,0 +1,5 @@
+question,system,time_s,retries,facts,sources
+Q1,multi-agent,51.3,0,0,0
+Q1,baseline,23.6,,,0
+Q2,multi-agent,39.9,0,2,1
+Q2,baseline,8.5,,,5

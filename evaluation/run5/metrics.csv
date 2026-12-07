@@ -1,0 +1,21 @@
+question,system,time_s,retries,facts,sources,cite_exact,cite_any,judge_acc,judge_n,coverage,retry_new_sources,retry_new_avg,uncited_sentences,planner_calls,planner_invalid,planner_fallback,unreadable_replies,call_errors,total_calls
+Q1,multi-agent,98.3,1,4,3,1.0,1.0,1.0,4,1.0,12(2 cited),12.0,,1,0,0,0,0,20
+Q1,baseline,8.0,,,5,,,0.5,6,,,,9,,,,0,0,1
+Q10,multi-agent,35.7,0,6,6,0.8333333333333334,0.8333333333333334,0.6666666666666666,6,1.0,no retry,,,1,0,0,0,0,16
+Q10,baseline,8.3,,,4,,,0.5,8,,,,9,,,,0,0,1
+Q2,multi-agent,58.4,0,6,4,1.0,1.0,1.0,6,1.0,no retry,,,1,0,0,0,0,17
+Q2,baseline,9.3,,,5,,,0.0,6,,,,9,,,,0,0,1
+Q3,multi-agent,50.9,0,6,3,1.0,1.0,1.0,6,1.0,no retry,,,1,0,0,0,0,21
+Q3,baseline,17.0,,,5,,,0.7692307692307693,13,,,,4,,,,0,0,1
+Q4,multi-agent,35.6,0,5,4,1.0,1.0,0.8,5,1.0,no retry,,,1,0,0,0,0,16
+Q4,baseline,16.8,,,3,,,0.5,6,,,,11,,,,0,0,1
+Q5,multi-agent,51.4,0,4,4,1.0,1.0,0.5,4,1.0,no retry,,,1,0,0,0,0,18
+Q5,baseline,9.3,,,5,,,0.3,10,,,,7,,,,0,0,1
+Q6,multi-agent,52.5,0,8,6,0.875,1.0,0.625,8,1.0,no retry,,,1,0,0,0,0,18
+Q6,baseline,8.3,,,4,,,0.25,8,,,,6,,,,0,0,1
+Q7,multi-agent,54.6,0,4,3,1.0,1.0,1.0,4,0.6666666666666666,no retry,,,1,0,0,0,0,19
+Q7,baseline,6.1,,,5,,,0.5454545454545454,11,,,,7,,,,0,0,1
+Q8,multi-agent,48.3,0,8,6,1.0,1.0,0.875,8,1.0,no retry,,,1,0,0,0,0,17
+Q8,baseline,11.0,,,5,,,0.3,10,,,,14,,,,0,0,1
+Q9,multi-agent,49.2,0,2,2,1.0,1.0,1.0,2,0.6666666666666666,no retry,,,1,0,0,0,0,19
+Q9,baseline,9.1,,,5,,,0.7777777777777778,9,,,,7,,,,0,0,1

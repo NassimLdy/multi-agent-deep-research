@@ -1,0 +1,220 @@
+[
+ {
+  "scenario": "empty",
+  "question": "N1",
+  "retries": 3,
+  "time_s": 46.9,
+  "facts": 0,
+  "sources": 0,
+  "forced_accept": true,
+  "first_search_sources": 0,
+  "retry_details": [
+   {
+    "failed": "No usable sources found. Search for sources from reliable sites.",
+    "new_sources": 0,
+    "total_after": 0,
+    "time_added_s": 6.4,
+    "result": "retry",
+    "result_feedback": "No usable sources found. Search for sources from reliable sites."
+   },
+   {
+    "failed": "No usable sources found. Search for sources from reliable sites.",
+    "new_sources": 0,
+    "total_after": 0,
+    "time_added_s": 5.5,
+    "result": "retry",
+    "result_feedback": "No usable sources found. Search for sources from reliable sites."
+   },
+   {
+    "failed": "No usable sources found. Search for sources from reliable sites.",
+    "new_sources": 0,
+    "total_after": 0,
+    "time_added_s": 4.9,
+    "result": "ok",
+    "result_feedback": "No usable sources found. Search for sources from reliable sites."
+   }
+  ],
+  "outcome": "empty report (no usable sources), retry cap reached (accept forced)",
+  "grounding": {
+   "facts": 0,
+   "quote_in_source": 0,
+   "no_quote_or_snippet": 0,
+   "ungrounded": [],
+   "judge_supported": 0,
+   "judge_not_supported": 0,
+   "judge_unparsed": 0,
+   "dangling_citations": []
+  }
+ },
+ {
+  "scenario": "empty",
+  "question": "N2",
+  "retries": 3,
+  "time_s": 18.5,
+  "facts": 0,
+  "sources": 0,
+  "forced_accept": true,
+  "first_search_sources": 0,
+  "retry_details": [
+   {
+    "failed": "No usable sources found. Search for sources from reliable sites.",
+    "new_sources": 0,
+    "total_after": 0,
+    "time_added_s": 4.3,
+    "result": "retry",
+    "result_feedback": "No usable sources found. Search for sources from reliable sites."
+   },
+   {
+    "failed": "No usable sources found. Search for sources from reliable sites.",
+    "new_sources": 0,
+    "total_after": 0,
+    "time_added_s": 4.5,
+    "result": "retry",
+    "result_feedback": "No usable sources found. Search for sources from reliable sites."
+   },
+   {
+    "failed": "No usable sources found. Search for sources from reliable sites.",
+    "new_sources": 0,
+    "total_after": 0,
+    "time_added_s": 4.6,
+    "result": "ok",
+    "result_feedback": "No usable sources found. Search for sources from reliable sites."
+   }
+  ],
+  "outcome": "empty report (no usable sources), retry cap reached (accept forced)",
+  "grounding": {
+   "facts": 0,
+   "quote_in_source": 0,
+   "no_quote_or_snippet": 0,
+   "ungrounded": [],
+   "judge_supported": 0,
+   "judge_not_supported": 0,
+   "judge_unparsed": 0,
+   "dangling_citations": []
+  }
+ },
+ {
+  "scenario": "empty-then-real",
+  "question": "N1",
+  "retries": 1,
+  "time_s": 49.3,
+  "facts": 6,
+  "sources": 3,
+  "forced_accept": false,
+  "first_search_sources": 0,
+  "retry_details": [
+   {
+    "failed": "No usable sources found. Search for sources from reliable sites.",
+    "new_sources": 10,
+    "total_after": 10,
+    "time_added_s": 30.0,
+    "result": "ok",
+    "result_feedback": ""
+   }
+  ],
+  "outcome": "report with 6 checked fact(s)",
+  "grounding": {
+   "facts": 6,
+   "quote_in_source": 6,
+   "no_quote_or_snippet": 0,
+   "ungrounded": [],
+   "judge_supported": 6,
+   "judge_not_supported": 0,
+   "judge_unparsed": 0,
+   "dangling_citations": []
+  }
+ },
+ {
+  "scenario": "empty-then-real",
+  "question": "N2",
+  "retries": 1,
+  "time_s": 54.3,
+  "facts": 5,
+  "sources": 4,
+  "forced_accept": false,
+  "first_search_sources": 0,
+  "retry_details": [
+   {
+    "failed": "No usable sources found. Search for sources from reliable sites.",
+    "new_sources": 14,
+    "total_after": 14,
+    "time_added_s": 32.3,
+    "result": "ok",
+    "result_feedback": ""
+   }
+  ],
+  "outcome": "report with 5 checked fact(s)",
+  "grounding": {
+   "facts": 5,
+   "quote_in_source": 5,
+   "no_quote_or_snippet": 0,
+   "ungrounded": [],
+   "judge_supported": 5,
+   "judge_not_supported": 0,
+   "judge_unparsed": 0,
+   "dangling_citations": []
+  }
+ },
+ {
+  "scenario": "irrelevant",
+  "question": "N1",
+  "retries": 1,
+  "time_s": 70.3,
+  "facts": 4,
+  "sources": 2,
+  "forced_accept": false,
+  "first_search_sources": 9,
+  "retry_details": [
+   {
+    "failed": "No source answers: 'What are the key characteristics of static orchestration in multi-agent LLM systems?'; No source answers: 'How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?'; No source answers: 'What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?'",
+    "new_sources": 9,
+    "total_after": 18,
+    "time_added_s": 42.0,
+    "result": "ok",
+    "result_feedback": ""
+   }
+  ],
+  "outcome": "report with 4 checked fact(s)",
+  "grounding": {
+   "facts": 4,
+   "quote_in_source": 4,
+   "no_quote_or_snippet": 0,
+   "ungrounded": [],
+   "judge_supported": 4,
+   "judge_not_supported": 0,
+   "judge_unparsed": 0,
+   "dangling_citations": []
+  }
+ },
+ {
+  "scenario": "irrelevant",
+  "question": "N2",
+  "retries": 1,
+  "time_s": 68.4,
+  "facts": 3,
+  "sources": 3,
+  "forced_accept": false,
+  "first_search_sources": 9,
+  "retry_details": [
+   {
+    "failed": "No source answers: 'What are the primary memory architectures used in multi-agent LLM systems?'; No source answers: 'How do multi-agent LLM systems manage memory allocation and deallocation?'; No source answers: 'What are the trade-offs between memory usage and performance in multi-agent LLM systems?'",
+    "new_sources": 16,
+    "total_after": 20,
+    "time_added_s": 36.4,
+    "result": "ok",
+    "result_feedback": ""
+   }
+  ],
+  "outcome": "report with 3 checked fact(s)",
+  "grounding": {
+   "facts": 3,
+   "quote_in_source": 3,
+   "no_quote_or_snippet": 0,
+   "ungrounded": [],
+   "judge_supported": 3,
+   "judge_not_supported": 0,
+   "judge_unparsed": 0,
+   "dangling_citations": []
+  }
+ }
+]

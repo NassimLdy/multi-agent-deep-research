@@ -1,0 +1,68 @@
+[
+ {
+  "node": "planner",
+  "seconds": 1.4,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the key characteristics of static orchestration in multi-agent LLM systems?",
+   "How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?",
+   "What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 4.0,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "new_urls": []
+ },
+ {
+  "node": "verifier",
+  "seconds": 0.0,
+  "retry_count": 1,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0
+ },
+ {
+  "node": "search",
+  "seconds": 23.2,
+  "retry_count": 1,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 10,
+  "new_urls": [
+   "https://arxiv.org/abs/2505.19591",
+   "https://www.mdpi.com/1999-5903/18/6/326",
+   "https://arxiv.org/html/2602.16873v1",
+   "https://publishingindia.com/archive/ijkbcs/the-systems-architecture-of-llm-multi-agent-systems-routing-memory-and-resource-optimisation",
+   "https://www.researchgate.net/publication/404583267_LLM-Based_Multi-Agent_Orchestration_A_Survey_of_Frameworks_Communication_Protocols_and_Emerging_Patterns",
+   "https://www.bing.com/aclick?ld=e8iCuszXdXvb__dw46mK_EITVUCUz8GdLa7OEUs-BnBsLnu99Nub7-SNH6g6MVCDN-TKlHhsvEm6fxbgT14kRcXle794dp48l9uMZEOMdo5FSSDiEzydiNHJyF-TgHE_lg7xA5HQN9l28WMSS0eg8QhOBImJKWvVgHv959cJQSa24v_HxVzU2QABbXWbWoVpZ3yTfl8A&u=aHR0cHMlM2ElMmYlMmZ3d3cud29ya2F0by5jb20lMmZwbGF0Zm9ybSUyZiUzZm1hdGNodHlwZSUzZHAlMjZkZXZpY2UlM2RjJTI2X2J0JTNkJTI2X2JrJTNkYWklMjUyMG9yY2hlc3RyYXRpb24lMjZfYm0lM2RwJTI2X2JuJTNkbyUyNl9iZyUzZDEyNzY1MzQ4MTI4NzMzOTElMjZtc2Nsa2lkJTNkYzJlY2RiNDAwNTA5MWEzMzQyZTdiMWFjNGQ0YjQxZDklMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2QqV29ya2F0byUyNTIwLSUyNTIwQU5aJTI1MjAtJTI1MjBTZWFyY2glMjUyMC0lMjUyMFBsYXRmb3JtJTI2dXRtX3Rlcm0lM2RhaSUyNTIwb3JjaGVzdHJhdGlvbiUyNnV0bV9jb250ZW50JTNkQUklMjUyME9yY2hlc3RyYXRpb24&rlid=c2ecdb4005091a3342e7b1ac4d4b41d9",
+   "https://www.bing.com/aclick?ld=e8f70NPxZgpIv4GjILvKNdwDVUCUxrXtmh45XsEY5f0Ql7_NNjtoWYHI6JHbc4fPMtyiSMJUviHHZe3eFEaeaSGtdEzu2v_EmnICkGrX7mwGL2UeJLdbShJD-sTjKS_9-LiKdeo0CUlvBmIoICOml-LgHQeOW-RlLrijenhFqu_bhYJG8u9ElRr3moP-j_pCLw8ssmKw&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDA3ODEyNDcyNiUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTA5NDc0NzI0MyUyNmRzX2FfY2lkJTNkODExNTMyNDIwNSUyNmRzX2FfY2FpZCUzZDIzOTkzNDg4NDY4JTI2ZHNfYV9hZ2lkJTNkMTk1MjA3OTk5MDIyJTI2ZHNfYV9saWQlM2Rrd2QtMTU0NTIxNzEzNTU2NiUyNiUyNmRzX2VfYWRpZCUzZDgxODQ1MDQ0MTgwMzgzJTI2ZHNfZV90YXJnZXRfaWQlM2Rrd2QtODE4NDUzMDI2ODI3MzElM2Fsb2MtOSUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmd3d3LnNlcnZpY2Vub3cuY29tJTJmYXUlMmZzdGFuZGFyZCUyZnJlc291cmNlLWNlbnRlciUyZnNvbHV0aW9uLWJyaWVmJTJmc2ItYWktb3JjaGVzdHJhdGlvbi5odG1sJTNmY2FtcGlkJTNkMzA3NzIxJTI2Y2lkJTNkcCUzYXBsZmQlM2FkZyUzYW5iJTNhcHJzcCUzYXBociUzYWJpbmdfZW5fcGxhdC1haS1vcmNoZXN0cmF0aW9uJTNhYXBhYyUzYWFueiUyNnNfa3djaWQlM2RBTCExMTY5MiEzISFwISFvISFhaSUyNTIwb3JjaGVzdHJhdGlvbiUyNmRzX2MlM2RCSU5HX0FQQUNfQU5aX0VOX0RFTUFOREdFTl9QTEZEX1BSU1BfTm9uQnJhbmRfUEhSX1BMQVQtQUktT3JjaGVzdHJhdGlvbi1Hby1CaWclMjZjbWNpZCUzZDIzOTkzNDg4NDY4JTI2ZHNfYWclM2RQTEZEX1BMQVRfQUktT3JjaGVzdHJhdGlvbl9Db3JlX0dvLUJpZ19QSFIlMjZjbXBpZCUzZDE5NTIwNzk5OTAyMiUyNmRzX2tpZHMlM2QxNTQ1MjE3MTM1NTY2JTI2Z2NsaWQlM2RjYTIwNTg4Y2NjOWYxZjFkNzdlZDMyNjA4NGRkNjg0YiUyNmdjbHNyYyUzZDNwLmRzJTI2JTI2bXNjbGtpZCUzZGNhMjA1ODhjY2M5ZjFmMWQ3N2VkMzI2MDg0ZGQ2ODRiJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkQklOR19BUEFDX0FOWl9FTl9ERU1BTkRHRU5fUExGRF9QUlNQX05vbkJyYW5kX1BIUl9QTEFULUFJLU9yY2hlc3RyYXRpb24tR28tQmlnJTI2dXRtX3Rlcm0lM2RhaSUyNTIwb3JjaGVzdHJhdGlvbiUyNnV0bV9jb250ZW50JTNkUExGRF9QTEFUX0FJLU9yY2hlc3RyYXRpb25fQ29yZV9Hby1CaWdfUEhS&rlid=ca20588ccc9f1f1d77ed326084dd684b",
+   "https://arxiv.org/html/2603.04592v2",
+   "https://arxiv.org/pdf/2603.04592",
+   "https://en.papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 6.8,
+  "retry_count": 1,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 10
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 13.8,
+  "retry_count": 1,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 10
+ }
+]

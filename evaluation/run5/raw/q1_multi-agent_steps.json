@@ -1,0 +1,81 @@
+[
+ {
+  "node": "planner",
+  "seconds": 13.9,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the key advantages and disadvantages of using retrieval-augmented generation compared to fine-tuning for adding domain knowledge to LLMs?",
+   "How do the performance and efficiency of LLMs differ when using retrieval-augmented generation versus fine-tuning for domain adaptation?",
+   "What are the implications of using retrieval-augmented generation versus fine-tuning for domain knowledge addition on the interpretability and explainability of LLMs?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 11.5,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 10,
+  "new_urls": [
+   "https://www.geeksforgeeks.org/nlp/rag-vs-fine-tuning-for-enhancing-llm-performance/",
+   "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html",
+   "https://www.ibm.com/think/topics/rag-vs-fine-tuning",
+   "https://machinelearningmastery.com/rag-vs-fine-tuning-for-domain-adaptation-when-to-use-which/",
+   "https://montecarlo.ai/blog-rag-vs-fine-tuning",
+   "https://www.mdpi.com/2504-4990/7/1/15",
+   "https://arxiv.org/html/2403.01432v1",
+   "https://arxiv.org/abs/2401.08406",
+   "https://arxiv.org/pdf/2312.05934",
+   "https://pub.towardsai.net/the-only-two-techniques-you-need-to-master-domain-specific-llm-applications-rag-vs-fine-tuning-f672c55f9370"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 7.1,
+  "retry_count": 1,
+  "verdict": "retry",
+  "feedback": "No source answers: 'What are the key advantages and disadvantages of using retrieval-augmented generation compared to fine-tuning for adding domain knowledge to LLMs?'",
+  "n_sources": 10
+ },
+ {
+  "node": "search",
+  "seconds": 34.2,
+  "retry_count": 1,
+  "verdict": "retry",
+  "feedback": "No source answers: 'What are the key advantages and disadvantages of using retrieval-augmented generation compared to fine-tuning for adding domain knowledge to LLMs?'",
+  "n_sources": 20,
+  "new_urls": [
+   "https://metavert.io/compare/retrieval-augmented-generation-vs-fine-tuning",
+   "https://kairntech.com/blog/articles/retrieval-augmented-generation-vs-fine-tuning-choosing-the-right-approach/",
+   "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss2-pg7609-7624-202603_pdf.pdf",
+   "https://www.researchgate.net/publication/399344432_A_Review_on_Retrieval-Augmented_Generation_Architectures_Research_Challenges_and_Emerging_Frontiers",
+   "https://towardsdatascience.com/the-limitations-and-advantages-of-retrieval-augmented-generation-rag-9ec9b4ae3729/",
+   "https://link.springer.com/article/10.1007/s10462-026-11605-7",
+   "https://arxiv.org/html/2510.09106v1",
+   "https://www.researchgate.net/publication/388722115_Advancing_Retrieval-Augmented_Generation_RAG_Innovations_Challenges_and_the_Future_of_AI_Reasoning",
+   "https://arxiv.org/abs/2403.01432",
+   "https://www.kore.ai/blog/retrieval-augmented-generation-rag-vs-llm-fine-tuning",
+   "https://sudonull.com/fine-tuning-vs-retrieval-augmented-generation-a-guide",
+   "https://www.wickedsmartdata.com/articles/retrieval-augmented-generation-vs-fine-tuning-when-to-use-each-approach-and-why"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 10.7,
+  "retry_count": 1,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 20
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 20.9,
+  "retry_count": 1,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 20
+ }
+]

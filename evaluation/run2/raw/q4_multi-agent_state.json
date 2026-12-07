@@ -1,0 +1,89 @@
+{
+ "question": "What are the main limits of small open LLMs (around 8B parameters) in agentic workflows?",
+ "plan": [
+  "What are the primary limitations of small open LLMs (around 8B parameters) in terms of their ability to understand and respond to complex user requests?",
+  "How do the limitations of small open LLMs impact the efficiency and effectiveness of agentic workflows, such as task automation and decision-making?",
+  "Can small open LLMs be fine-tuned or adapted to overcome their limitations in agentic workflows, and if so, what are the potential benefits and challenges?"
+ ],
+ "sources": [
+  {
+   "title": "6/02/23The 8B Parameter Reality Check: When to Use Small Models and When...",
+   "url": "https://moto-westai.github.io/blog/2026/02/23/8b-parameter-reality-check/",
+   "snippet": "Feb 23, 2026 \u00b7 Small models get stuck in infinite tool-calling loops because they cannot reason about what \u201cdone\u201d actually means. For agents, the minimum viable intelligence in our experience is 30B\u201370B on-premises, or a capable cloud foundation model for anything requiring judgment."
+  },
+  {
+   "title": "The Core Limitations of Small Language Models and How to Overcome...",
+   "url": "https://hoop.dev/blog/the-core-limitations-of-small-language-models-and-how-to-overcome-them",
+   "snippet": "Oct 16, 2025 \u00b7 Small LLMs can be fast, cheap, and easy to deploy, but their lower parameter count often sacrifices reasoning depth and contextual recall. They miss subtle relationships, misinterpret vague instructions, and struggle with multi-step logic."
+  },
+  {
+   "title": "Local LLM Trade-Offs 2026: Privacy vs Speed vs Quality",
+   "url": "https://www.promptquorum.com/local-llms/local-llm-limitations",
+   "snippet": "Aug 27, 2026 \u00b7 Local model limitations overlap with broader LLM constraints \u2014 hallucinations, reasoning failures, and knowledge cutoffs affect all models regardless of deployment. For the complete picture of what LLMs still cannot do reliably, see AI limitations: what LLMs can't do."
+  },
+  {
+   "title": "Complex Reasoning in LLMs: Why do Smaller Models Struggle?",
+   "url": "https://www.analyticsvidhya.com/blog/2024/10/complex-reasoning-in-llms/",
+   "snippet": "Oct 18, 2024 \u00b7 In summary, while smaller LLMs can offer good performance at a lower cost, their brittleness in handling complex, multi-step reasoning tasks limits their practical use, especially in scenarios requiring consistent, reliable performance across various problems."
+  },
+  {
+   "title": "LLM Limitations & Workarounds 2026: 8 Key Constraints",
+   "url": "https://www.promptquorum.com/prompt-engineering/ai-limitations-what-llms-cant-do",
+   "snippet": "Aug 29, 2026 \u00b7 All local LLMs share 8 structural limits: no real-time data, hallucinations, context caps, no memory. Learn workarounds for each constraint and when to use cloud."
+  },
+  {
+   "title": "Balancing Sustainability and Performance: The Role of Small-Scale LLMs ...",
+   "url": "https://arxiv.org/html/2601.19311v2",
+   "snippet": "The integration of large language models (LLMs) into agentic artificial intelligence (AI) systems is rapidly expanding, driven by the demand for intelligent automation, personalized interactions, and AI-driven decision-making. As LLMs become central to multi-agent architectures, concerns about their environmental footprint, particularly during inference, are gaining prominence [Maliakel et al ..."
+  },
+  {
+   "title": "Balancing Sustainability and Performance: the Role of -s Llms in ...",
+   "url": "https://arxiv.org/pdf/2601.19311",
+   "snippet": "1 Introduction The integration of large language models (LLMs) into agentic artificial intelligence (AI) systems is rapidly expanding, driven by the demand for intelligent automation, personalized interactions, and AI-driven decision-making. As LLMs become central to multi-agent architectures, concerns about their environmental footprint, particularly during infer-ence, are gaining prominence ..."
+  },
+  {
+   "title": "Mapping the Efficiency Landscape of Small Language Models",
+   "url": "https://www.ijcai.org/proceedings/2026/627",
+   "snippet": "4.2 RQ2: How have efficiency and task performance evolved across model size and over recent years, and how do they compare to reference LLMs? To answer this research question, we analyze both the temporal evolution of task performance across model sizes and the changes in inference efficiency."
+  },
+  {
+   "title": "SLM Or LLM Agents? The Trade-Offs, The Risks And The Rewards",
+   "url": "https://centricconsulting.com/blog/slm-or-llm-agents-the-trade-offs-the-risks-and-the-rewards/",
+   "snippet": "In fact, Gartner predicts that by 2027, small, task-specific AI models will be used three times more than general-purpose LLMs. The combination of speed, cost-effectiveness and focused capability makes SLMs well-suited for specialized agentic systems, with AI agents designed to perform specific tasks autonomously within defined domains."
+  },
+  {
+   "title": "How Narrow LLMs Are Powering Agentic AI Systems - Forbes",
+   "url": "https://www.forbes.com/councils/forbesbusinesscouncil/2026/03/06/how-narrow-llms-are-powering-agentic-ai-systems/",
+   "snippet": "Just as general-purpose models opened the era of practical AI, narrow, orchestrated models could define the economics and security of autonomous AI systems going forward."
+  },
+  {
+   "title": "Small Language Models for Efficient Agentic Tool Calling:...",
+   "url": "https://arxiv.org/html/2512.15943",
+   "snippet": "Mar 9, 2026 \u00b7 In this paper, we investigate whether SLMs can achieve comparable results to LLMs in agentic tool calling through targeted fine-tuning with practical amounts of human supervision. This question arises from the broader context of generative AI adoption at scale, where the balance between capability and cost has become increasingly critical. Despite significant advances in tool-augmented ..."
+  },
+  {
+   "title": "Fine-tuning small and open LLMs to automate geoscience data...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S259019742500093X",
+   "snippet": "Dec 1, 2025 \u00b7 Results demonstrate that the fine-tuned open-source model achieves performance comparable to proprietary models, extending the applicability of open LLMs to domain-specific agentic workflows in data analysis."
+  },
+  {
+   "title": "Unveiling the Secret Recipe:A Guide For Supervised Fine-Tuning...",
+   "url": "https://arxiv.org/html/2412.13337v1",
+   "snippet": "Finally, they can be hosted on consumer-grade machines, which offer individual developers and organizations full control over their data and fine-tuned models, reducing the risk of data breaches or non-compliance with regulations such as GDPR (2016). Instruction tuning plays a pivotal role in unlocking the potential of small-sized LLMs."
+  },
+  {
+   "title": "How Small Language Models Are Key to Scalable Agentic AI",
+   "url": "https://developer.nvidia.com/blog/how-small-language-models-are-key-to-scalable-agentic-ai/",
+   "snippet": "Aug 29, 2025 \u00b7 The rapid rise of agentic AI has reshaped how enterprises, developers, and entire industries think about automation and digital productivity. From software development workflows to enterprise process\u2026"
+  },
+  {
+   "title": "Distillation with Programmatic Data Curation: Smarter LLMs, 5-30x...",
+   "url": "https://www.tensorzero.com/blog/distillation-programmatic-data-curation-smarter-llms-5-30x-cheaper-inference/",
+   "snippet": "Jul 29, 2025 \u00b7 Data extraction represents an ideal task for fine-tuning, with all model families showing substantial improvements over their zero-shot baselines. Fine-tuned small models can match or exceed the performance of larger zero-shot models at a fraction of the cost, making this approach particularly attractive for production data ..."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 0,
+ "final_report": "# Research report: What are the main limits of small open LLMs (around 8B parameters) in agentic workflows?\n\n## Summary\nThey can also miss subtle relationships, misinterpret vague instructions, and struggle with multi-step logic [1]. However, fine-tuning small and open LLMs can unlock their potential and reduce the risk of data breaches or non-compliance with regulations [2].\n\n## Findings\n\n### What are the primary limitations of small open LLMs (around 8B parameters) in terms of their ability to understand and respond to complex user requests?\n- Small LLMs can get stuck in infinite tool-calling loops because they cannot reason about what 'done' actually means. [3]\n- Small LLMs can miss subtle relationships, misinterpret vague instructions, and struggle with multi-step logic. [1]\n- The brittleness in handling complex, multi-step reasoning tasks limits the practical use of smaller LLMs. [4]\n\n### How do the limitations of small open LLMs impact the efficiency and effectiveness of agentic workflows, such as task automation and decision-making?\n- Small models get stuck in infinite tool-calling loops because they cannot reason about what \u201cdone\u201d actually means. [3]\n- Small LLMs can be fast, cheap, and easy to deploy, but their lower parameter count often sacrifices reasoning depth and contextual recall. [1]\n- For agents, the minimum viable intelligence in our experience is 30B\u201370B on-premises, or a capable cloud foundation model for anything requiring judgment. [3]\n\n### Can small open LLMs be fine-tuned or adapted to overcome their limitations in agentic workflows, and if so, what are the potential benefits and challenges?\n- Small open LLMs can be fine-tuned or adapted to overcome their limitations in agentic workflows. [5]\n- Fine-tuning small and open LLMs can unlock their potential and reduce the risk of data breaches or non-compliance with regulations. [2]\n- Fine-tuning small LLMs can match or exceed the performance of larger zero-shot models at a fraction of the cost. [6]\n\n## References\n[1] The Core Limitations of Small Language Models and How to Overcome... - https://hoop.dev/blog/the-core-limitations-of-small-language-models-and-how-to-overcome-them\n[2] Unveiling the Secret Recipe:A Guide For Supervised Fine-Tuning... - https://arxiv.org/html/2412.13337v1\n[3] 6/02/23The 8B Parameter Reality Check: When to Use Small Models and When... - https://moto-westai.github.io/blog/2026/02/23/8b-parameter-reality-check/\n[4] Complex Reasoning in LLMs: Why do Smaller Models Struggle? - https://www.analyticsvidhya.com/blog/2024/10/complex-reasoning-in-llms/\n[5] Fine-tuning small and open LLMs to automate geoscience data... - https://www.sciencedirect.com/science/article/pii/S259019742500093X\n[6] Distillation with Programmatic Data Curation: Smarter LLMs, 5-30x... - https://www.tensorzero.com/blog/distillation-programmatic-data-curation-smarter-llms-5-30x-cheaper-inference/"
+}

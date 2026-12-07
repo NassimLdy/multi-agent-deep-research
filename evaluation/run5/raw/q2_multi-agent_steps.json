@@ -1,0 +1,51 @@
+[
+ {
+  "node": "planner",
+  "seconds": 1.9,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the scientifically-proven benefits of intermittent fasting for weight loss?",
+   "What are the potential risks and side effects of intermittent fasting, particularly for certain populations (e.g. pregnant women, children, people with certain medical conditions)?",
+   "How does intermittent fasting compare to other weight loss methods, such as calorie restriction or regular exercise, in terms of effectiveness and sustainability?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 27.8,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 10,
+  "new_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6128599/",
+   "https://www.health.harvard.edu/blog/should-you-try-intermittent-fasting-for-weight-loss-202207282790",
+   "https://scienceinsights.org/is-intermittent-fasting-worth-it-what-science-says/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11262566/",
+   "https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/intermittent-fasting/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10098946/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11930668/",
+   "https://www.sciencedirect.com/science/article/pii/S1658361225000186",
+   "https://welltica.com/intermittent-fasting-vs-calorie-restriction-which-actually-works-better/",
+   "https://www.sciencedirect.com/science/article/pii/S0939475324004393"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 7.1,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 10
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 21.6,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 10
+ }
+]

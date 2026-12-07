@@ -1,0 +1,79 @@
+{
+ "question": "What are the main differences between the Transformer and state-space models such as Mamba for sequence modelling?",
+ "plan": [
+  "What are the key architectural differences between the Transformer and state-space models?",
+  "How do the Transformer and state-space models compare in terms of computational efficiency?",
+  "What are the typical applications and use cases for each type of model?"
+ ],
+ "sources": [
+  {
+   "title": "Transformers vs State Space Models: 5 Key Differences",
+   "url": "https://aithinkerlab.com/transformers-vs-state-space-models/",
+   "snippet": "Aug 17, 2026 \u00b7 The fundamental difference between Transformers and State Space Models is how they handle past data. Transformers compare every new word to every previous word simultaneously using self-attention, creating perfect recall but massive memory bloat."
+  },
+  {
+   "title": "State Space Models vs Transformers: A Practical Guide",
+   "url": "https://datadaily.news/state-space-models-mamba-transformer-alternatives/",
+   "snippet": "Mar 2, 2026 \u00b7 A practical breakdown of state space models, Mamba-3, and hybrid architectures \u2014 what works and when to use them over transformers."
+  },
+  {
+   "title": "Transformer Models vs State-Space Models: Attention-Based Context...",
+   "url": "https://suhasbhairav.com/blog/transformer-models-vs-state-space-models-attention-based-context-modeling-vs-efficient-sequence-processing",
+   "snippet": "Jun 11, 2026 \u00b7 What are the key differences between transformer and state-space models for sequence data? Transformers use attention to selectively focus on relevant parts of the input, enabling rich contextual modeling but with higher computational demands."
+  },
+  {
+   "title": "State Space Models vs Transformers: The Architecture Battle...",
+   "url": "https://neuraldeeplearnacademy.com/state-space-models-vs-transformers-ai-2026/",
+   "snippet": "Apr 4, 2026 \u00b7 The architecture debate between State Space Models and Transformers is one of the most technically substantive conversations in AI right now \u2014 and it has real consequences beyond benchmark tables."
+  },
+  {
+   "title": "Transformers vs. State Space Models: Choosing the Right AI ... -...",
+   "url": "https://medium.com/@archybald9/transformers-vs-state-space-models-choosing-the-right-ai-architecture-for-your-next-project-f17e60faf4d0",
+   "snippet": "Aug 25, 2024 \u00b7 Two of the most influential and discussed model architectures today are Transformers and State Space Models (SSMs). This article explores the core concepts behind these models, highlights..."
+  },
+  {
+   "title": "Benchmarking the Computational and Representational Efficiency of State ...",
+   "url": "https://arxiv.org/html/2601.01237v1",
+   "snippet": "The computational efficiency of deep learning architectures for processing long-context sequences has emerged as a critical bottleneck in natural language processing. Transformer-based models [vaswani2017attention], while achieving state-of-the-art performance across diverse tasks, suffer from quadratic complexity in both memory and computation with respect to sequence length. The self ..."
+  },
+  {
+   "title": "Benchmarking the Computational and Representational Efficiency of State ...",
+   "url": "https://arxiv.org/abs/2601.01237",
+   "snippet": "State Space Models (SSMs) have emerged as a promising alternative to Transformers for long-context sequence modeling, offering linear O(N) computational complexity compared to the Transformer's quadratic O(N2) scaling. This paper presents a comprehensive benchmarking study comparing the Mamba SSM against the LLaMA Transformer on long-context sequences, using dyadic therapy sessions as a ..."
+  },
+  {
+   "title": "The New Wave of Sequence Modeling: A Comparative Analysis of State ...",
+   "url": "https://uplatz.com/blog/the-new-wave-of-sequence-modeling-a-comparative-analysis-of-state-space-models-and-transformers-2/",
+   "snippet": "Transformers struggle with long sequences. We compare them to State Space Models like Mamba, analyzing their architecture for efficiency & performance in long-context AI."
+  },
+  {
+   "title": "Machine Learning Models Explained: Types, Examples & Use Cases...",
+   "url": "https://www.tredence.com/blog/machine-learning-models",
+   "snippet": "Sep 15, 2026 \u00b7 Explore all major machine learning model types \u2014 supervised, unsupervised, reinforcement learning, and deep learning \u2014 with real-world examples and business use cases."
+  },
+  {
+   "title": "Data models explained: Types, use cases, and examples",
+   "url": "https://www.rudderstack.com/blog/data-models/",
+   "snippet": "Aug 1, 2026 \u00b7 There are multiple types of data models, including conceptual, logical, physical, relational, dimensional, object-oriented, hierarchical, and document/NoSQL, each suited to different use cases and technical requirements."
+  },
+  {
+   "title": "7 Types of AI Models Explained with Business Use Cases",
+   "url": "https://blog.intimetec.com/types-of-ai-models-with-use-cases",
+   "snippet": "Jun 25, 2026 \u00b7 Learn the 7 main types of AI models and their business use cases. Discover how to choose the right AI model to drive efficiency, insights, and growth."
+  },
+  {
+   "title": "Types of AI Model: How to Choose the Right One (2026)",
+   "url": "https://smartdev.com/ai-model-type/",
+   "snippet": "Jul 29, 2026 \u00b7 Model selection starts from the business decision and available data, not the newest architecture or a benchmark score. Traditional ML often beats deep learning on tabular data or when explainability matters \u2013 deep learning earns its cost mainly on unstructured data."
+  },
+  {
+   "title": "AI Models Comparison: Architecture, Features & Use Cases",
+   "url": "https://www.edstellar.com/blog/ai-models-comparison",
+   "snippet": "May 22, 2026 \u00b7 Explore 2026's AI models landscape. Compare architectures, costs, and use cases. Get an actionable roadmap to power business with AI technology."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 0,
+ "final_report": "# Research report: What are the main differences between the Transformer and state-space models such as Mamba for sequence modelling?\n\n## Summary\nState Space Models have linear O(N) computational complexity, whereas the Transformer has quadratic O(N2) scaling [1]. This quadratic complexity also applies to memory usage with respect to sequence length [2].\n\n## Findings\n\n### What are the key architectural differences between the Transformer and state-space models?\n- State Space Models have linear O(N) computational complexity compared to the Transformer's quadratic O(N2) scaling. [1]\n\n### How do the Transformer and state-space models compare in terms of computational efficiency?\n- Transformers suffer from quadratic complexity in both memory and computation with respect to sequence length. [2]\n\n### What are the typical applications and use cases for each type of model?\n- No verified source answers this sub-question.\n\n## Limitations\n\n- No verified source answered: What are the typical applications and use cases for each type of model?\n\n## References\n[1] Benchmarking the Computational and Representational Efficiency of State ... - https://arxiv.org/abs/2601.01237\n[2] Benchmarking the Computational and Representational Efficiency of State ... - https://arxiv.org/html/2601.01237v1"
+}

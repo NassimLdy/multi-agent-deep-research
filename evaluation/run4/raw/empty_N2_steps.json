@@ -1,0 +1,91 @@
+[
+ {
+  "node": "planner",
+  "seconds": 1.2,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the primary memory architectures used in multi-agent LLM systems?",
+   "How do multi-agent LLM systems manage memory allocation and deallocation?",
+   "What are the trade-offs between memory usage and performance in multi-agent LLM systems?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 4.0,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "new_urls": []
+ },
+ {
+  "node": "verifier",
+  "seconds": 0.0,
+  "retry_count": 1,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0
+ },
+ {
+  "node": "search",
+  "seconds": 4.3,
+  "retry_count": 1,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0,
+  "new_urls": []
+ },
+ {
+  "node": "verifier",
+  "seconds": 0.0,
+  "retry_count": 2,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0
+ },
+ {
+  "node": "search",
+  "seconds": 4.5,
+  "retry_count": 2,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0,
+  "new_urls": []
+ },
+ {
+  "node": "verifier",
+  "seconds": 0.0,
+  "retry_count": 3,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0
+ },
+ {
+  "node": "search",
+  "seconds": 4.6,
+  "retry_count": 3,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0,
+  "new_urls": []
+ },
+ {
+  "node": "verifier",
+  "seconds": 0.0,
+  "retry_count": 3,
+  "verdict": "ok",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 0.0,
+  "retry_count": 3,
+  "verdict": "ok",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0
+ }
+]

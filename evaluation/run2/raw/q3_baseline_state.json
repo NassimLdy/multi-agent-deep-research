@@ -1,0 +1,31 @@
+{
+ "question": "How do multi-agent systems reduce hallucinations in LLM-based research?",
+ "sources": [
+  {
+   "title": "Mitigating reasoning hallucination through Multi-agent...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0957417424025909",
+   "snippet": "Mar 5, 2025 \u00b7 We proposed a Multi-agent Collaborative Filtering (MCF) mechanism, aiming to fully activate the response space while selecting the most accurate solution among various possible options through the adversarial agent. MCF also reduces the probability of hallucinations during the decision-making process through multiple rounds of cross-examination"
+  },
+  {
+   "title": "Mitigating LLM Hallucinations Using a Multi-Agent Framework",
+   "url": "https://www.mdpi.com/2078-2489/16/7/517",
+   "snippet": "Jun 21, 2025 \u00b7 To mitigate these issues, we propose a solution that uses a hybrid combination of rule-based and LLM-based generation techniques. We first generate an initial response from the LLM using a relevant prompt. This response is then passed to a second stage focused on verification and fact-checking."
+  },
+  {
+   "title": "Minimizing(PDF) Minimizing Hallucinations and Communication Costs:...",
+   "url": "https://www.researchgate.net/publication/390290837_Minimizing_Hallucinations_and_Communication_Costs_Adversarial_Debate_and_Voting_Mechanisms_in_LLM-Based_Multi-Agents",
+   "snippet": "Mar 27, 2025 \u00b7 Specifically, the framework employs repetitive inquiries and error logs to mitigate hallucinations within single LLMs, while adversarial debates and voting mechanisms enable..."
+  },
+  {
+   "title": "Ashfaqur-Rahman-20Hallucination Detection and Mitigation in Chatbot: A Multi-Agent...",
+   "url": "https://arxiv.org/abs/2501.13946",
+   "snippet": "Jan 19, 2025 \u00b7 This study investigates how orchestrating multiple specialized Artificial Intelligent Agents can help mitigate such hallucinations, with a focus on systems leveraging Natural Language Processing (NLP) to facilitate seamless agent interactions. Jan 13, 2025 \u00b7 As Large Language Models (LLMs) become integral to Natural Language Processing (NLP) applications, their tendency to generate hallucinations \u2014 outputs misaligned with input data or real-world facts \u2014 presents a significant challenge. To address this gap, this paper proposes a multi-agent framework for hallucination detection and mitigation in chatbot systems, specifically leveraging Llama2 as the foundational model."
+  },
+  {
+   "title": "Controlling Large Language Model Hallucination Based on Agent AI...",
+   "url": "https://www.cambridge.org/engage/coe/article-details/677c7fbafa469535b905cace",
+   "snippet": "Jan 13, 2025 \u00b7 As Large Language Models (LLMs) become integral to Natural Language Processing (NLP) applications, their tendency to generate hallucinations \u2014 outputs misaligned with input data or real-world facts \u2014 presents a significant challenge."
+  }
+ ],
+ "body": "Title: Mitigating Hallucinations in LLM-based Research through Multi-Agent Systems\n\nAbstract:\nLarge Language Models (LLMs) have become increasingly popular in Natural Language Processing (NLP) applications, but their tendency to generate hallucinations poses a significant challenge. Recent studies have proposed various methods to mitigate this issue, with a focus on multi-agent systems. This report summarizes the findings of these studies and highlights the effectiveness of multi-agent systems in reducing hallucinations in LLM-based research.\n\nIntroduction:\nLLMs have been widely adopted in NLP applications, but their tendency to generate hallucinations, or outputs misaligned with input data or real-world facts, presents a significant challenge [5]. Hallucinations can lead to inaccurate or misleading results, compromising the reliability and trustworthiness of LLM-based systems.\n\nMethodology:\nSeveral studies have proposed multi-agent systems as a solution to mitigate hallucinations in LLM-based research. These systems typically involve multiple agents working together to verify and fact-check the output of the LLM [2]. The agents can be specialized in different tasks, such as generation, verification, and fact-checking, and can interact with each other to ensure the accuracy of the output [4].\n\nResults:\nThe studies have shown that multi-agent systems can effectively mitigate hallucinations in LLM-based research. For example, the Multi-agent Collaborative Filtering (MCF) mechanism proposed in [1] reduces the probability of hallucinations during the decision-making process through multiple rounds of cross-examination. Similarly, the hybrid combination of rule-based and LLM-based generation techniques proposed in [2] can mitigate hallucinations by verifying and fact-checking the output of the LLM.\n\nConclusion:\nMulti-agent systems have been shown to be effective in reducing hallucinations in LLM-based research. By leveraging multiple agents working together, these systems can verify and fact-check the output of the LLM, ensuring the accuracy and reliability of the results. As LLMs continue to play a crucial role in NLP applications, the development of multi-agent systems to mitigate hallucinations is essential for maintaining the trustworthiness of these systems.\n\nReferences:\n\n[1] Mitigating reasoning hallucination through Multi-agent...\n[2] Mitigating LLM Hallucinations Using a Multi-Agent Framework\n[3] Minimizing(PDF) Minimizing Hallucinations and Communication Costs:...\n[4] Ashfaqur-Rahman-20Hallucination Detection and Mitigation in Chatbot: A Multi-Agent...\n[5] Controlling Large Language Model Hallucination Based on Agent AI..."
+}

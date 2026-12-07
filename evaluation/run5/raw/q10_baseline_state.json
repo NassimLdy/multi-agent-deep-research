@@ -1,0 +1,31 @@
+{
+ "question": "What are the main strategies used to reduce the energy consumption of training large language models?",
+ "sources": [
+  {
+   "title": "Green AI techniques for reducing energy consumption in AI systems",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590005625002796",
+   "snippet": "Mar 1, 2026 \u00b7 In AI, energy-efficient models can reduce training and inference energy requirements and support deployment on resource-constrained devices such as smartphones and IoT sensors, as demonstrated in Ref. [10]."
+  },
+  {
+   "title": "Energy-Efficient Training and Inference in Large Language Models...",
+   "url": "https://www.researchgate.net/publication/392908333_Energy-Efficient_Training_and_Inference_in_Large_Language_Models_Optimizing_Computational_and_Energy_Costs",
+   "snippet": "Jun 20, 2025 \u00b7 This paper examines several initiatives aimed at reducing the energy and computational costs associated with training and deploying Large Language Models (LLMs). Training sparse,..."
+  },
+  {
+   "title": "Optimizing Large Language Models: Metrics, Energy Efficiency, and...",
+   "url": "https://arxiv.org/html/2504.06307",
+   "snippet": "Apr 11, 2026 \u00b7 We present a case study on sentiment analysis and framework that demonstrate how strategic quantization and local inference techniques can substantially lower the carbon footprints of LLMs without compromising their operational effectiveness."
+  },
+  {
+   "title": "SUSTAINABLE(PDF) SUSTAINABLE MACHINE LEARNING: REDUCING ENERGY CONSUMPTION...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0167739X26001172",
+   "snippet": "Sep 1, 2026 \u00b7 To reduce this energy demand, research has focused on developing more efficient models, using specialized hardware, and designing techniques to decrease the number of processed tokens [9]. 6 days ago \u00b7 In this work, we systematically analyze the energy implications of common inference efficiency optimizations across diverse Natural Language Processing (NLP) and generative Artificial Intelligence (AI) workloads, including conversational AI and code generation. 10 hours ago \u00b7 Recent works highlighting this problem conclude there is an urgent need for methods that reduce the energy needs of NLP and machine learning more broadly. In this article, we investigate techniques that can be used to reduce the energy consumption of common NLP applications. Jan 7, 2025 \u00b7 Case studies on optimizing the training of large language models and convolutional neural networks demonstrate significant reductions in energy usage without compromising performance."
+  },
+  {
+   "title": "Energy Considerations of Large Language Model Inference and...",
+   "url": "https://aclanthology.org/2025.acl-long.1563/",
+   "snippet": "6 days ago \u00b7 In this work, we systematically analyze the energy implications of common inference efficiency optimizations across diverse Natural Language Processing (NLP) and generative Artificial Intelligence (AI) workloads, including conversational AI and code generation."
+  }
+ ],
+ "body": "Title: Strategies for Reducing Energy Consumption in Training Large Language Models\n\nAbstract:\nThe increasing demand for large language models has led to a significant rise in energy consumption during training. To mitigate this issue, researchers have proposed various strategies to reduce energy consumption. This report summarizes the main strategies used to decrease energy consumption in training large language models.\n\nIntroduction:\nLarge language models require substantial computational resources and energy to train, which has become a significant concern due to the growing demand for these models. To address this issue, researchers have focused on developing more efficient models, using specialized hardware, and designing techniques to decrease the number of processed tokens [4].\n\nStrategies for Reducing Energy Consumption:\n\n1. **Sparse Training**: Training sparse models can reduce the energy and computational costs associated with training large language models [2].\n2. **Quantization**: Strategic quantization can lower the carbon footprints of large language models without compromising their operational effectiveness [3].\n3. **Local Inference**: Local inference techniques can substantially reduce the energy consumption of large language models [3].\n4. **Efficient Model Development**: Developing more efficient models can reduce energy consumption during training and deployment [1, 4].\n5. **Specialized Hardware**: Using specialized hardware can also reduce energy consumption during training and inference [1, 4].\n\nConclusion:\nThe energy consumption of training large language models is a significant concern. By implementing strategies such as sparse training, quantization, local inference, efficient model development, and using specialized hardware, researchers can reduce energy consumption and mitigate the environmental impact of large language models.\n\nReferences:\n\n[1] Green AI techniques for reducing energy consumption in AI systems\n[2] Energy-Efficient Training and Inference in Large Language Models...\n[3] Optimizing Large Language Models: Metrics, Energy Efficiency, and...\n[4] SUSTAINABLE(PDF) SUSTAINABLE MACHINE LEARNING: REDUCING ENERGY CONSUMPTION..."
+}

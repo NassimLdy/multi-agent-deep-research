@@ -1,0 +1,84 @@
+{
+ "question": "How does CRISPR-Cas9 gene editing work and what are its main ethical concerns?",
+ "plan": [
+  "What is the mechanism of CRISPR-Cas9 gene editing, including how it locates and edits specific DNA sequences?",
+  "What are the potential benefits of CRISPR-Cas9 gene editing, such as treating genetic diseases or improving crop yields?",
+  "What are the main ethical concerns surrounding CRISPR-Cas9 gene editing, including issues related to germline editing, off-target effects, and unequal access to the technology?"
+ ],
+ "sources": [
+  {
+   "title": "AdGene Editing BioTools - Gene editing - Cell Line Developement",
+   "url": "https://www.bing.com/aclick?ld=e8OvD2eIm_P6VxEXr4YHrBrzVUCUwF3Er6StDD0BmbUWE60DkCz90aKcvcZMYXS2Z0vlQD4bgBEmkJ-hJATg5cVijIZwVT7_xzPYec9SCKCvTqehZaQAe9KajmadnoCrxcIwLaZd7xuj6Z6b53xq_g2Wd_dT2Z_VHYL8b_4bl2I2d5CODvYFQ0LyIA4wDizYX2UPudL-hbPp-BYy2TYdsG7YqOIKo&u=aHR0cHMlM2ElMmYlMmZ3d3cuY3l0ZW5hLmNvbSUyZnJlc291cmNlLWh1YiUyZmJsb2clMmZnZW5lLWVkaXRpbmctaW4tY2VsbC1saW5lLWRldmVsb3BtZW50LWN1dHRpbmctZWRnZS1hcHByb2FjaGVzJTJmJTNmZ2NsaWQlM2QlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RwcGMlMjZ1dG1fY2FtcGFpZ24lM2QwMlNDRCUyNnV0bV9jb250ZW50JTNkJTI2dXRtX3Rlcm0lM2RHZW5lJTI1MjBlZGl0aW5nJTI2aHNhX2NhbSUzZDIxNDgyODIxMzY0JTI2aHNhX2dycCUzZDExNzg2Nzg3MDE2MjU1NzQlMjZoc2FfYWQlM2QlMjZoc2FfbmV0JTNkYWR3b3JkcyUyNmhzYV90Z3QlM2Rrd2QtNzM2NjgwMTU5MjY2MDMlM2Fsb2MtOSUyNmhzYV9rdyUzZEdlbmUlMjUyMGVkaXRpbmclMjZoc2FfbXQlM2RwJTI2aHNhX2FjYyUzZDM3MjIyNDU2MTUlMjZoc2Ffc3JjJTNkbyUyNmhzYV92ZXIlM2QzJTI2bXNjbGtpZCUzZDc1NTc5MmRhNDAxMTE2YWFkYmQ1ZjgzNjEzZjhjZDRj&rlid=755792da401116aadbd5f83613f8cd4c",
+   "snippet": "Develop high-throughput, high-quality cell lines. Faster, easier, and reliable. Automate cell line development from clone to scale. C.STATION\u2122: fast, reliable, stable. Enhanced Productivity \u00b7 Reliable Performance \u00b7 Streamline Research Workflow Features, Single-Cell Cloning, Automated Passaging, Clone Imaging and more"
+  },
+  {
+   "title": "Principles of CRISPR-Cas9 technology: Advancements in genome...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1773224724000066",
+   "snippet": "Feb 1, 2024 \u00b7 The CRISPR-Cas9 system comprises two fundamental components: the Cas9 protein and the guide RNA (gRNA). Functioning as a molecular scissor, Cas9 cleaves the DNA at predetermined target sites, guided by the gRNA, which aligns with the target DNA sequence."
+  },
+  {
+   "title": "PMC8388126Mechanism and Applications of CRISPR/Cas-9-Mediated Genome...",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388126/",
+   "snippet": "The mechanism of CRISPR/Cas-9 genome editing contains three steps, recognition, cleavage, and repair. The designed sgRNA recognizes the target sequence in the gene of interest through a complementary base pair."
+  },
+  {
+   "title": "PMC7171402CRISPR/Cas9\u2010mediated genome editing: From basic research to ...",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7171402/",
+   "snippet": "Genome editing is a type of genetic engineering where DNA is manipulated at the single\u2010base level. It is revolutionizing the biomedical research field and holds promise to treat or prevent many human genetic disorders."
+  },
+  {
+   "title": "Precision gene editing: The power of CRISPR-Cas in modern...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2162253125002872",
+   "snippet": "Dec 9, 2025 \u00b7 These techniques depend on two main DNA repair mechanisms: homology-directed repair (HDR), which facilitates precise changes to the genome, and non-homologous end joining (NHEJ), which often results in mutations such as deletions or frameshift errors."
+  },
+  {
+   "title": "CRISPR\u2013Cas9 Gene Editing: Curing Genetic Diseases by Inherited...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2699940425000116",
+   "snippet": "Jan 1, 2024 \u00b7 CRISPR\u2013Cas9 enables precise gene editing, correcting disease-causing mutations and offering hope for previously incurable genetic conditions. Leveraging inherited epigenetic modifications, it not only fixes mutations but also restores normal gene function and controls gene expression."
+  },
+  {
+   "title": "Application_of(PDF) Application of CRISPR-Cas9 genome editing ... -...",
+   "url": "https://www.nature.com/articles/s41392-023-01309-7",
+   "snippet": "Jan 16, 2023 \u00b7 Diseases are both varied and complex, and the choice of appropriate gene-editing methods and delivery vectors for different diseases is important. CRISPR-Cas9 has emerged as a revolutionary tool that enables precise and efficient modifications of the genetic material. This review provides a comprehensive overview of CRISPR-Cas9 technology and its applications in genome editing. The therapeutic potential of CRISPR/Cas9 technology is great, especially in gene therapy, in which a patient-specific mutation is genetically edited, or in the treating of human disorders that are untreatable with traditional treatments. Feb 1, 2024 \u00b7 In agriculture, CRISPR-Cas9's immense potential for targeted genetic modifications holds the key to elevating crop yields, enhancing nutritional content, and fortifying crops against the onslaught of diseases. Apr 3, 2024 \u00b7 CRISPR is a gene editing technique that can help prevent diseases like HIV and cancer, make crops more hardy, and tackle the climate crisis. But there are still concerns around genetic modification, and the use of gene editing in crops is regulated in many countries. Aug 27, 2023 \u00b7 CRISPR-Cas9 has emerged as a revolutionary tool that enables precise and efficient modifications of the genetic material. This review provides a comprehensive overview of CRISPR-Cas9..."
+  },
+  {
+   "title": "PMC10916045Application of CRISPR-Cas9 genome editing technology in various...",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916045/",
+   "snippet": "CRISPR-Cas9 has emerged as a revolutionary tool that enables precise and efficient modifications of the genetic material. This review provides a comprehensive overview of CRISPR-Cas9 technology and its applications in genome editing."
+  },
+  {
+   "title": "PMC8715006The Potential of CRISPR/Cas9 Gene Editing as a Treatment Strategy...",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8715006/",
+   "snippet": "The therapeutic potential of CRISPR/Cas9 technology is great, especially in gene therapy, in which a patient-specific mutation is genetically edited, or in the treating of human disorders that are untreatable with traditional treatments."
+  },
+  {
+   "title": "PMC6286228CRISPR ethics: moral considerations for applications of a...",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6286228/",
+   "snippet": "As application areas of CRISPR are exceeding beyond research and biomedical therapies, new and existing ethical concerns abound throughout the global community about the appropriate scope of the systems\u2019 use."
+  },
+  {
+   "title": "PMC7129066Bioethical issues in genome editing by CRISPR-Cas9 technology",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7129066/",
+   "snippet": "Here, various applications of CRISPR-Cas9 technology, especially in medicine and agriculture, are described and ethical issues related to genome editing using CRISPR-Cas9 technology are discussed."
+  },
+  {
+   "title": "CRISPR Ethics: Germline Editing & Oversight \u2014 CASRAI",
+   "url": "https://casrai.org/guides/crispr-ethics",
+   "snippet": "Aug 24, 2026 \u00b7 Germline vs. somatic CRISPR editing, the He Jiankui scandal and its legal outcome, moratorium calls, and how US/China genome-editing oversight works today."
+  },
+  {
+   "title": "ETHICAL_ISSUESETHICAL ISSUES CONCERNED WITH CRISPR- CAS9 SYSTEM",
+   "url": "https://www.researchgate.net/publication/374529805_ETHICAL_ISSUES_CONCERNED_WITH_CRISPR-_CAS9_SYSTEM",
+   "snippet": "Oct 7, 2023 \u00b7 Here we review the main ethical issues concerned with CRISPR technology which include the following: 1) Biosafety when using on germline; 2) Equal access to the peoples; 3) misuse of..."
+  },
+  {
+   "title": "CRISPR & Ethics - Innovative Genomics Institute (IGI)",
+   "url": "https://innovativegenomics.org/crisprpedia/crispr-ethics/",
+   "snippet": "Nov 21, 2024 \u00b7 In this chapter, we survey some of the ethical issues that span uses of genome editing, and then dive into some of the key questions and concerns that are specific to the the use of CRISPR in human health, agriculture, and the environment."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 0,
+ "final_report": "# Research report: How does CRISPR-Cas9 gene editing work and what are its main ethical concerns?\n\n## Summary\nThe CRISPR-Cas9 system works by comprising two fundamental components: the Cas9 protein and the guide RNA (gRNA) [1], which enables precise gene editing through a three-step mechanism: recognition, cleavage, and repair [2]. The designed sgRNA recognizes the target sequence in the gene of interest through a complementary base pair [2], allowing for precise modifications of the genetic material [3]. However, off-target effects can result in mutations such as deletions or frameshift errors [4], and unequal access to the technology is a concern [5].\n\n## Findings\n\n### What is the mechanism of CRISPR-Cas9 gene editing, including how it locates and edits specific DNA sequences?\n- The CRISPR-Cas9 system comprises two fundamental components: the Cas9 protein and the guide RNA (gRNA). [1]\n- The mechanism of CRISPR/Cas-9 genome editing contains three steps, recognition, cleavage, and repair. [2]\n- The designed sgRNA recognizes the target sequence in the gene of interest through a complementary base pair. [2]\n\n### What are the potential benefits of CRISPR-Cas9 gene editing, such as treating genetic diseases or improving crop yields?\n- CRISPR-Cas9 enables precise gene editing, correcting disease-causing mutations and offering hope for previously incurable genetic conditions. [6]\n- CRISPR-Cas9 has emerged as a revolutionary tool that enables precise and efficient modifications of the genetic material. [3]\n- CRISPR-Cas9 holds the key to elevating crop yields, enhancing nutritional content, and fortifying crops against the onslaught of diseases. [3]\n\n### What are the main ethical concerns surrounding CRISPR-Cas9 gene editing, including issues related to germline editing, off-target effects, and unequal access to the technology?\n- Off-target effects can result in mutations such as deletions or frameshift errors. [4]\n- Unequal access to the technology is a concern. [5]\n\n## References\n[1] Principles of CRISPR-Cas9 technology: Advancements in genome... - https://www.sciencedirect.com/science/article/pii/S1773224724000066\n[2] PMC8388126Mechanism and Applications of CRISPR/Cas-9-Mediated Genome... - https://pmc.ncbi.nlm.nih.gov/articles/PMC8388126/\n[3] Application_of(PDF) Application of CRISPR-Cas9 genome editing ... -... - https://www.nature.com/articles/s41392-023-01309-7\n[4] Precision gene editing: The power of CRISPR-Cas in modern... - https://www.sciencedirect.com/science/article/pii/S2162253125002872\n[5] ETHICAL_ISSUESETHICAL ISSUES CONCERNED WITH CRISPR- CAS9 SYSTEM - https://www.researchgate.net/publication/374529805_ETHICAL_ISSUES_CONCERNED_WITH_CRISPR-_CAS9_SYSTEM\n[6] CRISPR\u2013Cas9 Gene Editing: Curing Genetic Diseases by Inherited... - https://www.sciencedirect.com/science/article/pii/S2699940425000116"
+}

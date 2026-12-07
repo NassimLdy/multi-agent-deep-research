@@ -1,0 +1,578 @@
+[
+ {
+  "question": "Q1",
+  "system": "multi-agent",
+  "claim": "Static orchestration in multi-agent LLM systems can fail due to scalability limitations.",
+  "source_url": "https://www.ijaidr.com/papers/2024/1/1591.pdf",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "multi-agent",
+  "claim": "Dynamic orchestration approaches differ from static orchestration in terms of scalability.",
+  "source_url": "https://www.ijaidr.com/papers/2024/1/1591.pdf",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "multi-agent",
+  "claim": "Dynamic orchestration approaches are more suitable for systems that require adaptability and autonomy.",
+  "source_url": "https://blog.n8n.io/process-orchestration/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "multi-agent",
+  "claim": "Static orchestration frameworks have scalability limitations.",
+  "source_url": "https://www.ijaidr.com/papers/2024/1/1591.pdf",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "multi-agent",
+  "claim": "Dynamic orchestration strategies refer to the adaptive, real-time coordination of system components, resources, and agent behaviors.",
+  "source_url": "https://www.emergentmind.com/topics/dynamic-orchestration-strategy",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "multi-agent",
+  "claim": "Dynamic orchestrators thrive because they operate within Dynamic Intelligence.",
+  "source_url": "https://paul4innovating.com/2026/02/25/why-static-orchestrators-fail-and-why-dynamic-orchestrators-thrive/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "However, most current systems rely on rigid scripts, which can lead to inefficiencies and coordination overhead [2].",
+  "source_url": "https://blog.promptlayer.com/multi-agent-evolving-orchestration/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "Static orchestration provides predictability and lower costs, making it suitable for predictable workflows [1].",
+  "source_url": "https://agents-squads.com/research/agent-orchestration-patterns/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "However, it can struggle to adapt to changing task requirements and agent numbers, leading to inefficiencies [4].",
+  "source_url": "https://openreview.net/forum?id=L0xZPXT3le",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "Dynamic orchestration, on the other hand, offers adaptability and can learn task routing [2].",
+  "source_url": "https://blog.promptlayer.com/multi-agent-evolving-orchestration/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "This approach enables the system to adjust to changing task requirements and agent numbers, reducing coordination overhead and inefficiencies [4].",
+  "source_url": "https://openreview.net/forum?id=L0xZPXT3le",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "Most production systems end up being hybrid, using static orchestration for predictable workflows and dynamic orchestration where measurements prove it's worth the additional cost [1].",
+  "source_url": "https://agents-squads.com/research/agent-orchestration-patterns/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "multi-agent",
+  "claim": "Centralized coordination offers efficiency, visibility, and predictability.",
+  "source_url": "https://www.arionresearch.com/blog/gynk4fb1ckxc42ld1iazcyaaqcbkmb",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "multi-agent",
+  "claim": "Dynamic-decentralised coordination delivers resilience, adaptability, and emergent behavior.",
+  "source_url": "https://www.arionresearch.com/blog/gynk4fb1ckxc42ld1iazcyaaqcbkmb",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "multi-agent",
+  "claim": "Decentralized coordination delivers resilience, adaptability, and emergent behavior.",
+  "source_url": "https://www.arionresearch.com/blog/gynk4fb1ckxc42ld1iazcyaaqcbkmb",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "multi-agent",
+  "claim": "The orchestrated approach has respective advantages over both the centralised and decentralised approaches in terms of communication overload, task execution time and communication bandwidth and performances' consistency.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S1319157818301940",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "Our analysis reveals that centralized coordination offers efficiency, visibility, and predictability, while decentralized coordination delivers resilience, adaptability, and emergent behavior [1].",
+  "source_url": "https://www.arionresearch.com/blog/gynk4fb1ckxc42ld1iazcyaaqcbkmb",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "However, decentralized training can be more complex to design and implement than centralized training [4].",
+  "source_url": "https://medium.com/@geetkal67/centralised-control-or-decentralised-coordination-1a12cd000882",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "This approach offers efficiency and visibility but can be limited by the controller's capacity and scalability [5].",
+  "source_url": "https://www.codebridge.tech/articles/mastering-multi-agent-orchestration-coordination-is-the-new-scale-frontier",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "This approach offers a balance between efficiency and adaptability but can still be limited by the controller's capacity and scalability [5].",
+  "source_url": "https://www.codebridge.tech/articles/mastering-multi-agent-orchestration-coordination-is-the-new-scale-frontier",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "This approach offers resilience, adaptability, and emergent behavior but can be more complex to design and implement than centralized training [4].",
+  "source_url": "https://medium.com/@geetkal67/centralised-control-or-decentralised-coordination-1a12cd000882",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "[1] Centralized vs Decentralized Agent Coordination: How...",
+  "source_url": "https://www.arionresearch.com/blog/gynk4fb1ckxc42ld1iazcyaaqcbkmb",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "[2] Dynamic Coordination Strategy Selection for Enterprise...",
+  "source_url": "https://arxiv.org/pdf/2606.00804",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "[4] Centralised Control or Decentralised Coordination?",
+  "source_url": "https://medium.com/@geetkal67/centralised-control-or-decentralised-coordination-1a12cd000882",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "[5] Multi-Agent AI Orchestration Guide & 2026 Updates",
+  "source_url": "https://www.codebridge.tech/articles/mastering-multi-agent-orchestration-coordination-is-the-new-scale-frontier",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "multi-agent",
+  "claim": "A multi-agent system that contributes to reduced hallucinations in LLM-based research has five key components: profile, perception, self-action, mutual interaction, and evolution.",
+  "source_url": "https://link.springer.com/article/10.1007/s44336-024-00009-2",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q3",
+  "system": "multi-agent",
+  "claim": "Multi-agent systems can facilitate cross-examination at each reasoning step to mitigate hallucinations.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0957417424025909",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q3",
+  "system": "multi-agent",
+  "claim": "Different types of multi-agent architectures can mitigate hallucinations in LLM-based research.",
+  "source_url": "https://link.springer.com/article/10.1007/s44336-024-00009-2",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q3",
+  "system": "multi-agent",
+  "claim": "A novel framework that integrates custom-defined, rule-based logic to constrain and guide LLM behavior effectively.",
+  "source_url": "https://www.mdpi.com/2078-2489/16/7/517",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "LLMs have been widely adopted in NLP applications, but their tendency to generate hallucinations, or outputs misaligned with input data or real-world facts, presents a significant challenge [5].",
+  "source_url": "https://www.cambridge.org/engage/coe/article-details/677c7fbafa469535b905cace",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "These systems typically involve multiple agents working together to verify and fact-check the output of the LLM [2].",
+  "source_url": "https://www.mdpi.com/2078-2489/16/7/517",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "The agents can be specialized in different tasks, such as generation, verification, and fact-checking, and can interact with each other to ensure the accuracy of the output [4].",
+  "source_url": "https://arxiv.org/abs/2501.13946",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "For example, the Multi-agent Collaborative Filtering (MCF) mechanism proposed in [1] reduces the probability of hallucinations during the decision-making process through multiple rounds of cross-examination.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0957417424025909",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "Similarly, the hybrid combination of rule-based and LLM-based generation techniques proposed in [2] can mitigate hallucinations by verifying and fact-checking the output of the LLM.",
+  "source_url": "https://www.mdpi.com/2078-2489/16/7/517",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "[1] Mitigating reasoning hallucination through Multi-agent...",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0957417424025909",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "[2] Mitigating LLM Hallucinations Using a Multi-Agent Framework",
+  "source_url": "https://www.mdpi.com/2078-2489/16/7/517",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "[3] Minimizing(PDF) Minimizing Hallucinations and Communication Costs:...",
+  "source_url": "https://www.researchgate.net/publication/390290837_Minimizing_Hallucinations_and_Communication_Costs_Adversarial_Debate_and_Voting_Mechanisms_in_LLM-Based_Multi-Agents",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "[4] Ashfaqur-Rahman-20Hallucination Detection and Mitigation in Chatbot: A Multi-Agent...",
+  "source_url": "https://arxiv.org/abs/2501.13946",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "[5] Controlling Large Language Model Hallucination Based on Agent AI...",
+  "source_url": "https://www.cambridge.org/engage/coe/article-details/677c7fbafa469535b905cace",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "Small LLMs can get stuck in infinite tool-calling loops because they cannot reason about what 'done' actually means.",
+  "source_url": "https://moto-westai.github.io/blog/2026/02/23/8b-parameter-reality-check/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "Small LLMs can miss subtle relationships, misinterpret vague instructions, and struggle with multi-step logic.",
+  "source_url": "https://hoop.dev/blog/the-core-limitations-of-small-language-models-and-how-to-overcome-them",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "The brittleness in handling complex, multi-step reasoning tasks limits the practical use of smaller LLMs.",
+  "source_url": "https://www.analyticsvidhya.com/blog/2024/10/complex-reasoning-in-llms/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "Small models get stuck in infinite tool-calling loops because they cannot reason about what \u201cdone\u201d actually means.",
+  "source_url": "https://moto-westai.github.io/blog/2026/02/23/8b-parameter-reality-check/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "Small LLMs can be fast, cheap, and easy to deploy, but their lower parameter count often sacrifices reasoning depth and contextual recall.",
+  "source_url": "https://hoop.dev/blog/the-core-limitations-of-small-language-models-and-how-to-overcome-them",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "For agents, the minimum viable intelligence in our experience is 30B\u201370B on-premises, or a capable cloud foundation model for anything requiring judgment.",
+  "source_url": "https://moto-westai.github.io/blog/2026/02/23/8b-parameter-reality-check/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "Small open LLMs can be fine-tuned or adapted to overcome their limitations in agentic workflows.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S259019742500093X",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "Fine-tuning small and open LLMs can unlock their potential and reduce the risk of data breaches or non-compliance with regulations.",
+  "source_url": "https://arxiv.org/html/2412.13337v1",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "Fine-tuning small LLMs can match or exceed the performance of larger zero-shot models at a fraction of the cost.",
+  "source_url": "https://www.tensorzero.com/blog/distillation-programmatic-data-curation-smarter-llms-5-30x-cheaper-inference/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "baseline",
+  "claim": "The concept of the \"8B wall\" is introduced in [2], which suggests that most small models hit a wall around 8 billion parameters.",
+  "source_url": "https://moto-westai.github.io/2026/03/25/the-8b-wall/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "baseline",
+  "claim": "This limitation is further explained in [4], which states that small models get stuck in infinite tool-calling loops because they cannot reason about what \"done\" actually means.",
+  "source_url": "https://moto-westai.github.io/blog/2026/02/23/8b-parameter-reality-check/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "baseline",
+  "claim": "Agentic loops require a model to accurately assess whether a task is complete and to recognize its own failure states [4].",
+  "source_url": "https://moto-westai.github.io/blog/2026/02/23/8b-parameter-reality-check/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "baseline",
+  "claim": "In contrast, large language models with more parameters (up to 20B) are often superior for agentic workloads, as they can provide schema- and API-constrained accuracy [5].",
+  "source_url": "https://arxiv.org/abs/2510.03847",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "baseline",
+  "claim": "However, for schema- and API-constrained accuracy, small language models (1-12B params) can be sufficient and even superior [5].",
+  "source_url": "https://arxiv.org/abs/2510.03847",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "Current multi-agent frameworks handle shared memory in one of two ways: either all memory is shared (simple but leaks private information) or each agent maintains its own store with no cross-agent access (isolated but prevents knowledge transfer.).",
+  "source_url": "https://arxiv.org/html/2603.07670v1",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "The INteractive Memory Sharing (INMS) framework, an asynchronous interaction paradigm for multi-agent systems, integrates real-time memory filtering, storage, and retrieval, establishing a shared conversational memory pool.",
+  "source_url": "https://arxiv.org/abs/2404.09982",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "LLMA-Mem is a memory-augmented framework for scalable multi-agent LLM systems, enabling lifelong learning and enhanced long-horizon reasoning.",
+  "source_url": "https://arxiv.org/abs/2404.09982",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "Multi-agent frameworks handle shared memory in one of two ways: either all memory is shared or each agent maintains its own store with no cross-agent access.",
+  "source_url": "https://arxiv.org/html/2603.07670v1",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "Agent memory needs infrastructure that handles multiple memory types without forcing you to manage separate systems.",
+  "source_url": "https://arxiv.org/abs/2412.15266",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "Memory usage and performance are trade-offs in multi-agent LLM systems.",
+  "source_url": "https://arxiv.org/abs/2404.09982",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "The additional overhead of agentic systems can lead to decreased performance.",
+  "source_url": "https://michaeltshen.github.io/Files/AgenticCharacterizationFull.pdf",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "Memory sharing in multi-agent frameworks can be done in two ways: shared memory or isolated memory.",
+  "source_url": "https://arxiv.org/html/2603.07670v1",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "Memory plays a crucial role in transforming LLM-based agents from reactive predictors into consistent, context-aware collaborators [1].",
+  "source_url": "https://link.springer.com/chapter/10.1007/978-981-92-1468-6_10",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "In multi-agent systems, memory is essential for synchronization, communication, and managing information asymmetry [4].",
+  "source_url": "https://dl.acm.org/doi/full/10.1145/3748302",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "LLM-based agents are transitioning from single-agent to multi-agent systems, requiring more complex context-awareness and collaboration [3].",
+  "source_url": "https://www.sigarch.org/multi-agent-memory-from-a-computer-architecture-perspective-visions-and-challenges-ahead/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "While single-agent memory has been extensively studied, memory in LLM-based Multi-Agent Systems (LLM-MAS) lacks a systematic taxonomy and review [2].",
+  "source_url": "https://www.researchgate.net/publication/398392208_Memory_in_LLM-based_Multi-agent_Systems_Mechanisms_Challenges_and_Collective_Intelligence",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "However, recent advancements have marked significant progress in synchronization, communication, and information management [4].",
+  "source_url": "https://dl.acm.org/doi/full/10.1145/3748302",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "To build persistent memory for multi-agent AI systems, Amazon S3 Vectors can be used to meet the architectural requirements for agent memory [5].",
+  "source_url": "https://aws.amazon.com/blogs/storage/building-persistent-memory-for-multi-agent-ai-systems-with-amazon-s3-vectors/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "[1] Memory in LLM-Based Multi-agent Systems: Mechanisms ...",
+  "source_url": "https://link.springer.com/chapter/10.1007/978-981-92-1468-6_10",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "[2] (PDF) Memory in LLM-based Multi-agent Systems ...",
+  "source_url": "https://www.researchgate.net/publication/398392208_Memory_in_LLM-based_Multi-agent_Systems_Mechanisms_Challenges_and_Collective_Intelligence",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "[3] Multi-Agent Memory from a Computer Architecture Perspective: Visions ...",
+  "source_url": "https://www.sigarch.org/multi-agent-memory-from-a-computer-architecture-perspective-visions-and-challenges-ahead/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "[4] A Survey on the Memory Mechanism of Large Language Model-based Agents",
+  "source_url": "https://dl.acm.org/doi/full/10.1145/3748302",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "[5] Building persistent memory for multi-agent AI systems with Amazon S3 ...",
+  "source_url": "https://aws.amazon.com/blogs/storage/building-persistent-memory-for-multi-agent-ai-systems-with-amazon-s3-vectors/",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ }
+]

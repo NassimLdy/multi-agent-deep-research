@@ -1,0 +1,89 @@
+{
+ "question": "What are the main approaches to defending LLM agents against prompt injection?",
+ "plan": [
+  "What are the most common types of prompt injection attacks on LLM agents?",
+  "How do different defense mechanisms, such as input filtering and sanitization, impact the performance of LLM agents?",
+  "Can adversarial training or other machine learning techniques be used to improve the robustness of LLM agents against prompt injection?"
+ ],
+ "sources": [
+  {
+   "title": "AdThe Most Common Cyberthreats - Top 50 Cybersecurity Threats",
+   "url": "https://www.bing.com/aclick?ld=e8SQR_NcRk6FzXoKO6EbrE4zVUCUzojjqC9Yi2K6JXkypPHe6_xCHN8feyrsw_TeDm8pF2vDiInw57_qzE-zr0-2jg3KhBZZxeDcYJACnjmuB02DBWPOEKNNeTWj2hxsfMGege3ysEi1cecGXLxXcOPHR3u8rFUB7CKuXWI982pwONgFP8zTaP3-Bp9ISbbcd6Qd6dSCjxLTD1QsRxG19bDKOq7rw&u=aHR0cHMlM2ElMmYlMmZ3d3cuc3BsdW5rLmNvbSUyZmVuX3VzJTJmZm9ybSUyZnRvcC01MC1zZWN1cml0eS10aHJlYXRzLmh0bWwlM2Z1dG1fY2FtcGFpZ24lM2RiaW5nX2FwYWNfZW5fc2VhcmNoX2dlbmVyaWNfc2VjdXJpdHklMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY29udGVudCUzZFRvcDUwQ3liZXJzZWN1cml0eTI2X0VCJTI2dXRtX3Rlcm0lM2RjeWJlcnNlY3VyaXR5JTI1MjBhdHRhY2tzJTI2ZGV2aWNlJTNkYyUyNl9idCUzZDcxMTkzNjI1NTM5MDUyJTI2X2JtJTNkcCUyNm1zY2xraWQlM2Q2ODcwYzQ4MWJmMWMxODI4ZDhmMGFlNmRlYzY5NGJmMQ&rlid=6870c481bf1c1828d8f0ae6dec694bf1",
+   "snippet": "Download \"Top 50 Security Threats\" to learn more. Learn some of the most common cyberthreats being used by hackers today. Unified Security Platform \u00b7 Future-Proof Security \u00b7 Expert Research Findings Content Types, Industry Trends, Research Findings, Cybersecurity Insights and more"
+  },
+  {
+   "title": "AdStop Prompt Injection - Block LLM Jailbreaks",
+   "url": "https://www.bing.com/aclick?ld=e8WJpMtYU60ez1XISu6hsdRTVUCUzpQLIDzbOX7gIBXG2Oz_sRRKk8IYMuA9wS0S20T59hvtsoZcDKwrluhKXVcLAN5UHTigk4qi7ZKOfHI0r5_o1YQxvReSDJdj4QOBlY9fGKYAoFeslh8QQ_YXI-WQkm-VsC-MXi3Ucc1ke6sBGCAw5zlV7ptktHkzMLV3-CSjNRnx2Q-2mD6eWZnx2Lsi3UJB0&u=aHR0cHMlM2ElMmYlMmZ3d3cuc2VudGluZWxvbmUuY29tJTJmbHAlMmZyZXF1ZXN0LXByb21wdC1kZW1vJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkcGFpZC1zZWFyY2glMjZ1dG1fY2FtcGFpZ24lM2RhcGotYXUtYWktc2VjdXJpdHklMjZ1dG1fdGVybSUzZGN5YmVyJTI1MjBzZWN1cml0eSUyNTIwYXJ0aWZpY2lhbCUyNTIwaW50ZWxsaWdlbmNlJTI2Y2FtcGFpZ25faWQlM2Q2MDczNjk3OTglMjZhZF9pZCUzZCUyNmhzdGtfY3JlYXRpdmUlM2Q4MzM1NzE4MTAzNTUwNiUyNmhzdGtfY2FtcGFpZ24lM2Q2MDczNjk3OTglMjZoc3RrX25ldHdvcmslM2RiaW5nQWRzJTI2bXNjbGtpZCUzZGQ1ZTFjOGNiZmM4ZDFmZTM0YzY5YTIyN2FmZjg4ODQ5&rlid=d5e1c8cbfc8d1fe34c69a227aff88849",
+   "snippet": "Stop prompt injection, shadow AI & data leaks before they reach production. Illuminate Shadow AI and secure every prompt. Take the self-guided product tour. Service Features, Prompt Injection Defense, Threat Detection and more"
+  },
+  {
+   "title": "Prompt Injection Attacks: Types, Examples & Defenses",
+   "url": "https://aisecurityandsafety.org/en/guides/prompt-injection/",
+   "snippet": "Mar 16, 2026 \u00b7 Prompt injection is the #1 security vulnerability in LLM applications, ranked LLM01 in the OWASP Top 10 for LLMs. This guide explains every type of prompt injection attack, shows how they work with concrete examples, and covers the defense tools and techniques available to protect your applications. What Is Prompt Injection?"
+  },
+  {
+   "title": "LLM_PromptLLM Prompt Injection Prevention - OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+   "snippet": "Unlike traditional injection attacks, prompt injection exploits the common design of most LLMs where natural language instructions and data are processed together without clear separation."
+  },
+  {
+   "title": "LLM Prompt Injection Attacks: The Complete Security Guide for ...",
+   "url": "https://dev.to/pockit_tools/llm-prompt-injection-attacks-the-complete-security-guide-for-developers-building-ai-applications-bg9",
+   "snippet": "Feb 2, 2026 \u00b7 Deep dive into prompt injection vulnerabilities that threaten your AI applications. Learn direct and indirect attack vectors, real-world exploit patterns, defense-in-depth strategies, and production-ready security implementations to protect your LLM-powered systems."
+  },
+  {
+   "title": "Securing LLM agents: From prompt sanitization to autonomous red...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2667345226000015",
+   "snippet": "Jan 1, 2025 \u00b7 Extensive experiments demonstrate that the black-box defense significantly reduces the impact of attacks, while the white-box defense lowers the attack success rate to near zero, all without compromising the quality of LLM output, highlighting effective strategies for enhancing LLM security."
+  },
+  {
+   "title": "Input Sanitization vs Output Filtering: In-Depth Comparison",
+   "url": "https://inferensys.com/differences/ai-driven-cybersecurity-operations-soc/adversarial-ml-defense-toolkits/input-sanitization-vs-output-filtering",
+   "snippet": "Detailed comparison of input sanitization vs output filtering for LLM security: performance, cost, accuracy, and defense-in-depth trade-offs."
+  },
+  {
+   "title": "Attack and defense techniques in large language models: A survey...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0893608025012699",
+   "snippet": "Apr 1, 2026 \u00b7 This systematic survey explores the evolving landscape of attack and defense techniques in LLMs. We classify attacks into adversarial prompt attacks, optimized attacks, model theft, as well as attacks on LLM applications, detailing their mechanisms and implications."
+  },
+  {
+   "title": "Securing LLM-based agents against cyberattacks: a ... - Springer",
+   "url": "https://link.springer.com/article/10.1007/s11416-026-00622-3",
+   "snippet": "May 7, 2026 \u00b7 This survey advances understanding of LLM-based agent security by unifying recent findings into a coherent taxonomy and highlighting critical challenges ahead. By focusing on attacks targeting LLM agents, this unique work helps develop more secure LLM agent frameworks and evaluation standards."
+  },
+  {
+   "title": "A Unified Experimental Evaluation of Guardrail Mechanisms for LLM...",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-032-32636-2_39",
+   "snippet": "Aug 2, 2026 \u00b7 To evaluate the effectiveness of gatekeeper-level defenses, we consider an LLM-based agent architecture consisting of a base language model and an optional an optional external protection layer (i.e., a guardrail mechanism)."
+  },
+  {
+   "title": "AdversariaLLM: A Unified and Modular Toolbox for LLM Robustness Research",
+   "url": "https://arxiv.org/html/2511.04316v1",
+   "snippet": "Abstract The rapid expansion of research on Large Language Model (LLM) safety and robustness has produced a fragmented and oftentimes buggy ecosystem of implementations, datasets, and evaluation methods. This fragmentation makes reproducibility and comparability across studies challenging, hindering meaningful progress. To address these issues, we introduce AdversariaLLM 1, a toolbox for ..."
+  },
+  {
+   "title": "Advancing adversarial and LLM robustness in trustworthy AI: a ...",
+   "url": "https://link.springer.com/article/10.1007/s10462-026-11558-x",
+   "snippet": "Bayram et al. (2025) comprehensively discusses methods to enhance adversarial robustness, detailing the latest adversarial attack and defense mathematical principles, and explores the relationship between model robustness and generalization performance, as well as the connection between adversarial training and data augmentation."
+  },
+  {
+   "title": "Prompt Injection Attacks on Large Language Models: A ... - ScienceDirect",
+   "url": "https://www.sciencedirect.com/org/science/article/pii/S1546221826001384",
+   "snippet": "In [37], AgentDojo was introduced as a dynamic evaluation framework designed to assess the adversarial robustness of AI agents against prompt injection, focusing on attacks from untrusted data."
+  },
+  {
+   "title": "Attack and defense techniques in large language models: A survey and ...",
+   "url": "https://arxiv.org/html/2505.00976",
+   "snippet": "keywords Large language models (LLMs),LLM attacks,Defense techniques,LLM vulnerability,Prompt injection \u2020 1 Introduction The Large Language Model (LLM) is a machine learning model characterized by an extensive number of parameters and advanced learning capabilities, enabling it to exhibit exceptional proficiency in language processing."
+  },
+  {
+   "title": "Analysis of LLMs Against Prompt Injection and Jailbreak Attacks",
+   "url": "https://dl.acm.org/doi/full/10.1145/3803628.3807972",
+   "snippet": "In order to comprehensively evaluate the robustness of locally deployed language models under practical adversarial scenarios, we employed both jailbreak prompts and prompt injection techniques as complementary attack vectors."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 0,
+ "final_report": "# Research report: What are the main approaches to defending LLM agents against prompt injection?\n\n## Summary\nThe main approaches to defending LLM agents against prompt injection include input sanitization, which can significantly reduce the impact of attacks [1], and adversarial training, which can be used to enhance the robustness of LLM agents [2]. Adversarial training can be combined with other techniques such as data augmentation [2]. Input sanitization can lower the attack success rate to near zero [1].\n\n## Findings\n\n### What are the most common types of prompt injection attacks on LLM agents?\n- Prompt injection is the #1 security vulnerability in LLM applications. [3]\n- Prompt injection exploits the common design of most LLMs where natural language instructions and data are processed together without clear separation. [4]\n- Prompt injection attacks can be classified into adversarial prompt attacks, optimized attacks, model theft, and attacks on LLM applications. [5]\n\n### How do different defense mechanisms, such as input filtering and sanitization, impact the performance of LLM agents?\n- Input sanitization can significantly reduce the impact of attacks. [1]\n- Input sanitization can lower the attack success rate to near zero. [1]\n\n### Can adversarial training or other machine learning techniques be used to improve the robustness of LLM agents against prompt injection?\n- Adversarial training can be used to enhance the robustness of LLM agents. [2]\n- AdversariaLLM is a toolbox for LLM robustness research that includes adversarial training. [6]\n- Adversarial training can be used to enhance the robustness of LLM agents, and can be combined with other techniques such as data augmentation. [2]\n\n## References\n[1] Securing LLM agents: From prompt sanitization to autonomous red... - https://www.sciencedirect.com/science/article/pii/S2667345226000015\n[2] Advancing adversarial and LLM robustness in trustworthy AI: a ... - https://link.springer.com/article/10.1007/s10462-026-11558-x\n[3] Prompt Injection Attacks: Types, Examples & Defenses - https://aisecurityandsafety.org/en/guides/prompt-injection/\n[4] LLM_PromptLLM Prompt Injection Prevention - OWASP Cheat Sheet Series - https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html\n[5] Attack and defense techniques in large language models: A survey... - https://www.sciencedirect.com/science/article/pii/S0893608025012699\n[6] AdversariaLLM: A Unified and Modular Toolbox for LLM Robustness Research - https://arxiv.org/html/2511.04316v1"
+}

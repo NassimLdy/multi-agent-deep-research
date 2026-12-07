@@ -1,0 +1,69 @@
+{
+ "question": "How is memory used in multi-agent LLM systems?",
+ "plan": [
+  "What are the primary memory architectures used in multi-agent LLM systems?",
+  "How do multi-agent LLM systems manage memory allocation and deallocation?",
+  "What are the trade-offs between memory usage and performance in multi-agent LLM systems?"
+ ],
+ "sources": [
+  {
+   "title": "AdPrinciples of Agentic Design - Multi-Agent Architecture Guide",
+   "url": "https://www.bing.com/aclick?ld=e82nO5SfMTNGzhgcv94KfD8TVUCUymOxXjJcEXVIlL39lUSKDSv4n-yCi9pke7fn0KdC9G7sEIiwQpzUXDQpWuzYhWdDklNfWCDYrleqMP0pZwX0wOXxunCcS7kwoIkRczfkqtYyWivyxROuEbGMd51COsSAttU1m3UGRSac9BlcEBj5w5yaduV8oQlrGvcGM1S-IQkw&u=aHR0cHMlM2ElMmYlMmZzb2xhY2UuY29tJTJmbHAlMmZwcmluY2lwbGVzLWFnZW50aWMtZGVzaWduJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX2NhbXBhaWduJTNkaW50ZWdyYXRpb25fcmVpbWFnaW5lZF9hZ2VudGljX2FpX2Z5MjclMjZ1dG1fY29udGVudCUzZGJpbmctc2VhcmNoLXdwLXByaW5jaXBsZXMtb2YtYWdlbnRpYy1kZXNpZ24tYXBhYyUyNnV0bV90ZXJtJTNkbXVsdGklMjUyMGFnZW50JTI1MjBzeXN0ZW0lMjZtc2Nsa2lkJTNkOGIyZmM4YmFjZjU3MTdjYzNkYjlhMjU2ZWVhZDg3NWU&rlid=8b2fc8bacf5717cc3db9a256eead875e",
+   "snippet": "Design agents with clear roles, apply schema discipline, and secure agentic systems. Learn why event-driven architecture outperforms point-to-point for multi-agent AI Scalable AI Frameworks \u00b7 Expert Guidance Provided \u00b7 Build Secure Systems Content Types, AI System Frameworks, Best Practices, Governance Patterns and more"
+  },
+  {
+   "title": "Memory in LLM-Based Multi-agent Systems: Mechanisms ... -...",
+   "url": "https://link.springer.com/chapter/10.1007/978-981-92-1468-6_10",
+   "snippet": "Jun 9, 2026 \u00b7 This survey provides the first comprehensive review of memory in LLM-MAS, synthesizing research across memory architectures, management and operations, evaluation, and application, while formalizing key definitions and introducing the design space."
+  },
+  {
+   "title": "Memory for Autonomous LLM Agents: - arXiv.org",
+   "url": "https://arxiv.org/html/2603.07670v1",
+   "snippet": "Mar 8, 2026 \u00b7 Current multi-agent frameworks handle shared memory in one of two ways: either all memory is shared (simple but leaks private information) or each agent maintains its own store with no cross-agent access (isolated but prevents knowledge transfer)."
+  },
+  {
+   "title": "Architecture and Orchestration of Memory Systems in AI Agents",
+   "url": "https://www.analyticsvidhya.com/blog/2026/04/memory-systems-in-ai-agents/",
+   "snippet": "Apr 8, 2026 \u00b7 A deep dive into AI agent memory. Learn how advanced architectures use episodic, semantic, and procedural memory to build autonomous systems."
+  },
+  {
+   "title": "How to Build a Memory Architecture for Multi-Agent Systems (2026)",
+   "url": "https://arxiv.org/abs/2412.15266",
+   "snippet": "Dec 17, 2024 \u00b7 This paper investigates how memory structures and memory retrieval methods affect the performance of LLM-based agents. Specifically, we evaluate four types of memory structures, including chunks, knowledge triples, atomic facts, and summaries, along with mixed memory that combines these components. Dec 5, 2025 \u00b7 In multi-agent contexts, memory becomes a shared cognitive infrastructure enabling collective intelligence, long-term coordination, and team evolvement. Feb 3, 2026 \u00b7 Agent memory needs infrastructure that handles multiple memory types without forcing you to manage separate systems. Most teams end up stitching together one database for vectors, another for sessions, a third for caching, maybe a fourth for operational state. Oct 8, 2026 \u00b7 This article provides actionable guidance for building robust memory architectures specifically designed for multi-agent systems, covering architectural patterns, vector database integration, access controls, security considerations, and operational management for persistent agents."
+  },
+  {
+   "title": "8(PDF) Memory in LLM-based Multi-agent Systems ... - ResearchGate",
+   "url": "https://arxiv.org/abs/2404.09982",
+   "snippet": "Apr 15, 2024 \u00b7 To bridge this gap, we propose the INteractive Memory Sharing (INMS) framework, an asynchronous interaction paradigm for multi-agent systems. By integrating real-time memory filtering, storage, and retrieval, INMS establishes a shared conversational memory pool. Mar 9, 2026 \u00b7 As LLM agents evolve into collaborative multi-agent systems, their memory requirements grow rapidly in complexity. This position paper frames multi-agent memory as a computer architecture problem. Jun 16, 2026 \u00b7 We further review distributed state management techniques\u2014including structurally lossless context trimming, tiered agentic memory systems, and test-time error pruning\u2014that aim to mitigate state accumulation and reduce error propagation. Sep 10, 2025 \u00b7 In this survey, we provide a systematical review on the memory mechanism of LLM-based agents, where we focus on three key problems including \u201cWhat is,\u201d \u201cWhy do we need,\u201d and \u201cHow to design and evaluate\u201d the memory module in LLM-based agents. LLMA-Mem is a memory-augmented framework for scalable multi-agent LLM systems, enabling lifelong learning and enhanced long-horizon reasoning. Dec 5, 2025 \u00b7 In multi-agent contexts, memory becomes a shared cognitive infrastructure enabling collective intelligence, long-term coordination, and team evolvement."
+  },
+  {
+   "title": "Multi-Agent Memory from a Computer Architecture Perspective:...",
+   "url": "https://arxiv.org/html/2603.10062v1",
+   "snippet": "Mar 9, 2026 \u00b7 As LLM agents evolve into collaborative multi-agent systems, their memory requirements grow rapidly in complexity. This position paper frames multi-agent memory as a computer architecture problem."
+  },
+  {
+   "title": "The Systems Architecture of LLM Multi-Agent Systems: Routing,...",
+   "url": "https://publishingindia.com/archive/ijkbcs/the-systems-architecture-of-llm-multi-agent-systems-routing-memory-and-resource-optimisation",
+   "snippet": "Jun 16, 2026 \u00b7 We further review distributed state management techniques\u2014including structurally lossless context trimming, tiered agentic memory systems, and test-time error pruning\u2014that aim to mitigate state accumulation and reduce error propagation."
+  },
+  {
+   "title": "A Survey on the Memory Mechanism of Large Language Model-based...",
+   "url": "https://dl.acm.org/doi/full/10.1145/3748302",
+   "snippet": "Sep 10, 2025 \u00b7 In this survey, we provide a systematical review on the memory mechanism of LLM-based agents, where we focus on three key problems including \u201cWhat is,\u201d \u201cWhy do we need,\u201d and \u201cHow to design and evaluate\u201d the memory module in LLM-based agents."
+  },
+  {
+   "title": "LLM Multi-Agent Systems: Challenges and Open Problems",
+   "url": "https://arxiv.org/html/2402.03578v2",
+   "snippet": "We study major components in multi-agent systems, including planning and memory storage, and address unique challenges posed by multi-agent systems, compared with single-agent systems."
+  },
+  {
+   "title": "AgenticCharacterizationFullTrade-offs in Agentic AI: Benchmarking Accuracy, Latency, and...",
+   "url": "https://michaeltshen.github.io/Files/AgenticCharacterizationFull.pdf",
+   "snippet": "As shown in Section 1, the additional overhead introduced by agentic systems does not consistently yield performance improvements over a baseline LLM, largely due to the cost of extra LLM calls, which linearly increase token usage, latency, and energy consumption."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 0,
+ "final_report": "# Research report: How is memory used in multi-agent LLM systems?\n\n## Summary\nThe INteractive Memory Sharing (INMS) framework integrates real-time memory filtering, storage, and retrieval, establishing a shared conversational memory pool [1]. This allows for lifelong learning and enhanced long-horizon reasoning, as seen in the LLMA-Mem framework [1]. However, memory usage and performance are trade-offs in multi-agent LLM systems [1].\n\n## Findings\n\n### What are the primary memory architectures used in multi-agent LLM systems?\n- Current multi-agent frameworks handle shared memory in one of two ways: either all memory is shared (simple but leaks private information) or each agent maintains its own store with no cross-agent access (isolated but prevents knowledge transfer.). [2]\n- The INteractive Memory Sharing (INMS) framework, an asynchronous interaction paradigm for multi-agent systems, integrates real-time memory filtering, storage, and retrieval, establishing a shared conversational memory pool. [1]\n- LLMA-Mem is a memory-augmented framework for scalable multi-agent LLM systems, enabling lifelong learning and enhanced long-horizon reasoning. [1]\n\n### How do multi-agent LLM systems manage memory allocation and deallocation?\n- Multi-agent frameworks handle shared memory in one of two ways: either all memory is shared or each agent maintains its own store with no cross-agent access. [2]\n- Agent memory needs infrastructure that handles multiple memory types without forcing you to manage separate systems. [3]\n\n### What are the trade-offs between memory usage and performance in multi-agent LLM systems?\n- Memory usage and performance are trade-offs in multi-agent LLM systems. [1]\n- The additional overhead of agentic systems can lead to decreased performance. [4]\n- Memory sharing in multi-agent frameworks can be done in two ways: shared memory or isolated memory. [2]\n\n## References\n[1] 8(PDF) Memory in LLM-based Multi-agent Systems ... - ResearchGate - https://arxiv.org/abs/2404.09982\n[2] Memory for Autonomous LLM Agents: - arXiv.org - https://arxiv.org/html/2603.07670v1\n[3] How to Build a Memory Architecture for Multi-Agent Systems (2026) - https://arxiv.org/abs/2412.15266\n[4] AgenticCharacterizationFullTrade-offs in Agentic AI: Benchmarking Accuracy, Latency, and... - https://michaeltshen.github.io/Files/AgenticCharacterizationFull.pdf"
+}

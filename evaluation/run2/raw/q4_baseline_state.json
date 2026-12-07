@@ -1,0 +1,31 @@
+{
+ "question": "What are the main limits of small open LLMs (around 8B parameters) in agentic workflows?",
+ "sources": [
+  {
+   "title": "AdTruths About Agentic AI - Truths About Gen AI",
+   "url": "https://www.bing.com/aclick?ld=e8NW9FxUl3jdVquYAJ4n9H2TVUCUxKUFb6EwPRpXuq6XD1dyDBLd2W2RlMikj3u9HuViBZUpbMyulOW6ltXKgX5mm9Ya3jalplIN1xpOOofBMTCQpqjuvUuclXNMXI1YM1ccdteajMsNKV0iXj3iM0gxA58plsnJ8E2mpVEKWZ1UjZZzAvZzXyTC-HQH2BpMsF9pAyaw&u=aHR0cHMlM2ElMmYlMmZ3d3cuc3BsdW5rLmNvbSUyZmVuX3VzJTJmZm9ybSUyZjUtYmlnLW15dGhzLW9mLWFpLWFuZC1tYWNoaW5lLWxlYXJuaW5nLWRlYnVua2VkLmh0bWwlM2Z1dG1fY2FtcGFpZ24lM2RiaW5nX2FwYWNfZW5fc2VhcmNoX2dlbmVyaWNfb2JzZXJ2YWJpbGl0eV9pdCUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jb250ZW50JTNkVGhpbmdzX3RvX0tub3dfQWJvdXRfQWdlbnRpY19BSSUyNnV0bV90ZXJtJTNkYWdlbnRpYyUyNTIwYWklMjZkZXZpY2UlM2RjJTI2X2J0JTNkNzExOTM2NjEwNjI4MDUlMjZfYm0lM2RwJTI2bXNjbGtpZCUzZDQzZmUxZGY1MzkzYTE5ZDBlZGU4NzcxOTE4ZDc4ZmJk&rlid=43fe1df5393a19d0ede8771918d78fbd",
+   "snippet": "Learn More Find out what \"smart AI\" really means for observability and risk detection. Discover the real difference between agentic AI and generative AI. Modern IT Management \u00b7 Cloud Migration \u00b7 Service Monitoring \u00b7 Event Management"
+  },
+  {
+   "title": "The 8B Wall: Why Small Models Keep Failing Your Agents",
+   "url": "https://moto-westai.github.io/2026/03/25/the-8b-wall/",
+   "snippet": "Mar 25, 2026 \u00b7 Everyone wants to run AI agents locally on small, cheap models. Most of them hit the same wall around 8 billion parameters. Here\u2019s what\u2019s actually happening and why it matters for local-first AI."
+  },
+  {
+   "title": "LLM Agent Guardrails: The Engineering Playbook for Taking an 8B...",
+   "url": "https://dev.to/monuminu/llm-agent-guardrails-the-engineering-playbook-for-taking-an-8b-local-model-from-53-to-99-on-18c",
+   "snippet": "May 20, 2026 \u00b7 We will dissect exactly why LLM agents fail, explain the four-pillar LLM agent guardrails architecture that prevents those failures, and walk through production-ready Python code for three integration patterns."
+  },
+  {
+   "title": "6/02/23The 8B Parameter Reality Check: When to Use Small Models and When...",
+   "url": "https://moto-westai.github.io/blog/2026/02/23/8b-parameter-reality-check/",
+   "snippet": "Feb 23, 2026 \u00b7 Agentic loops require a model to accurately assess whether a task is complete \u2014 and to recognize its own failure states. Small models get stuck in infinite tool-calling loops because they cannot reason about what \u201cdone\u201d actually means."
+  },
+  {
+   "title": "Small Language Models for Agentic Systems: A Survey of...",
+   "url": "https://arxiv.org/abs/2510.03847",
+   "snippet": "Oct 4, 2025 \u00b7 Small language models (SLMs; 1-12B params, sometimes up to 20B) are sufficient and often superior for agentic workloads where the objective is schema- and API-constrained accuracy rather than open-ended generation."
+  }
+ ],
+ "body": "Title: Limitations of Small Open LLMs in Agentic Workflows\n\nAbstract:\nThis report explores the main limitations of small open Large Language Models (LLMs) with around 8 billion parameters in agentic workflows. Our analysis reveals that these models struggle with tasks that require accurate assessment of completion and recognition of failure states.\n\nIntroduction:\nAgentic workflows involve AI agents that can perform tasks independently, making decisions based on their environment. However, small open LLMs with around 8 billion parameters face significant limitations in these workflows.\n\nThe 8B Wall:\nThe concept of the \"8B wall\" is introduced in [2], which suggests that most small models hit a wall around 8 billion parameters. This limitation is further explained in [4], which states that small models get stuck in infinite tool-calling loops because they cannot reason about what \"done\" actually means.\n\nReasoning and Completion:\nAgentic loops require a model to accurately assess whether a task is complete and to recognize its own failure states [4]. Small models fail to meet this requirement, leading to infinite loops and poor performance.\n\nComparison with Large Models:\nIn contrast, large language models with more parameters (up to 20B) are often superior for agentic workloads, as they can provide schema- and API-constrained accuracy [5].\n\nConclusion:\nThe main limits of small open LLMs in agentic workflows are their inability to reason about completion and failure states, leading to infinite loops and poor performance. These limitations are a result of the 8B wall, where small models struggle to meet the demands of agentic tasks.\n\nRecommendations:\nFor agentic workflows, it is recommended to use larger language models (up to 20B parameters) that can provide better performance and accuracy. However, for schema- and API-constrained accuracy, small language models (1-12B params) can be sufficient and even superior [5]."
+}

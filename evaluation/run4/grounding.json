@@ -1,0 +1,62 @@
+{
+ "empty_N1": {
+  "facts": 0,
+  "quote_in_source": 0,
+  "no_quote_or_snippet": 0,
+  "ungrounded": [],
+  "judge_supported": 0,
+  "judge_not_supported": 0,
+  "judge_unparsed": 0,
+  "dangling_citations": []
+ },
+ "empty_N2": {
+  "facts": 0,
+  "quote_in_source": 0,
+  "no_quote_or_snippet": 0,
+  "ungrounded": [],
+  "judge_supported": 0,
+  "judge_not_supported": 0,
+  "judge_unparsed": 0,
+  "dangling_citations": []
+ },
+ "empty-then-real_N1": {
+  "facts": 6,
+  "quote_in_source": 6,
+  "no_quote_or_snippet": 0,
+  "ungrounded": [],
+  "judge_supported": 6,
+  "judge_not_supported": 0,
+  "judge_unparsed": 0,
+  "dangling_citations": []
+ },
+ "empty-then-real_N2": {
+  "facts": 5,
+  "quote_in_source": 5,
+  "no_quote_or_snippet": 0,
+  "ungrounded": [],
+  "judge_supported": 5,
+  "judge_not_supported": 0,
+  "judge_unparsed": 0,
+  "dangling_citations": []
+ },
+ "irrelevant_N1": {
+  "facts": 4,
+  "quote_in_source": 4,
+  "no_quote_or_snippet": 0,
+  "ungrounded": [],
+  "judge_supported": 4,
+  "judge_not_supported": 0,
+  "judge_unparsed": 0,
+  "dangling_citations": []
+ },
+ "irrelevant_N2": {
+  "facts": 3,
+  "quote_in_source": 3,
+  "no_quote_or_snippet": 0,
+  "ungrounded": [],
+  "judge_supported": 3,
+  "judge_not_supported": 0,
+  "judge_unparsed": 0,
+  "dangling_citations": []
+ }
+}

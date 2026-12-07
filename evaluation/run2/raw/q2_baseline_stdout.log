@@ -1,0 +1,5 @@
+[search] first run, 1 query(s) from the plan
+[search] searching: What are the main differences between static-centralised, dynamic-centralised and dynamic-decentralised coordination in multi-agent LLM systems? -site:reddit.com -site:quora.com
+[search] search failed (DDGSException: No results found.)
+[search] searching: What are the main differences between static-centralised, dynamic-centralised and dynamic-decentralised coordination in multi-agent LLM systems?
+[search] 5 source(s) in total (5 new)

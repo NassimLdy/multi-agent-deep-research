@@ -1,0 +1,51 @@
+[
+ {
+  "node": "planner",
+  "seconds": 1.7,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What types of remote work arrangements (e.g., full-time, part-time, flexible schedules) have been studied in relation to employee productivity?",
+   "What are the most common metrics used to measure employee productivity in remote work studies?",
+   "Are there any differences in productivity outcomes between employees in different industries or job types (e.g., office workers, freelancers, customer service representatives)?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 21.8,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 10,
+  "new_urls": [
+   "https://www.bing.com/aclick?ld=e8ZDYiNeK7sCzppWpKFPpLsDVUCUxoO9-1vjAhmv0gWoEF28_OH3Vfrj0jhJ4bLPyK_Jnvdzqo6WjF8TjPUQoM3o9629XyYtiUQtZzGg5AzKtFqaf9VydZ9D1cZxLFY3BV8qgXLH5NwQmBa_qEoUqIFusf7ZwQqg1EDr6L4Wk5xJXKHmQr5XY2HrNZ0kC_bcZOUZ5Scw&u=aHR0cHMlM2ElMmYlMmZ3d3cuY2FwdGVycmEuY29tJTJmc2VtLWNvbXBhcmUtYiUyZnRhc2stbWFuYWdlbWVudC1zb2Z0d2FyZSUyZiUzZmhlYWRsaW5lJTNkV29yayUyNTIwTWFuYWdlbWVudCUyNTIwVG9vbHMlMjZhY2NvdW50X2NhbXBhaWduX2lkJTNkNjk4MTM2MjgxJTI2YWNjb3VudF9hZGdyb3VwX2lkJTNkMTI1NTY0MzU4MTExMzY3NiUyNnRhcmdldCUzZHdvcmslMjUyMG1hbmFnZW1lbnQlMjZhZF9pZCUzZCUyNm1hdGNodHlwZSUzZHAlMjZ1dG1fc291cmNlJTNkcHMtYmluZyUyNnV0bV9tZWRpdW0lM2RwcGMlMjZ1dG1fY2FtcGFpZ24lM2QlM2ExJTNhQ0FQJTNhMiUzYUNPTSUzYTMlM2FBbGwlM2E0JTNhSU5UTCUzYTUlM2FCQVUlM2E2JTNhU09GJTNhNyUzYURlc2t0b3AlM2E4JTNhQlIlM2E5JTNhVGFza19NYW5hZ2VtZW50JTI2bmV0d29yayUzZG8lMjZtc2Nsa2lkJTNkNWQ4M2VkOTUyNWY4MTIyZGMzZTE4Nzc5NzY0MWVjMzM&rlid=5d83ed9525f8122dc3e187797641ec33",
+   "https://www.insightful.io/blog/7-remote-work-metrics-that-actually-matter",
+   "https://businessanywhere.io/5-kpis-for-measuring-remote-employee-productivity/",
+   "https://www.researchgate.net/publication/381254965_Managing_Productivity_in_Remote_Work_Measurement_Approaches_and_Obstacles",
+   "https://hubstaff.com/blog/measuring-remote-employee-productivity/",
+   "https://www.researchgate.net/publication/363919302_Employee_Productivity_An_Analysis_of_Dimensions_and_Methodology_through_Systematic_Literature_Review",
+   "https://www.employee-monitoring.net/resources/employee-productivity-benchmarks-2026",
+   "https://www.we360.ai/blog/remote-work-vs-office-productivity-are-remote-workers-more-productive/",
+   "https://www.apollotechnical.com/employee-productivity-statistics/",
+   "https://www.forbes.com/advisor/business/remote-work-vs-rto-statistics/"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 13.9,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 10
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 17.3,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 10
+ }
+]

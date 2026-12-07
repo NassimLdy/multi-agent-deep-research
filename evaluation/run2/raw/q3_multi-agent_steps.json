@@ -1,0 +1,54 @@
+[
+ {
+  "node": "planner",
+  "seconds": 1.7,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the key components of a multi-agent system that contribute to reduced hallucinations in LLM-based research?",
+   "How do different types of multi-agent architectures (e.g., centralized, decentralized, hybrid) impact hallucination rates in LLM-based research?",
+   "What are the most effective strategies for integrating multi-agent systems with LLMs to minimize hallucinations, and what are their limitations?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 20.6,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 13,
+  "new_urls": [
+   "https://www.bing.com/aclick?ld=e8w4I7Y4CAPOl8YC5n0PjBCTVUCUz5VBHG5_O5XOtLEMmKDMfDsrEgOpDgASDyFRdYIvgGlFz5_Z-t0C-JtzIrBORIjSZi2iEu4lNH3vJE3gIxbhzVwqRzJXiz993VQ0fTKrMuYB3GuuPCupBgFVqZ3EMh6NnjvTf6lwY2P-fraP7rtoZQrBq8qv0w3ujLUbRrMhfkAw&u=aHR0cHMlM2ElMmYlMmZzb2xhY2UuY29tJTJmbHAlMmZwcmluY2lwbGVzLWFnZW50aWMtZGVzaWduJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX2NhbXBhaWduJTNkaW50ZWdyYXRpb25fcmVpbWFnaW5lZF9hZ2VudGljX2FpX2Z5MjclMjZ1dG1fY29udGVudCUzZGJpbmctc2VhcmNoLXdwLXByaW5jaXBsZXMtb2YtYWdlbnRpYy1kZXNpZ24tYXBhYyUyNnV0bV90ZXJtJTNkbXVsdGklMjUyMGFnZW50JTI1MjBzeXN0ZW0lMjZtc2Nsa2lkJTNkMDEzNzhkYjIwMmU1MTQyYjg3YzJlNzVlMjM5MDIzMTA&rlid=01378db202e5142b87c2e75e23902310",
+   "https://link.springer.com/article/10.1007/s44336-024-00009-2",
+   "https://arxiv.org/html/2501.13946v1",
+   "https://www.mdpi.com/2078-2489/16/7/517",
+   "https://link.springer.com/chapter/10.1007/978-3-032-15632-7_9",
+   "https://arxiv.org/html/2601.01743v1",
+   "https://link.springer.com/article/10.1007/s10489-026-07340-9",
+   "https://arxiv.org/html/2402.01680v2",
+   "https://dl.acm.org/doi/10.1145/3806262.3806263",
+   "https://www.bing.com/aclick?ld=e8_k_6lHVHrszBIBclZelSdTVUCUybdUuug2zoXPDdsA7phuzQ6BDIZE2kQzU-VODs6BJW-H81i12Ji9SYcvkA0ISLOtZ4OiMqkeiRGNdf4k5rixGoQdp35-uqmMtdxiqm0X-8WTQnAbT9gYZmehDcvJGa_TQZ7nhUGqE2X8_LwVkcFS1go81G8xIpQFZ5OoGWoDfg18Dlm2kWXqkkXnVdFn2wFkc&u=aHR0cHMlM2ElMmYlMmZzb2xhY2UuY29tJTJmbHAlMmZwcmluY2lwbGVzLWFnZW50aWMtZGVzaWduJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX2NhbXBhaWduJTNkaW50ZWdyYXRpb25fcmVpbWFnaW5lZF9hZ2VudGljX2FpX2Z5MjclMjZ1dG1fY29udGVudCUzZGJpbmctc2VhcmNoLXdwLXByaW5jaXBsZXMtb2YtYWdlbnRpYy1kZXNpZ24tYXBhYyUyNnV0bV90ZXJtJTNkbXVsdGklMjUyMGFnZW50JTI1MjBzeXN0ZW0lMjZtc2Nsa2lkJTNkYzAyMzk4YTg1MWZkMTA5MDQ3MWFmMjQ0NzA3YjkyYzA&rlid=c02398a851fd1090471af244707b92c0",
+   "https://www.sciencedirect.com/science/article/pii/S0957417424025909",
+   "https://www.sciencedirect.com/science/article/pii/S0306457326003444",
+   "https://www.researchgate.net/publication/388402807_Hallucination_Mitigation_using_Agentic_AI_Natural_Language-Based_Frameworks"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 12.1,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 13
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 16.4,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 13
+ }
+]

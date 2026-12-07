@@ -1,0 +1,54 @@
+[
+ {
+  "node": "planner",
+  "seconds": 29.2,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the key characteristics of static orchestration in multi-agent LLM systems?",
+   "How do dynamic orchestration approaches differ from static orchestration in terms of adaptability and scalability?",
+   "What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 20.3,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 13,
+  "new_urls": [
+   "https://www.mdpi.com/1999-5903/18/6/326",
+   "https://odeaworks.com/blog/2026-04-05-llm-agent-orchestration-patterns/",
+   "https://arxiv.org/html/2601.13671v1",
+   "https://agents-squads.com/research/agent-orchestration-patterns/",
+   "https://www.ema.ai/additional-blogs/addition-blogs/multi-agent-llm-orchestration-guide",
+   "https://www.emergentmind.com/topics/dynamic-orchestration-strategy",
+   "https://paul4innovating.com/2026/02/25/why-static-orchestrators-fail-and-why-dynamic-orchestrators-thrive/",
+   "https://blog.n8n.io/process-orchestration/",
+   "https://www.ijaidr.com/papers/2024/1/1591.pdf",
+   "https://www.bing.com/aclick?ld=e8eGRkWx0X5V5hDU9C0kQu7TVUCUwU99bpvzWgWL0Wl3KN6AJJEipBiAAFSQY-x8m0kE7SDnZBA_3SNULr6cmePD0kOc4dRXiyjT9syQuF9NZObf7mb49tBvzDA49_icTvSR5dJ2izdfpffBuvzZc5tpUdd-Dw_0tR6a5iYJ0SR29vBN3iINr4pGTC0fz_9kKaz2KlxdUlApSnC_5bQ4ecmUgAT2w&u=aHR0cHMlM2ElMmYlMmZzb2xhY2UuY29tJTJmbHAlMmZwcmluY2lwbGVzLWFnZW50aWMtZGVzaWduJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX2NhbXBhaWduJTNkaW50ZWdyYXRpb25fcmVpbWFnaW5lZF9hZ2VudGljX2FpX2Z5MjclMjZ1dG1fY29udGVudCUzZGJpbmctc2VhcmNoLXdwLXByaW5jaXBsZXMtb2YtYWdlbnRpYy1kZXNpZ24tYXBhYyUyNnV0bV90ZXJtJTNkbXVsdGklMjUyMGFnZW50JTI1MjBzeXN0ZW0lMjZtc2Nsa2lkJTNkMTk4NGJhMjZmMzAxMWZlOTgzOThkMGNhZDIxMjVkMTI&rlid=1984ba26f3011fe98398d0cad2125d12",
+   "https://www.bing.com/aclick?ld=e87nkeiSXl0OWO-RsCpXjx3zVUCUyLakpvfBXy-adMY4DyR__S5ujhsUTUIXsnBOXFNT6wKPc0hvwUq6V-bnx1EhBvBqmvJX46S4ycstFPK4Kcp8tCHd9IxRic4xlsM950838YvNxsqo23oYDbqsVW_D0QC3HHmEKbwSIlJOzgMFJ8-uTQn3YYoMy2XdUklkeU2iSWbJNbIkkdeumsqiRezjTgvjQ&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDA3ODEyNDY4MSUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTA5NDc0NzIyOCUyNmRzX2FfY2lkJTNkODExNTMyNDIwNSUyNmRzX2FfY2FpZCUzZDIzOTkzNDg4NDY4JTI2ZHNfYV9hZ2lkJTNkMTk4NzM3NzAyNzgwJTI2ZHNfYV9saWQlM2Rrd2QtMjM2OTgwMzkwMzgyNiUyNiUyNmRzX2VfYWRpZCUzZDgwOTUxNjkxMTY2NTc1JTI2ZHNfZV90YXJnZXRfaWQlM2Rrd2QtODA5NTE5NDk3OTk5NzklM2Fsb2MtOSUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmd3d3LnNlcnZpY2Vub3cuY29tJTJmYXUlMmZzdGFuZGFyZCUyZnJlc291cmNlLWNlbnRlciUyZnNvbHV0aW9uLWJyaWVmJTJmc2ItYWktb3JjaGVzdHJhdGlvbi5odG1sJTNmY2FtcGlkJTNkMzA3NzIxJTI2Y2lkJTNkcCUzYXBsZmQlM2FkZyUzYW5iJTNhcHJzcCUzYXBociUzYWJpbmdfZW5fcGxhdC1haS1vcmNoZXN0cmF0aW9uJTNhYXBhYyUzYWFueiUyNnNfa3djaWQlM2RBTCExMTY5MiEzISFwISFvISFhaSUyNTIwYWdlbnQlMjUyMG9yY2hlc3RyYXRpb24lMjZkc19jJTNkQklOR19BUEFDX0FOWl9FTl9ERU1BTkRHRU5fUExGRF9QUlNQX05vbkJyYW5kX1BIUl9QTEFULUFJLU9yY2hlc3RyYXRpb24tR28tQmlnJTI2Y21jaWQlM2QyMzk5MzQ4ODQ2OCUyNmRzX2FnJTNkUExGRF9QTEFUX0FJLU9yY2hlc3RyYXRpb25fQUktQWdlbnQtT3JjaGVzdHJhdGlvbl9Hby1CaWdfUEhSJTI2Y21waWQlM2QxOTg3Mzc3MDI3ODAlMjZkc19raWRzJTNkMjM2OTgwMzkwMzgyNiUyNmdjbGlkJTNkNmFhODUzNWVlYTE5MTQxN2QzM2IzOWIyY2IwYTAzYzklMjZnY2xzcmMlM2QzcC5kcyUyNiUyNm1zY2xraWQlM2Q2YWE4NTM1ZWVhMTkxNDE3ZDMzYjM5YjJjYjBhMDNjOSUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZEJJTkdfQVBBQ19BTlpfRU5fREVNQU5ER0VOX1BMRkRfUFJTUF9Ob25CcmFuZF9QSFJfUExBVC1BSS1PcmNoZXN0cmF0aW9uLUdvLUJpZyUyNnV0bV90ZXJtJTNkYWklMjUyMGFnZW50JTI1MjBvcmNoZXN0cmF0aW9uJTI2dXRtX2NvbnRlbnQlM2RQTEZEX1BMQVRfQUktT3JjaGVzdHJhdGlvbl9BSS1BZ2VudC1PcmNoZXN0cmF0aW9uX0dvLUJpZ19QSFI&rlid=6aa8535eea191417d33b39b2cb0a03c9",
+   "https://www.bing.com/aclick?ld=e8II7Y_ZLaokISVtnemHS_MjVUCUwaij9P9THmA3GhdXYCzBAelQ_zOWut81sUx00A2vg_QNsPaxtKpC9ZkuvKEkTSSIv-hQ8gqFq-eQAKYcKHQYtp_7ywUBIyqxFLb4qrrzknrkRuDiRh_hdxup6Z8jW_F-8dWdTOwpOWBXJ5L85YK3_0Dt1PsZ-z1h60ZbgZ5blALVtjxdR4d9JuUbwpo-vsj5o&u=aHR0cHMlM2ElMmYlMmZ3d3cuc3BsdW5rLmNvbSUyZmVuX3VzJTJmZm9ybSUyZjUtYmlnLW15dGhzLW9mLWFpLWFuZC1tYWNoaW5lLWxlYXJuaW5nLWRlYnVua2VkLmh0bWwlM2Z1dG1fY2FtcGFpZ24lM2RiaW5nX2FwYWNfZW5fc2VhcmNoX2dlbmVyaWNfb2JzZXJ2YWJpbGl0eV9pdCUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jb250ZW50JTNkVGhpbmdzX3RvX0tub3dfQWJvdXRfQWdlbnRpY19BSSUyNnV0bV90ZXJtJTNkYWdlbnRpYyUyNTIwYWklMjZkZXZpY2UlM2RjJTI2X2J0JTNkNzExOTM2NjEwNjI4MDUlMjZfYm0lM2RwJTI2bXNjbGtpZCUzZGJjZmExZDI1ZDJmNzFkZmEzMTI3NzdjOWYzZTQ3OGNi&rlid=bcfa1d25d2f71dfa312777c9f3e478cb",
+   "https://garden-heymhk.com/05-ai-mechanisms/atoms/05-atom--static-vs-dynamic-orchestration"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 8.4,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 13
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 15.8,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 13
+ }
+]

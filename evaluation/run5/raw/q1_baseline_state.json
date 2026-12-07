@@ -1,0 +1,31 @@
+{
+ "question": "What are the main differences between retrieval-augmented generation and fine-tuning for adding domain knowledge to LLMs?",
+ "sources": [
+  {
+   "title": "RAG Vs Fine-Tuning for Enhancing LLM Performance",
+   "url": "https://www.geeksforgeeks.org/nlp/rag-vs-fine-tuning-for-enhancing-llm-performance/",
+   "snippet": "Large Language Models (LLMs) can be adapted for specific tasks and domains using techniques such as Retrieval-Augmented Generation (RAG) and Fine-tuning. RAG enhances an LLM by retrieving relevant information from external knowledge sources at the time of generating a response, while fine-tuning adapts the model's parameters using task-specific training data. Although both approaches improve ..."
+  },
+  {
+   "title": "RAG vs. fine-tuning - IBM",
+   "url": "https://www.ibm.com/think/topics/rag-vs-fine-tuning",
+   "snippet": "RAG vs. fine-tuning Retrieval augmented generation (RAG) and fine-tuning are two methods enterprises can use to get more value out of large language models (LLMs). Both work by tailoring the LLM to the specific use cases, but the methodologies behind them differ significantly."
+  },
+  {
+   "title": "RAG vs Fine-Tuning: Choosing the Right AI Approach | Kairntech",
+   "url": "https://kairntech.com/blog/articles/retrieval-augmented-generation-vs-fine-tuning-choosing-the-right-approach/",
+   "snippet": "Table of content RAG vs fine-tuning: which should you choose? RAG vs Fine-Tuning: The Short Answer Why Generic LLMs Aren't Enough for Enterprises What Is Retrieval-Augmented Generation (RAG)? What Is Fine-Tuning? RAG vs Fine-Tuning: Key Differences Which Method Is Better for Real-Time and Dynamic Data? Cost of RAG vs Fine-Tuning ..."
+  },
+  {
+   "title": "RAG vs. fine-tuning",
+   "url": "https://www.redhat.com/en/topics/ai/rag-vs-fine-tuning",
+   "snippet": "Retrieval-augmented generation (RAG) vs. fine-tuning Both RAG and fine-tuning aim to improve large language models (LLMs). RAG does this without modifying the underlying LLM, while fine-tuning requires adjusting the weights and parameters of an LLM. Often, you can customize a model by using both fine-tuning and RAG architecture ..."
+  },
+  {
+   "title": "Comparing Retrieval Augmented Generation and fine-tuning",
+   "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html",
+   "snippet": "Learn about the advantages and disadvantages of Retrieval Augmented Generation and fine-tuning and learn about how you can combine these approaches on AWS."
+  }
+ ],
+ "body": "**Retrieval-Augmented Generation (RAG) vs Fine-Tuning: Main Differences**\n\nLarge Language Models (LLMs) can be adapted for specific tasks and domains using various techniques, including Retrieval-Augmented Generation (RAG) and Fine-tuning. While both approaches aim to enhance LLM performance, they differ significantly in their methodologies.\n\n**Key Differences**\n\nAccording to [1], RAG enhances an LLM by retrieving relevant information from external knowledge sources at the time of generating a response, whereas fine-tuning adapts the model's parameters using task-specific training data. This suggests that RAG is a more dynamic and flexible approach, as it can incorporate new information on the fly, whereas fine-tuning requires a static dataset.\n\nIn contrast, fine-tuning requires adjusting the weights and parameters of an LLM, as stated in [4]. This implies that fine-tuning is a more invasive approach, which can be beneficial for certain tasks but may also lead to overfitting.\n\n**Choosing the Right Approach**\n\nWhen deciding between RAG and fine-tuning, it is essential to consider the specific use case and requirements. As mentioned in [3], RAG is particularly suitable for real-time and dynamic data, whereas fine-tuning may be more effective for tasks that require a more static and stable model.\n\nIn conclusion, the main differences between RAG and fine-tuning lie in their methodologies and applications. RAG is a more dynamic and flexible approach that incorporates external knowledge sources, while fine-tuning is a more invasive approach that adapts the model's parameters using task-specific training data. By understanding these differences, researchers and practitioners can choose the most suitable approach for their specific needs.\n\nReferences:\n\n[1] RAG Vs Fine-Tuning for Enhancing LLM Performance\n[2] RAG vs. fine-tuning - IBM\n[3] RAG vs Fine-Tuning: Choosing the Right AI Approach | Kairntech\n[4] RAG vs. fine-tuning\n[5] Comparing Retrieval Augmented Generation and fine-tuning"
+}

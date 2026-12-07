@@ -1,0 +1,64 @@
+{
+ "question": "What is the evidence on the effect of remote work on employee productivity?",
+ "plan": [
+  "What types of remote work arrangements (e.g., full-time, part-time, flexible schedules) have been studied in relation to employee productivity?",
+  "What are the most common metrics used to measure employee productivity in remote work studies?",
+  "Are there any differences in productivity outcomes between employees in different industries or job types (e.g., office workers, freelancers, customer service representatives)?"
+ ],
+ "sources": [
+  {
+   "title": "AdTop 10 Work Management Tools - Free List of the Top Products",
+   "url": "https://www.bing.com/aclick?ld=e8ZDYiNeK7sCzppWpKFPpLsDVUCUxoO9-1vjAhmv0gWoEF28_OH3Vfrj0jhJ4bLPyK_Jnvdzqo6WjF8TjPUQoM3o9629XyYtiUQtZzGg5AzKtFqaf9VydZ9D1cZxLFY3BV8qgXLH5NwQmBa_qEoUqIFusf7ZwQqg1EDr6L4Wk5xJXKHmQr5XY2HrNZ0kC_bcZOUZ5Scw&u=aHR0cHMlM2ElMmYlMmZ3d3cuY2FwdGVycmEuY29tJTJmc2VtLWNvbXBhcmUtYiUyZnRhc2stbWFuYWdlbWVudC1zb2Z0d2FyZSUyZiUzZmhlYWRsaW5lJTNkV29yayUyNTIwTWFuYWdlbWVudCUyNTIwVG9vbHMlMjZhY2NvdW50X2NhbXBhaWduX2lkJTNkNjk4MTM2MjgxJTI2YWNjb3VudF9hZGdyb3VwX2lkJTNkMTI1NTY0MzU4MTExMzY3NiUyNnRhcmdldCUzZHdvcmslMjUyMG1hbmFnZW1lbnQlMjZhZF9pZCUzZCUyNm1hdGNodHlwZSUzZHAlMjZ1dG1fc291cmNlJTNkcHMtYmluZyUyNnV0bV9tZWRpdW0lM2RwcGMlMjZ1dG1fY2FtcGFpZ24lM2QlM2ExJTNhQ0FQJTNhMiUzYUNPTSUzYTMlM2FBbGwlM2E0JTNhSU5UTCUzYTUlM2FCQVUlM2E2JTNhU09GJTNhNyUzYURlc2t0b3AlM2E4JTNhQlIlM2E5JTNhVGFza19NYW5hZ2VtZW50JTI2bmV0d29yayUzZG8lMjZtc2Nsa2lkJTNkNWQ4M2VkOTUyNWY4MTIyZGMzZTE4Nzc5NzY0MWVjMzM&rlid=5d83ed9525f8122dc3e187797641ec33",
+   "snippet": "Easily Find The Work Management Tools You're Looking For w/ Our Comparison Grid. Find the Best Work Management Tools That Will Help You Do, What You Do, Better. Top Rated Software \u00b7 Top-Rated Systems \u00b7 Compare Leading Tools Types: Task Planning, Task Tracking, Task Scheduling, Time Tracking, Progress Tracking"
+  },
+  {
+   "title": "7 Remote Work Metrics That Matter Most (and 3 to Drop)",
+   "url": "https://www.insightful.io/blog/7-remote-work-metrics-that-actually-matter",
+   "snippet": "Learn which remote work metrics reveal real performance and which ones you can safely ditch. This guide shows managers how to focus on the numbers that matter most."
+  },
+  {
+   "title": "5 KPIs for Measuring Remote Employee Productivity",
+   "url": "https://businessanywhere.io/5-kpis-for-measuring-remote-employee-productivity/",
+   "snippet": "Sep 16, 2025 \u00b7 By focusing on five key performance indicators \u2013 task completion rate, quality of work, employee satisfaction, collaboration and communication, and work-life balance \u2013 you can gain a well-rounded understanding of how your remote team is performing."
+  },
+  {
+   "title": "Managing Productivity in Remote Work: Measurement ... -...",
+   "url": "https://www.researchgate.net/publication/381254965_Managing_Productivity_in_Remote_Work_Measurement_Approaches_and_Obstacles",
+   "snippet": "Jun 7, 2024 \u00b7 Common metrics include task completion time, output quality, work hours, collaboration effectiveness, meeting efficiency, and employee engagement."
+  },
+  {
+   "title": "How to Measure Productivity of Remote Workers in 2026 | Hubstaff",
+   "url": "https://hubstaff.com/blog/measuring-remote-employee-productivity/",
+   "snippet": "Jan 17, 2025 \u00b7 Learn how to measure remote worker productivity with actionable metrics, strategies, and tools in this detailed guide."
+  },
+  {
+   "title": "Employee Productivity: An Analysis of Dimensions and Methodology...",
+   "url": "https://www.researchgate.net/publication/363919302_Employee_Productivity_An_Analysis_of_Dimensions_and_Methodology_through_Systematic_Literature_Review",
+   "snippet": "Sep 29, 2022 \u00b7 Our comparison and analysis suggest that there definitely exist a relation between these two but the impact and effect of training practices on employee productivity varies for different industry."
+  },
+  {
+   "title": "Employee Productivity Benchmarks 2026 | E-Monitor",
+   "url": "https://www.employee-monitoring.net/resources/employee-productivity-benchmarks-2026",
+   "snippet": "Mar 31, 2026 \u00b7 Employee Productivity Benchmarks by Industry: 2026 Data Employee productivity benchmarks vary by industry because of differences in task structure, compliance overhead, and meeting culture. A BPO agent handling tickets for 7 hours has a different productive-time profile than a financial analyst preparing quarterly reports."
+  },
+  {
+   "title": "Remote Worker Productivity: What the Real Data Shows (2026)",
+   "url": "https://www.we360.ai/blog/remote-work-vs-office-productivity-are-remote-workers-more-productive/",
+   "snippet": "Sep 4, 2026 \u00b7 Remote Work Remote Work vs Office Productivity: Are Remote Workers More Productive? What does the real data say about remote worker productivity? Explore research-backed insights on remote and hybrid work, productivity, employee retention, and the metrics businesses should track to measure performance effectively."
+  },
+  {
+   "title": "7 Employee Productivity Statistics You Need to Know",
+   "url": "https://www.apollotechnical.com/employee-productivity-statistics/",
+   "snippet": "Feb 16, 2026 \u00b7 87 employee productivity statistics for 2026. Data on engagement, AI, burnout, remote work, and meetings from Gallup, BLS, and McKinsey. Updated and sourced."
+  },
+  {
+   "title": "Remote Work vs. RTO: What 14 Studies Actually Say - Forbes",
+   "url": "https://www.forbes.com/advisor/business/remote-work-vs-rto-statistics/",
+   "snippet": "Jun 18, 2026 \u00b7 We reviewed 14 studies on remote work, productivity, flexibility and return-to-office policies to separate fact from fiction and reveal what the data actually says."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 0,
+ "final_report": "# Research report: What is the evidence on the effect of remote work on employee productivity?\n\n## Summary\nTask completion time is a common metric used to measure employee productivity in remote work studies [1]. Employee productivity benchmarks vary by industry [2]. The productive-time profile of a BPO agent handling tickets for 7 hours is different from a financial analyst preparing quarterly reports [2]. The impact of training practices on employee productivity also varies by industry [3].\n\n## Findings\n\n### What types of remote work arrangements (e.g., full-time, part-time, flexible schedules) have been studied in relation to employee productivity?\n- No verified source answers this sub-question.\n\n### What are the most common metrics used to measure employee productivity in remote work studies?\n- Task completion time is a common metric used to measure employee productivity in remote work studies. [1]\n\n### Are there any differences in productivity outcomes between employees in different industries or job types (e.g., office workers, freelancers, customer service representatives)?\n- Employee productivity benchmarks vary by industry. [2]\n- A BPO agent handling tickets for 7 hours has a different productive-time profile than a financial analyst preparing quarterly reports. [2]\n- The impact and effect of training practices on employee productivity varies for different industry. [3]\n\n## Limitations\n\n- No verified source answered: What types of remote work arrangements (e.g., full-time, part-time, flexible schedules) have been studied in relation to employee productivity?\n\n## References\n[1] Managing Productivity in Remote Work: Measurement ... -... - https://www.researchgate.net/publication/381254965_Managing_Productivity_in_Remote_Work_Measurement_Approaches_and_Obstacles\n[2] Employee Productivity Benchmarks 2026 | E-Monitor - https://www.employee-monitoring.net/resources/employee-productivity-benchmarks-2026\n[3] Employee Productivity: An Analysis of Dimensions and Methodology... - https://www.researchgate.net/publication/363919302_Employee_Productivity_An_Analysis_of_Dimensions_and_Methodology_through_Systematic_Literature_Review"
+}

@@ -1,0 +1,43 @@
+[
+ {
+  "agent": "planner",
+  "prompt": "\nOriginal research question:\nHow is memory used in multi-agent LLM systems?\n\nCreate 3 to 5 distinct, useful research sub-questions.\nReturn only this JSON object, with plain text strings in the list:\n{\"plan\": [\"sub-question 1\", \"sub-question 2\", \"sub-question 3\"]}\n",
+  "options": {
+   "system": "\nPlanning Agent in a multi-agent research system.\nBreak the user's research question into 3 to 5 clear, specific, distinct\nsub-questions that can be investigated through web research.\nReturn valid JSON in exactly this format, with plain text strings only:\n{\"plan\": [\"first sub-question?\", \"second sub-question?\", \"third sub-question?\"]}\n",
+   "json_mode": true,
+   "temperature": 0
+  },
+  "response": "{\n  \"plan\": [\n    \"What are the primary memory architectures used in multi-agent LLM systems?\",\n    \"How do multi-agent LLM systems manage memory allocation and deallocation?\",\n    \"What are the trade-offs between memory usage and performance in multi-agent LLM systems?\"\n  ]\n}",
+  "seconds": 1.2
+ },
+ {
+  "agent": "search",
+  "prompt": "Research question: How is memory used in multi-agent LLM systems?\n\nA first web search was not good enough. Still missing:\nNo usable sources found. Search for sources from reliable sites.\n\nWrite 2 or 3 short web search queries that would find the missing information.\nWord them differently from the text above.\nWrite one query per line. No numbering. No quotes.",
+  "options": {
+   "system": "You write web search queries for a research assistant. Reply with the queries only.",
+   "temperature": 0
+  },
+  "response": "Memory management in multi-agent large language models\nMulti-agent LLM memory usage research studies\nMemory allocation strategies for distributed LLM architectures",
+  "seconds": 0.2
+ },
+ {
+  "agent": "search",
+  "prompt": "Research question: How is memory used in multi-agent LLM systems?\n\nA first web search was not good enough. Still missing:\nNo usable sources found. Search for sources from reliable sites.\n\nWrite 2 or 3 short web search queries that would find the missing information.\nWord them differently from the text above.\nWrite one query per line. No numbering. No quotes.",
+  "options": {
+   "system": "You write web search queries for a research assistant. Reply with the queries only.",
+   "temperature": 0
+  },
+  "response": "Memory management in multi-agent large language models\nMulti-agent LLM memory usage research studies\nMemory allocation strategies for distributed LLM architectures",
+  "seconds": 0.5
+ },
+ {
+  "agent": "search",
+  "prompt": "Research question: How is memory used in multi-agent LLM systems?\n\nA first web search was not good enough. Still missing:\nNo usable sources found. Search for sources from reliable sites.\n\nWrite 2 or 3 short web search queries that would find the missing information.\nWord them differently from the text above.\nWrite one query per line. No numbering. No quotes.",
+  "options": {
+   "system": "You write web search queries for a research assistant. Reply with the queries only.",
+   "temperature": 0
+  },
+  "response": "Memory management in multi-agent large language models\nMulti-agent LLM memory usage research studies\nMemory allocation strategies for distributed LLM architectures",
+  "seconds": 0.6
+ }
+]

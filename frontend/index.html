@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Owl</title>
+<link rel="icon" href="owl.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="brand">
+      <span class="logo-tile"><img src="owl.png" alt="" width="32" height="32"></span>
+      <span class="brand-name">Research Owl</span>
+      <span class="brand-by">by Team SE-3</span>
+    </div>
+    <div class="system">
+      <p class="system-status"><span id="status-dot" class="dot dot-unknown" aria-hidden="true"></span><span id="status-text">Checking the system…</span></p>
+      <button id="start-llm" class="link-button" type="button" hidden>Start the model on OzSTAR</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="ask-h">
+  <div class="wrap">
+    <h1 id="ask-h">What do you want to <span class="underline">find out</span>?</h1>
+    <p class="hero-sub">Four agents plan, search, check and write. Every source is checked before anything goes into your report.</p>
+    <form id="ask-form" class="ask">
+      <div class="ask-box">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="#5F6068" stroke-width="2"></circle><path d="M16 16l4.5 4.5" stroke="#5F6068" stroke-width="2" stroke-linecap="round"></path></svg>
+        <label for="question" class="visually-hidden">Research question</label>
+        <textarea id="question" rows="1" maxlength="500" placeholder="Type your research question here" required></textarea>
+      </div>
+      <button id="run" class="button-primary" type="submit">Start research</button>
+    </form>
+    <p class="hero-meta"><span><span id="char-count">0</span> / 500 characters</span><span id="form-error" class="form-error" role="alert"></span></p>
+  </div>
+</section>
+
+<main class="wrap main">
+  <section class="left" aria-labelledby="progress-h">
+    <div class="owl-note">
+      <img src="owl.png" alt="" width="76" height="76">
+      <div class="bubble" role="status" aria-live="polite">
+        <span class="bubble-label">Owl's note</span>
+        <span id="owl-says">Ask me anything. I check every source before anything gets written.</span>
+      </div>
+    </div>
+
+    <div>
+      <h2 id="progress-h">Progress</h2>
+      <ol id="steps" class="steps"></ol>
+    </div>
+
+    <div>
+      <h2>Activity</h2>
+      <p id="activity-empty" class="muted">Nothing yet. Each agent adds a line here as it works.</p>
+      <ol id="activity" class="activity" role="log" aria-label="Agent activity" hidden></ol>
+    </div>
+  </section>
+
+  <section class="right" aria-labelledby="report-h">
+    <div class="report-head">
+      <div class="report-title-row">
+        <h2 id="report-h">Report</h2>
+        <span id="in-progress" class="tag tag-yellow" hidden><span class="dot dot-yellow" aria-hidden="true"></span>In progress</span>
+      </div>
+      <button id="download" class="button-outline" type="button" hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        Download as Word (.docx)
+      </button>
+    </div>
+
+    <article class="report">
+      <div id="report-empty" class="report-empty">
+        <span class="skeleton skeleton-title" aria-hidden="true"></span>
+        <span class="skeleton" aria-hidden="true"></span>
+        <span class="skeleton skeleton-short" aria-hidden="true"></span>
+        <span class="skeleton skeleton-half" aria-hidden="true"></span>
+        <p id="report-waiting" class="muted">Nothing written yet.</p>
+      </div>
+
+      <div id="report-body" class="report-body" hidden>
+        <div class="report-top">
+          <h3 id="report-question"></h3>
+          <div id="report-chips" class="chips"></div>
+        </div>
+        <div id="report-text" class="report-text"></div>
+        <div id="gaps-section" class="report-section" hidden>
+          <h4>Still unanswered</h4>
+          <ul id="report-gaps" class="notes"></ul>
+        </div>
+        <div class="report-section report-sources">
+          <h4>Sources</h4>
+          <ol id="report-sources"></ol>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="wrap">Your browser only talks to the Research Owl backend. The research runs on the OzSTAR supercomputer. Owl icon: [artist and source, credit required].</p>
+</footer>
+
+<dialog id="token-dialog" aria-labelledby="token-h">
+  <form id="token-form" class="token-form">
+    <h2 id="token-h">Connect to Research Owl</h2>
+    <p>Paste the access token from <code>RO_TOKEN</code> in <code>~/.env</code> on OzSTAR. It's kept in this browser tab only.</p>
+    <label for="token-input">Access token</label>
+    <input id="token-input" type="password" autocomplete="off" required minlength="16">
+    <p id="token-error" class="form-error" role="alert"></p>
+    <button class="button-primary" type="submit">Connect</button>
+  </form>
+</dialog>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+{
+ "question": "How do solid-state batteries differ from lithium-ion batteries, and what challenges delay their commercialisation?",
+ "plan": [
+  "What are the key differences in chemistry and design between solid-state batteries and lithium-ion batteries?",
+  "What are the primary challenges hindering the widespread adoption of solid-state batteries in the market?",
+  "How do the safety features of solid-state batteries compare to those of lithium-ion batteries, and what implications does this have for commercialisation?"
+ ],
+ "sources": [
+  {
+   "title": "Solid-State Battery vs. Lithium-Ion: The Complete Comparison",
+   "url": "https://www.intelligentliving.co/solid-state-battery-vs-lithium-ion/",
+   "snippet": "Aug 3, 2026 \u00b7 Solid state battery vs lithium ion: double the EV range with better safety. Compare energy density, charging speed, cost, lifespan, and availability."
+  },
+  {
+   "title": "Solid-State vs Lithium-Ion: 7 Key Differences and Costs",
+   "url": "https://www.ufinebattery.com/blog/solid-state-battery-vs-lithium-ion-a-comparative-analysis/",
+   "snippet": "Nov 18, 2025 \u00b7 Learn the key differences between solid state battery vs lithium ion, including charging speed, lifespan, and cost analysis. In the solid state battery vs lithium ion debate, emerging data shows solid-state offers 2-3x higher energy density but costs 8x more to produce."
+  },
+  {
+   "title": "Battery chemistry in EVs: Lithium-ion vs. solid-state batteries",
+   "url": "https://www.engineermd.com/2026/05/battery-chemistry-in-evs-lithium-ion-vs.html",
+   "snippet": "May 21, 2026 \u00b7 Discover the differences between lithium-ion and solid-state EV batteries, including performance, safety, charging speed, lifespan, costs, and the future of electric vehicle battery technology."
+  },
+  {
+   "title": "How Solid-State Batteries Differ From Lithium-Ion \u2013 NexusVolt",
+   "url": "https://nexusvolt.com/post/solid-state-battery-vs-lithium-ion-2026-ultimate-guide",
+   "snippet": "Apr 6, 2026 \u00b7 The fundamental difference between solid-state battery vs lithium-ion batteries lies in the electrolyte. Li-ion batteries use a liquid electrolyte, while solid-state batteries employ a solid electrolyte. This seemingly simple difference has profound implications for safety, performance, and cost."
+  },
+  {
+   "title": "Solid State Battery vs Lithium Ion: Complete Technical Comparison",
+   "url": "https://wesbattery.com/guides-solid-state-battery-vs-lithium-ion/",
+   "snippet": "Jul 2, 2026 \u00b7 Compare Solid state battery vs lithium ion batteries: energy density, charging speed, cycle life, cost & safety. Technical guide for engineers & procurement teams."
+  },
+  {
+   "title": "Challenges ahead in the development of solid-state batteries",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0378775325021913",
+   "snippet": "Dec 15, 2025 \u00b7 Critical challenges include electrolyte selection (with different families of compounds exhibiting different advantages and drawbacks), compatibility with electrode active materials and interface engineering, processing aspects and long-term performance."
+  },
+  {
+   "title": "Review on current state, challenges, and potential solutions in...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2352152X23024465",
+   "snippet": "Dec 15, 2023 \u00b7 In this review, we present a detailed account of the current state of SSB research, describe the challenges associated with these batteries, outline the potential solutions, and highlight the future research directions."
+  },
+  {
+   "title": "Is the Solid-State Battery Dream Fizzling Out in 2026? - Geeky...",
+   "url": "https://www.geeky-gadgets.com/why-solid-state-batteries-delayed/",
+   "snippet": "Jun 9, 2026 \u00b7 Major challenges hindering commercialization include material science limitations, manufacturing scalability and achieving cost competitiveness with established lithium-ion technologies."
+  },
+  {
+   "title": "Future Challenges to Address the Market Demands of...",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-12470-9_10",
+   "snippet": "Nov 2, 2022 \u00b7 In order to meet the market demands, the ASSBs should endure a step-change in its research and development, starting from the material synthesis to the novel design aspects."
+  },
+  {
+   "title": "Challenges in Solid-State Electrolyte-Based Batteries and ... -...",
+   "url": "https://link.springer.com/chapter/10.1007/978-981-96-7295-0_2",
+   "snippet": "Despite advantages, SSBs face challenges such as interfacial stability, insufficient mechanical attributes, and weak ionic conductivity at ambient temperature. This review highlights recent progress in SSB development, covering various electrolyte types, their advantages and limitations."
+  },
+  {
+   "title": "Are solid-state batteries safer than lithium-ion batteries?",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2542435122000885",
+   "snippet": "This work broadens the discussion of safety in solid-state batteries by utilizing thermodynamic models. We probe the upper bounds of heat release and temperature rise across several cell-level failure scenarios and battery configurations, including a direct comparison to Li-ion batteries."
+  },
+  {
+   "title": "Battery Safety: From Lithium-Ion to Solid-State Batteries",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2095809922006282",
+   "snippet": "SSBs employ more stable solid-state electrolytes to replace the volatile and flammable liquid electrolytes in traditional LIBs. Theoretically, the use of a solid-state electrolyte is expected to improve the battery's energy density and other performance indicators, while maintaining battery safety at a certain level [3]."
+  },
+  {
+   "title": "Solid State vs Lithium Ion: The Future of Energy Storage and Battery ...",
+   "url": "https://www.techtimes.com/articles/313774/20260106/solid-state-vs-lithium-ion-future-energy-storage-battery-technology.htm",
+   "snippet": "Explore the solid state vs lithium ion debate in this detailed battery technology comparison, highlighting differences in energy density, longevity, safety, and future energy storage potential."
+  },
+  {
+   "title": "How solid-state battery technology is changing energy storage - CAS",
+   "url": "https://www.cas.org/resources/cas-insights/solid-state-battery-technology",
+   "snippet": "New battery technologies are proliferating as demand for safe and efficient energy storage solutions increases. Solid-state batteries (SSBs) represent a major advancement in energy storage technology with the potential to overcome several limitations of traditional lithium-ion batteries (LIBs)."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 0,
+ "final_report": "# Research report: How do solid-state batteries differ from lithium-ion batteries, and what challenges delay their commercialisation?\n\n## Summary\nSolid-state batteries differ from lithium-ion batteries in that they employ a solid electrolyte, while lithium-ion batteries use a liquid electrolyte [1]. Material science limitations are a major challenge hindering commercialization of solid-state batteries [2]. Interfacial stability, insufficient mechanical attributes, and weak ionic conductivity at ambient temperature are challenges faced by solid-state batteries [3]. Solid-state batteries are theoretically expected to improve battery safety [4].\n\n## Findings\n\n### What are the key differences in chemistry and design between solid-state batteries and lithium-ion batteries?\n- Solid-state batteries employ a solid electrolyte, while lithium-ion batteries use a liquid electrolyte. [1]\n\n### What are the primary challenges hindering the widespread adoption of solid-state batteries in the market?\n- Material science limitations are a major challenge hindering commercialization of solid-state batteries. [2]\n- Interfacial stability, insufficient mechanical attributes, and weak ionic conductivity at ambient temperature are challenges faced by solid-state batteries. [3]\n\n### How do the safety features of solid-state batteries compare to those of lithium-ion batteries, and what implications does this have for commercialisation?\n- Solid-state batteries are theoretically expected to improve battery safety. [4]\n\n## References\n[1] How Solid-State Batteries Differ From Lithium-Ion \u2013 NexusVolt - https://nexusvolt.com/post/solid-state-battery-vs-lithium-ion-2026-ultimate-guide\n[2] Is the Solid-State Battery Dream Fizzling Out in 2026? - Geeky... - https://www.geeky-gadgets.com/why-solid-state-batteries-delayed/\n[3] Challenges in Solid-State Electrolyte-Based Batteries and ... -... - https://link.springer.com/chapter/10.1007/978-981-96-7295-0_2\n[4] Battery Safety: From Lithium-Ion to Solid-State Batteries - https://www.sciencedirect.com/science/article/pii/S2095809922006282"
+}

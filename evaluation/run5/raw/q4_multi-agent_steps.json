@@ -1,0 +1,55 @@
+[
+ {
+  "node": "planner",
+  "seconds": 1.7,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the primary factors contributing to the decline of bee populations, including habitat loss, pesticide use, climate change, and disease?",
+   "What are the most effective mitigation strategies for bee conservation, such as habitat restoration, integrated pest management, and bee-friendly agriculture?",
+   "What are the current research gaps and knowledge gaps in understanding the causes and consequences of bee population decline?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 14.9,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 14,
+  "new_urls": [
+   "https://link.springer.com/article/10.1007/s40011-025-01741-5",
+   "https://link.springer.com/article/10.1007/s12571-023-01346-8",
+   "https://www.sciencedirect.com/science/article/pii/S2214574521000572",
+   "https://www.cabidigitallibrary.org/doi/full/10.1079/cabireviews.2024.0016",
+   "https://www.frontiersin.org/journals/bee-science/articles/10.3389/frbee.2023.1118292/full",
+   "https://www.bing.com/aclick?ld=e86wdr6djWf3iXoHZcg8VIpzVUCUzNMc_6aqmNWXirYM4DKubDVr85qfmW6NCRREVwLwCwTib-7Sjqk25nnXOgZ8Op2yODZcdAqmzEPRBntJ4lK7pqxbkGWe4zFpyPh8tohW8_it5IypyECY11N-Lx4ScXfGNpE0P98XVFWDJHr1cWLjbKzRCo8TdZHbjphQdvi6VN51iMHnSIg-iR2KuQQPQPdAQ&u=aHR0cHMlM2ElMmYlMmZ3d3cuYWF3YWNhZGVteS5jb20uYXUlMmZjb3Vyc2UtY2F0ZWdvcmllcyUyZndpbGRsaWZlLWNvbnNlcnZhdGlvbi1jb3Vyc2VzJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkYXVhYXdhX3NlYXJjaF93aWxkbGlmZSUyNnV0bV9jb250ZW50JTNkJTI2dXRtX3Rlcm0lM2R3aWxkbGlmZSUyNTIwYW5kJTI1MjBjb25zZXJ2YXRpb24lMjZ1dG1fYWRncm91cCUzZDEyMzM2NTM3NDcxOTM3MDQlMjZtc2Nsa2lkJTNkNDgzMGE0ZWRmZWMyMWFkY2ZiNDhjZTAxYWRjNjAxNmU&rlid=4830a4edfec21adcfb48ce01adc6016e",
+   "https://beekeepercorner.com/bee-conservation-strategies-for-sustainable-future/",
+   "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2024.1401233/full",
+   "https://beekeepercorner.com/pollinator-conservation-techniques-for-bees/",
+   "https://www.researchgate.net/publication/383462888_Current_trends_in_bee_conservation_and_habitat_restoration_in_different_types_of_anthropogenic_habitats",
+   "https://www.researchgate.net/publication/367239943_Global_honeybee_health_decline_factors_and_potential_conservation_techniques",
+   "https://www.researchgate.net/publication/364234513_Editorial_The_decline_of_wild_bees_Causes_and_consequences",
+   "https://www.sciencedirect.com/science/article/pii/S2530064426000350",
+   "https://link.springer.com/article/10.1007/s43538-025-00399-x"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 5.3,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 14
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 13.6,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 14
+ }
+]

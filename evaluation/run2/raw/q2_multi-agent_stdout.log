@@ -1,0 +1,31 @@
+[planner] Generated 3 sub-questions
+[planner] 1. What are the key characteristics of static-centralised coordination in multi-agent LLM systems?
+[planner] 2. How do dynamic-centralised and dynamic-decentralised coordination approaches differ in terms of scalability and adaptability?
+[planner] 3. What are the advantages and disadvantages of each coordination approach in terms of system performance and complexity?
+[orchestrator] planner finished in 2.1s
+[search] first run, 3 query(s) from the plan
+[search] searching: What are the key characteristics of static-centralised coordination in multi-agent LLM systems? -site:reddit.com -site:quora.com
+[search] searching: How do dynamic-centralised and dynamic-decentralised coordination approaches differ in terms of scalability and adaptability? -site:reddit.com -site:quora.com
+[search] searching: What are the advantages and disadvantages of each coordination approach in terms of system performance and complexity? -site:reddit.com -site:quora.com
+[search] search failed (DDGSException: No results found.)
+[search] searching: What are the advantages and disadvantages of each coordination approach in terms of system performance and complexity?
+[search] 11 source(s) in total (11 new)
+[orchestrator] search finished in 18.1s
+[verifier] sources: 5 trusted, 4 normal, 1 doubtful
+[verifier] skipped 1 source(s) from blocked sites: www.bing.com
+[verifier] answered by source 1 (trusted): 'What are the key characteristics of static-centralised coordination in multi-agent LLM systems?' (quote: "One approach is primarily decentralized, but has some centralized aspects, the other is primarily centralized, but has some centralized aspects.")
+[verifier] answered by source 6 (normal): 'How do dynamic-centralised and dynamic-decentralised coordination approaches differ in terms of scalability and adaptability?' (quote: "Centralized coordination offers efficiency, visibility, and predictability. Decentralized coordination delivers resilience, adaptability, and emergent behavior.")
+[verifier] answered by source 3 (trusted): 'What are the advantages and disadvantages of each coordination approach in terms of system performance and complexity?' (quote: "The results show that the orchestrated approach has respective advantages over both the centralised and decentralised approaches in terms of communication overload, task execution time and communication bandwidth and performances' consistency.")
+[verifier] Llama said sources 1 and 8 disagree, but its quotes don't check out, ignoring
+[verifier] ok
+[orchestrator] verifier finished in 4.1s
+[synthesizer] dropped, does not answer 'What are the key characteristics of static-centralised coordination in multi-agent LLM systems?': "Decentralized coordination delivers resilience, adaptability, and emergent behavior."
+[synthesizer] dropped, does not answer 'What are the key characteristics of static-centralised coordination in multi-agent LLM systems?': "The orchestrated approach has respective advantages over both the centralised and decentralised approaches in terms of communication overload, task execution time and communication bandwidth and performances' consistency."
+[synthesizer] 1 checked fact(s) for: 'What are the key characteristics of static-centralised coordination in multi-agent LLM systems?'
+[synthesizer] dropped, does not answer 'How do dynamic-centralised and dynamic-decentralised coordination approaches differ in terms of scalability and adaptability?': "Dynamic-centralised coordination offers efficiency, visibility, and predictability."
+[synthesizer] dropped, source 2 does not support it: "Dynamic-centralised coordination is less scalable than dynamic-decentralised coordination."
+[synthesizer] 1 checked fact(s) for: 'How do dynamic-centralised and dynamic-decentralised coordination approaches differ in terms of scalability and adaptability?'
+[synthesizer] 2 checked fact(s) for: 'What are the advantages and disadvantages of each coordination approach in terms of system performance and complexity?'
+[synthesizer] summary sentence dropped: "Static-centralised coordination is not mentioned in the provided facts, making it unclear what its characteristics are."
+[synthesizer] report written: 4 fact(s), 2 source(s) cited
+[orchestrator] synthesizer finished in 16.6s

@@ -1,0 +1,77 @@
+[
+ {
+  "node": "planner",
+  "seconds": 1.7,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the key characteristics of static orchestration in multi-agent LLM systems?",
+   "How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?",
+   "What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 4.0,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 9,
+  "new_urls": [
+   "https://recipes.example.org/tips/1",
+   "https://recipes.example.org/tips/2",
+   "https://recipes.example.org/tips/3",
+   "https://recipes.example.org/tips/4",
+   "https://recipes.example.org/tips/5",
+   "https://recipes.example.org/tips/6",
+   "https://recipes.example.org/tips/7",
+   "https://recipes.example.org/tips/8",
+   "https://recipes.example.org/tips/9"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 7.7,
+  "retry_count": 1,
+  "verdict": "retry",
+  "feedback": "No source answers: 'What are the key characteristics of static orchestration in multi-agent LLM systems?'; No source answers: 'How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?'; No source answers: 'What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?'",
+  "n_sources": 9
+ },
+ {
+  "node": "search",
+  "seconds": 37.7,
+  "retry_count": 1,
+  "verdict": "retry",
+  "feedback": "No source answers: 'What are the key characteristics of static orchestration in multi-agent LLM systems?'; No source answers: 'How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?'; No source answers: 'What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?'",
+  "n_sources": 18,
+  "new_urls": [
+   "https://agents-squads.com/research/agent-orchestration-patterns/",
+   "https://arxiv.org/html/2601.13671v1",
+   "https://publishingindia.com/archive/ijkbcs/the-systems-architecture-of-llm-multi-agent-systems-routing-memory-and-resource-optimisation",
+   "https://www.mdpi.com/1999-5903/18/6/326",
+   "https://link.springer.com/article/10.1007/s44336-024-00009-2",
+   "https://www.bing.com/aclick?ld=e8ccASsuHBaKeNtMrUyhhLZzVUCUxRDOVKqn8B7LN4iV5-lRe_RPcSnIimt-NR57Dz9ienxN3kg0K1baC_04NT606tltRtCPOGTbqiylNnSJUMZooJn3gSmaOYiQ1bPZXwpk8fp9WQn-3iicw8GEBXQizbvIYPiahiiRZ5nuX9eV6rbV5-txEg1wV5FdAw13GQz0gwdnWoJlTWzbx9nHMJfNRi5ec&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDUxMzM2MjIwMCUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTA5NDc0NzIyOCUyNmRzX2FfY2lkJTNkODExNTMyNDIwNSUyNmRzX2FfY2FpZCUzZDIzOTkzNDg4NDY4JTI2ZHNfYV9hZ2lkJTNkMTk4NzM3NzAyNzgwJTI2ZHNfYV9saWQlM2Rrd2QtMjQxMzE2MDc4NDIzMCUyNiUyNmRzX2VfYWRpZCUzZDgwOTUxNjkxMTY2NTc1JTI2ZHNfZV90YXJnZXRfaWQlM2Rrd2QtODA5NTE5OTQzNjMzMjElM2Fsb2MtOSUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmd3d3LnNlcnZpY2Vub3cuY29tJTJmYXUlMmZzdGFuZGFyZCUyZnJlc291cmNlLWNlbnRlciUyZnNvbHV0aW9uLWJyaWVmJTJmc2ItYWktb3JjaGVzdHJhdGlvbi5odG1sJTNmY2FtcGlkJTNkMzA3NzIxJTI2Y2lkJTNkcCUzYXBsZmQlM2FkZyUzYW5iJTNhcHJzcCUzYXBociUzYWJpbmdfZW5fcGxhdC1haS1vcmNoZXN0cmF0aW9uJTNhYXBhYyUzYWFueiUyNnNfa3djaWQlM2RBTCExMTY5MiEzISFwISFvISFvcmNoZXN0cmF0ZSUyNTIwYWklMjUyMGFnZW50cyUyNmRzX2MlM2RCSU5HX0FQQUNfQU5aX0VOX0RFTUFOREdFTl9QTEZEX1BSU1BfTm9uQnJhbmRfUEhSX1BMQVQtQUktT3JjaGVzdHJhdGlvbi1Hby1CaWclMjZjbWNpZCUzZDIzOTkzNDg4NDY4JTI2ZHNfYWclM2RQTEZEX1BMQVRfQUktT3JjaGVzdHJhdGlvbl9BSS1BZ2VudC1PcmNoZXN0cmF0aW9uX0dvLUJpZ19QSFIlMjZjbXBpZCUzZDE5ODczNzcwMjc4MCUyNmRzX2tpZHMlM2QyNDEzMTYwNzg0MjMwJTI2Z2NsaWQlM2QzNDcxNGYzNDc1ZjExMjgxOGFiYzI1ZDgzZDNmZjQ3ZiUyNmdjbHNyYyUzZDNwLmRzJTI2JTI2bXNjbGtpZCUzZDM0NzE0ZjM0NzVmMTEyODE4YWJjMjVkODNkM2ZmNDdmJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkQklOR19BUEFDX0FOWl9FTl9ERU1BTkRHRU5fUExGRF9QUlNQX05vbkJyYW5kX1BIUl9QTEFULUFJLU9yY2hlc3RyYXRpb24tR28tQmlnJTI2dXRtX3Rlcm0lM2RvcmNoZXN0cmF0ZSUyNTIwYWklMjUyMGFnZW50cyUyNnV0bV9jb250ZW50JTNkUExGRF9QTEFUX0FJLU9yY2hlc3RyYXRpb25fQUktQWdlbnQtT3JjaGVzdHJhdGlvbl9Hby1CaWdfUEhS&rlid=34714f3475f112818abc25d83d3ff47f",
+   "https://www.bing.com/aclick?ld=e8aB-D8_L3Qs6ExYXlH23wmjVUCUxQpZ_0R3YmPEcFP5Lr9r-d03KWOUsKjQQnRr-twmNcQaZcgPoLnofGkZY7PVK0OPUOg89XQUoKn_4qSWbRcqNjOaIR1kdThFR7YFK64G9l4LsxcHFmokvGoOgHUyFZ32H1pYX-dWQIvMWbKuSax-HenlYngYohuP-APgtKzji9Cwc8CAcpVojQTD6auiJs_Dk&u=aHR0cHMlM2ElMmYlMmZ3d3cuc3BsdW5rLmNvbSUyZmVuX3VzJTJmZm9ybSUyZjUtYmlnLW15dGhzLW9mLWFpLWFuZC1tYWNoaW5lLWxlYXJuaW5nLWRlYnVua2VkLmh0bWwlM2Z1dG1fY2FtcGFpZ24lM2RiaW5nX2FwYWNfZW5fc2VhcmNoX2dlbmVyaWNfb2JzZXJ2YWJpbGl0eV9pdCUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jb250ZW50JTNkVGhpbmdzX3RvX0tub3dfQWJvdXRfQWdlbnRpY19BSSUyNnV0bV90ZXJtJTNkYWdlbnRpYyUyNTIwYWklMjZkZXZpY2UlM2RjJTI2X2J0JTNkNzExOTM2NjEwNjI4MDUlMjZfYm0lM2RwJTI2bXNjbGtpZCUzZDU4NDdjOTJlNjRmNzEzYjZkYzVhYTNjMjJjMzlmMzEx&rlid=5847c92e64f713b6dc5aa3c22c39f311",
+   "https://www.ema.ai/additional-blogs/addition-blogs/multi-agent-llm-orchestration-guide",
+   "https://odeaworks.com/blog/2026-04-05-llm-agent-orchestration-patterns/"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 4.3,
+  "retry_count": 1,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 18
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 14.9,
+  "retry_count": 1,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 18
+ }
+]

@@ -1,0 +1,114 @@
+{
+ "question": "What are the main differences between retrieval-augmented generation and fine-tuning for adding domain knowledge to LLMs?",
+ "plan": [
+  "What are the key advantages and disadvantages of using retrieval-augmented generation compared to fine-tuning for adding domain knowledge to LLMs?",
+  "How do the performance and efficiency of LLMs differ when using retrieval-augmented generation versus fine-tuning for domain adaptation?",
+  "What are the implications of using retrieval-augmented generation versus fine-tuning for domain knowledge addition on the interpretability and explainability of LLMs?"
+ ],
+ "sources": [
+  {
+   "title": "RAG Vs Fine-Tuning for Enhancing LLM Performance",
+   "url": "https://www.geeksforgeeks.org/nlp/rag-vs-fine-tuning-for-enhancing-llm-performance/",
+   "snippet": "Sep 17, 2026 \u00b7 Large Language Models (LLMs) can be adapted for specific tasks and domains using techniques such as Retrieval-Augmented Generation (RAG) and Fine-tuning. RAG enhances an LLM by retrieving relevant information from external knowledge sources at the time of generating a response, while fine-tuning adapts the model's parameters using task-specific training data. Although both approaches improve ..."
+  },
+  {
+   "title": "Comparing Retrieval Augmented Generation and fine-tuning",
+   "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html",
+   "snippet": "Learn about the advantages and disadvantages of Retrieval Augmented Generation and fine-tuning and learn about how you can combine these approaches on AWS."
+  },
+  {
+   "title": "RAG vs. fine-tuning - IBM",
+   "url": "https://www.ibm.com/think/topics/rag-vs-fine-tuning",
+   "snippet": "RAG vs. fine-tuning Retrieval augmented generation (RAG) and fine-tuning are two methods enterprises can use to get more value out of large language models (LLMs). Both work by tailoring the LLM to the specific use cases, but the methodologies behind them differ significantly."
+  },
+  {
+   "title": "RAG vs. Fine-Tuning for Domain Adaptation: When to Use Which",
+   "url": "https://machinelearningmastery.com/rag-vs-fine-tuning-for-domain-adaptation-when-to-use-which/",
+   "snippet": "Sep 23, 2026 \u00b7 In this article, you will learn the mechanical difference between retrieval-augmented generation and fine-tuning, when each technique is the right tool, and how to decide which one, or both, your production system actually needs."
+  },
+  {
+   "title": "RAG Vs. Fine Tuning: Which One Should You Choose?",
+   "url": "https://montecarlo.ai/blog-rag-vs-fine-tuning",
+   "snippet": "Mar 17, 2026 \u00b7 Should you use both? We\u2019ll dive into the fundamentals of RAG vs fine tuning, when each method is best, their benefits, and a few real-world use cases to get you started. What is Retrieval-Augmented Generation (RAG)? Retrieval-Augmented Generation is an approach that connects a large language model to an external knowledge source or ..."
+  },
+  {
+   "title": "Investigating the Performance of Retrieval-Augmented Generation and ...",
+   "url": "https://www.mdpi.com/2504-4990/7/1/15",
+   "snippet": "Generative large language models (LLMs) have revolutionized the development of knowledge-based systems, enabling new possibilities in applications like ChatGPT, Bing, and Gemini. Two key strategies for domain adaptation in these systems are Domain-Specific Fine-Tuning (DFT) and Retrieval-Augmented Generation (RAG)."
+  },
+  {
+   "title": "Fine Tuning vs. Retrieval Augmented Generation for Less Popular Knowledge",
+   "url": "https://arxiv.org/html/2403.01432v1",
+   "snippet": "The two prominent approaches to enhance the performance of LLMs on low-frequent topics are: Retrieval Augmented Generation (RAG) and fine-tuning (FT) over synthetic data. This paper explores and evaluates the impact of RAG and FT on customizing LLMs in handling low-frequency entities on question answering task."
+  },
+  {
+   "title": "[2401.08406] RAG vs Fine-tuning: Pipelines, Tradeoffs, and a Case Study ...",
+   "url": "https://arxiv.org/abs/2401.08406",
+   "snippet": "There are two common ways in which developers are incorporating proprietary and domain-specific data when building applications of Large Language Models (LLMs): Retrieval-Augmented Generation (RAG) and Fine-Tuning. RAG augments the prompt with the external data, while fine-Tuning incorporates the additional knowledge into the model itself. However, the pros and cons of both approaches are not ..."
+  },
+  {
+   "title": "RAG vs Fine-Tuning - metavert.io",
+   "url": "https://metavert.io/compare/retrieval-augmented-generation-vs-fine-tuning",
+   "snippet": "RAG vs Fine-Tuning: Compare retrieval augmented generation and fine-tuning for LLMs \u2014 when to use each, costs, accuracy, and hybrid approaches."
+  },
+  {
+   "title": "RAG vs Fine-Tuning: Choosing the Right AI Approach | Kairntech",
+   "url": "https://kairntech.com/blog/articles/retrieval-augmented-generation-vs-fine-tuning-choosing-the-right-approach/",
+   "snippet": "Jul 13, 2026 \u00b7 In the MedQuAD medical benchmark, RAG and FT+RAG consistently outperformed fine-tuning alone across most models tested \u2014 a strong signal that combining retrieval with fine-tuning beats choosing just one."
+  },
+  {
+   "title": "When Do Large Language Models Need Retrieval? A Comparative Study...",
+   "url": "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss2-pg7609-7624-202603_pdf.pdf",
+   "snippet": "In this work, we present a systematic empirical comparison of fine-tuning, RAG, and hybrid adaptation strategies using a unified evaluation framework. We analyze these approaches across multiple dimensions, including answer quality, grounding reliability, inference latency, and computational cost."
+  },
+  {
+   "title": "A_Review_onA Review on Retrieval-Augmented Generation ... - ResearchGate",
+   "url": "https://www.researchgate.net/publication/399344432_A_Review_on_Retrieval-Augmented_Generation_Architectures_Research_Challenges_and_Emerging_Frontiers",
+   "snippet": "Jan 2, 2026 \u00b7 Retrieval-Augmented Generation (RAG) enhances the capabilities of Large Language Models (LLMs) by integrating external knowledge retrieval into the generation pipeline, enabling..."
+  },
+  {
+   "title": "The Limitations and Advantages of Retrieval Augmented Generation...",
+   "url": "https://towardsdatascience.com/the-limitations-and-advantages-of-retrieval-augmented-generation-rag-9ec9b4ae3729/",
+   "snippet": "Apr 15, 2024 \u00b7 Retrieval Augmented Generation (RAG) is a powerful technique that can enhance language models by providing access to a wealth of information beyond their initial training."
+  },
+  {
+   "title": "Retrieval-augmented generation for natural language processing: a...",
+   "url": "https://link.springer.com/article/10.1007/s10462-026-11605-7",
+   "snippet": "Jun 1, 2026 \u00b7 The appearance of retrieval-augmented generation (RAG), which leverages an external knowledge base to augment LLMs, mitigates these limitations. This paper presents a systematic review of RAG techniques for natural language processing (NLP), with a focus on retrievers and retrieval fusions."
+  },
+  {
+   "title": "When Retrieval Succeeds and Fails: Rethinking Retrieval-Augmented...",
+   "url": "https://arxiv.org/html/2510.09106v1",
+   "snippet": "Oct 10, 2025 \u00b7 Large Language Models (LLMs) have enabled a wide range of applications through their powerful capabilities in language understanding and generation. However, as LLMs are trained on static corpora, they face difficulties in addressing rapidly evolving information or domain-specific queries."
+  },
+  {
+   "title": "Retrieval-Augmented Generation: A Comprehensive Survey of...",
+   "url": "https://www.researchgate.net/publication/388722115_Advancing_Retrieval-Augmented_Generation_RAG_Innovations_Challenges_and_the_Future_of_AI_Reasoning",
+   "snippet": "Feb 5, 2025 \u00b7 Retrieval-Augmented Generation (RAG) has emerged as a transformative approach in artificial intelligence (AI), enhancing large language models (LLMs) with dynamic, real-time knowledge... Oct 28, 2026 \u00b7 In this study, we compare two common approaches: unsupervised fine-tuning and retrieval-augmented generation (RAG). We evaluate both approaches on a variety of knowledge-intensive tasks across different topics. A comparative evaluation of various Retrieval-Augmented Generation (RAG) frameworks reveals distinct patterns in their ability to enhance multi-hop question answering, assessed through improvements over both raw large language models (LLMs) and standard retrieval-augmented baselines."
+  },
+  {
+   "title": "RAG vs Fine-Tuning - metavert.io",
+   "url": "https://arxiv.org/abs/2403.01432",
+   "snippet": "Mar 3, 2024 \u00b7 The two prominent approaches to enhance the performance of LMs on low-frequent topics are: Retrieval Augmented Generation (RAG) and fine-tuning (FT) over synthetic data. Mar 3, 2024 \u00b7 The two prominent approaches to enhance the performance of LLMs on low-frequent topics are: Retrieval Augmented Generation (RAG) and fine-tuning (FT) over synthetic data. Sep 17, 2026 \u00b7 RAG enhances an LLM by retrieving relevant information from external knowledge sources at the time of generating a response, while fine-tuning adapts the model's parameters using task-specific training data. Oct 19, 2026 \u00b7 RAG and LLM fine-tuning solve different problems. Compare both approaches on cost, accuracy, maintenance, and flexibility, and learn when Kore.ai's platform uses each to maximize enterprise AI performance. Retrieval augmented generation (RAG) and fine-tuning are two methods enterprises can use to get more value out of large language models (LLMs). Both work by tailoring the LLM to the specific use cases, but the methodologies behind them differ significantly. RAG vs Fine-Tuning: Compare retrieval augmented generation and fine-tuning for LLMs \u2014 when to use each, costs, accuracy, and hybrid approaches."
+  },
+  {
+   "title": "Retrieval-Augmented generation (RAG) vs LLM fine-tuning",
+   "url": "https://www.kore.ai/blog/retrieval-augmented-generation-rag-vs-llm-fine-tuning",
+   "snippet": "Oct 19, 2026 \u00b7 RAG and LLM fine-tuning solve different problems. Compare both approaches on cost, accuracy, maintenance, and flexibility, and learn when Kore.ai's platform uses each to maximize enterprise AI performance."
+  },
+  {
+   "title": "Fine Tuning vs Retrieval Augmented Generation: A Guide",
+   "url": "https://sudonull.com/fine-tuning-vs-retrieval-augmented-generation-a-guide",
+   "snippet": "Jul 9, 2026 \u00b7 The decision between fine tuning vs retrieval augmented generation should not be seen as an either/or choice; the most robust and effective systems often combine the two, using fine-tuning to master the \"how\" of generation and RAG to provide the \"what\" of knowledge."
+  },
+  {
+   "title": "Retrieval-Augmented Generation vs. Fine-Tuning: When to Use Each...",
+   "url": "https://www.wickedsmartdata.com/articles/retrieval-augmented-generation-vs-fine-tuning-when-to-use-each-approach-and-why",
+   "snippet": "Jul 24, 2026 \u00b7 AI & Machine Learning Retrieval-Augmented Generation vs. Fine-Tuning: When to Use Each Approach and Why Two of the most powerful techniques for customizing AI systems \u2014 but they solve completely different problems. Learn how RAG and fine-tuning actually work under the hood, when each one is the right choice, and how to build a decision framework you can apply to your own projects."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 1,
+ "final_report": "# Research report: What are the main differences between retrieval-augmented generation and fine-tuning for adding domain knowledge to LLMs?\n\n## Summary\nThe main differences between retrieval-augmented generation and fine-tuning for adding domain knowledge to LLMs are that RAG enhances an LLM by retrieving relevant information from external knowledge sources at the time of generating a response [1], whereas fine-tuning adapts the model's parameters using task-specific training data [1]. RAG and fine-tuning solve different problems [2].\n\n## Findings\n\n### What are the key advantages and disadvantages of using retrieval-augmented generation compared to fine-tuning for adding domain knowledge to LLMs?\n- RAG enhances an LLM by retrieving relevant information from external knowledge sources at the time of generating a response. [1]\n- Fine-tuning adapts the model's parameters using task-specific training data. [1]\n- RAG and fine-tuning solve different problems. [2]\n\n### How do the performance and efficiency of LLMs differ when using retrieval-augmented generation versus fine-tuning for domain adaptation?\n- Already answered above, under: What are the key advantages and disadvantages of using retrieval-augmented generation compared to fine-tuning for adding domain knowledge to LLMs?\n\n### What are the implications of using retrieval-augmented generation versus fine-tuning for domain knowledge addition on the interpretability and explainability of LLMs?\n- The decision between fine tuning vs retrieval augmented generation should not be seen as an either/or choice; the most robust and effective systems often combine the two. [3]\n\n## References\n[1] RAG Vs Fine-Tuning for Enhancing LLM Performance - https://www.geeksforgeeks.org/nlp/rag-vs-fine-tuning-for-enhancing-llm-performance/\n[2] Retrieval-Augmented generation (RAG) vs LLM fine-tuning - https://www.kore.ai/blog/retrieval-augmented-generation-rag-vs-llm-fine-tuning\n[3] Fine Tuning vs Retrieval Augmented Generation: A Guide - https://sudonull.com/fine-tuning-vs-retrieval-augmented-generation-a-guide"
+}

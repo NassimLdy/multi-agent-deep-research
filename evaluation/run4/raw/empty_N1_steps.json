@@ -1,0 +1,91 @@
+[
+ {
+  "node": "planner",
+  "seconds": 26.1,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the key characteristics of static orchestration in multi-agent LLM systems?",
+   "How do dynamic orchestration approaches differ from static orchestration in terms of adaptability and scalability?",
+   "What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 4.0,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "new_urls": []
+ },
+ {
+  "node": "verifier",
+  "seconds": 0.0,
+  "retry_count": 1,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0
+ },
+ {
+  "node": "search",
+  "seconds": 6.4,
+  "retry_count": 1,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0,
+  "new_urls": []
+ },
+ {
+  "node": "verifier",
+  "seconds": 0.0,
+  "retry_count": 2,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0
+ },
+ {
+  "node": "search",
+  "seconds": 5.5,
+  "retry_count": 2,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0,
+  "new_urls": []
+ },
+ {
+  "node": "verifier",
+  "seconds": 0.0,
+  "retry_count": 3,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0
+ },
+ {
+  "node": "search",
+  "seconds": 4.9,
+  "retry_count": 3,
+  "verdict": "retry",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0,
+  "new_urls": []
+ },
+ {
+  "node": "verifier",
+  "seconds": 0.0,
+  "retry_count": 3,
+  "verdict": "ok",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 0.0,
+  "retry_count": 3,
+  "verdict": "ok",
+  "feedback": "No usable sources found. Search for sources from reliable sites.",
+  "n_sources": 0
+ }
+]

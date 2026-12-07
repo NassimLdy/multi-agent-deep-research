@@ -1,0 +1,54 @@
+[
+ {
+  "node": "planner",
+  "seconds": 7.7,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "How does the number of retries affect the accuracy of answers in LangGraph-based systems?",
+   "What is the optimal number of retries for achieving a balance between answer quality and system efficiency?",
+   "Does the capping of retries have a significant impact on the overall performance of the multi-agent research system?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 20.0,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 13,
+  "new_urls": [
+   "https://www.langchain.com/blog/fault-tolerance-in-langgraph",
+   "https://deepwiki.com/langchain-ai/langgraph/3.8-error-handling-and-retry-policies",
+   "https://machinelearningplus.com/gen-ai/langgraph-error-handling-retries-fallback-strategies/",
+   "https://medium.com/@qlong/fault-tolerance-in-langgraph-retries-timeouts-and-error-handlers-53ad12aecf68",
+   "https://ourcodeworld.com/articles/read/4580/hands-on-langgraph-development-building-a-cyclic-state-machine-with-retries",
+   "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel_mitigate_interaction_failure_limit_retries.html",
+   "https://dasroot.net/posts/2026/02/handling-timeouts-retries-llm-systems/",
+   "https://www.linkedin.com/pulse/retries-kafka-how-far-should-you-go-leela-kumili-vxldc",
+   "https://codetalk.in/posts/2026/03/19/api-design-guide-request-retries",
+   "https://invokebot.com/guides/retry-strategy-calculator.html",
+   "https://www.researchgate.net/publication/381653091_EXPONENTIAL_BACKOFF_A_COMPREHENSIVE_APPROACH_TO_HANDLING_FAILURES_IN_DISTRIBUTED_ARCHITECTURES",
+   "https://www.well-architected-guide.com/well-architected-pillars/control-and-limit-retry-calls/",
+   "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/retry-backoff.html"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 9.2,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 13
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 14.5,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 13
+ }
+]

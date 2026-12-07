@@ -1,0 +1,1122 @@
+[
+ {
+  "question": "Q1",
+  "system": "multi-agent",
+  "claim": "RAG enhances an LLM by retrieving relevant information from external knowledge sources at the time of generating a response.",
+  "source_url": "https://www.geeksforgeeks.org/nlp/rag-vs-fine-tuning-for-enhancing-llm-performance/",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q1",
+  "system": "multi-agent",
+  "claim": "Fine-tuning adapts the model's parameters using task-specific training data.",
+  "source_url": "https://www.geeksforgeeks.org/nlp/rag-vs-fine-tuning-for-enhancing-llm-performance/",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q1",
+  "system": "multi-agent",
+  "claim": "RAG and fine-tuning solve different problems.",
+  "source_url": "https://www.kore.ai/blog/retrieval-augmented-generation-rag-vs-llm-fine-tuning",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "multi-agent",
+  "claim": "The decision between fine tuning vs retrieval augmented generation should not be seen as an either/or choice; the most robust and effective systems often combine the two.",
+  "source_url": "https://sudonull.com/fine-tuning-vs-retrieval-augmented-generation-a-guide",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "According to [1], RAG enhances an LLM by retrieving relevant information from external knowledge sources at the time of generating a response, whereas fine-tuning adapts the model's parameters using task-specific training data.",
+  "source_url": "https://www.geeksforgeeks.org/nlp/rag-vs-fine-tuning-for-enhancing-llm-performance/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "In contrast, fine-tuning requires adjusting the weights and parameters of an LLM, as stated in [4].",
+  "source_url": "https://www.redhat.com/en/topics/ai/rag-vs-fine-tuning",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "As mentioned in [3], RAG is particularly suitable for real-time and dynamic data, whereas fine-tuning may be more effective for tasks that require a more static and stable model.",
+  "source_url": "https://kairntech.com/blog/articles/retrieval-augmented-generation-vs-fine-tuning-choosing-the-right-approach/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "[1] RAG Vs Fine-Tuning for Enhancing LLM Performance",
+  "source_url": "https://www.geeksforgeeks.org/nlp/rag-vs-fine-tuning-for-enhancing-llm-performance/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "[3] RAG vs Fine-Tuning: Choosing the Right AI Approach | Kairntech",
+  "source_url": "https://kairntech.com/blog/articles/retrieval-augmented-generation-vs-fine-tuning-choosing-the-right-approach/",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q1",
+  "system": "baseline",
+  "claim": "[5] Comparing Retrieval Augmented Generation and fine-tuning",
+  "source_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "multi-agent",
+  "claim": "Training large language models consumes enormous amounts of energy.",
+  "source_url": "https://thefocusdigital.com/posts/environmental-cost-training-llms-2026/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "multi-agent",
+  "claim": "The energy consumption of training large language models is comparable to the lifetime carbon footprint of other human activities.",
+  "source_url": "https://link.springer.com/article/10.1007/s44443-026-00900-6",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "multi-agent",
+  "claim": "The energy consumption of training large language models is significant, with some models requiring thousands of GPUs and $100M+ compute budgets.",
+  "source_url": "https://stats.web2ai.eu/ai-model-training-statistics",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "multi-agent",
+  "claim": "Quantization is a technique for reducing energy consumption in AI systems.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2590005625002796",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "multi-agent",
+  "claim": "Knowledge distillation is a technique for reducing energy consumption in AI systems.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2949823626000668",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "multi-agent",
+  "claim": "New accelerators tailored specifically for LLM applications can reduce the electrical energy required for training and inference of comparable-sized models.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S1364032125008329",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "baseline",
+  "claim": "To address this issue, researchers have focused on developing more efficient models, using specialized hardware, and designing techniques to decrease the number of processed tokens [4].",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0167739X26001172",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "baseline",
+  "claim": "**Sparse Training**: Training sparse models can reduce the energy and computational costs associated with training large language models [2].",
+  "source_url": "https://www.researchgate.net/publication/392908333_Energy-Efficient_Training_and_Inference_in_Large_Language_Models_Optimizing_Computational_and_Energy_Costs",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q10",
+  "system": "baseline",
+  "claim": "**Quantization**: Strategic quantization can lower the carbon footprints of large language models without compromising their operational effectiveness [3].",
+  "source_url": "https://arxiv.org/html/2504.06307",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "baseline",
+  "claim": "**Local Inference**: Local inference techniques can substantially reduce the energy consumption of large language models [3].",
+  "source_url": "https://arxiv.org/html/2504.06307",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "baseline",
+  "claim": "[1] Green AI techniques for reducing energy consumption in AI systems",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2590005625002796",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "baseline",
+  "claim": "[2] Energy-Efficient Training and Inference in Large Language Models...",
+  "source_url": "https://www.researchgate.net/publication/392908333_Energy-Efficient_Training_and_Inference_in_Large_Language_Models_Optimizing_Computational_and_Energy_Costs",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q10",
+  "system": "baseline",
+  "claim": "[3] Optimizing Large Language Models: Metrics, Energy Efficiency, and...",
+  "source_url": "https://arxiv.org/html/2504.06307",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q10",
+  "system": "baseline",
+  "claim": "[4] SUSTAINABLE(PDF) SUSTAINABLE MACHINE LEARNING: REDUCING ENERGY CONSUMPTION...",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0167739X26001172",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q2",
+  "system": "multi-agent",
+  "claim": "Intermittent fasting was effective for short-term weight loss among normal weight, overweight and obese people.",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6128599/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "multi-agent",
+  "claim": "A systematic review of 40 studies found that intermittent fasting was effective for weight loss, with a typical loss of 7-11 pounds over 10 weeks.",
+  "source_url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/intermittent-fasting/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "multi-agent",
+  "claim": "Intermittent fasting reliably helps people eat less, and eating less leads to weight loss and metabolic improvements.",
+  "source_url": "https://scienceinsights.org/is-intermittent-fasting-worth-it-what-science-says/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "multi-agent",
+  "claim": "Intermittent fasting may be a safe strategy for weight loss for most people, but it may not be suitable for those who have diabetes, eating disorders, are pregnant or breastfeeding, or require food with their meds.",
+  "source_url": "https://www.health.harvard.edu/blog/should-you-try-intermittent-fasting-for-weight-loss-202207282790",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q2",
+  "system": "multi-agent",
+  "claim": "Intermittent fasting may lead to a concurrent loss of lean muscle mass, which can be an adverse side effect.",
+  "source_url": "https://www.health.harvard.edu/blog/should-you-try-intermittent-fasting-for-weight-loss-202207282790",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q2",
+  "system": "multi-agent",
+  "claim": "Intermittent fasting does not outperform other approaches to calorie reduction when total intake is matched.",
+  "source_url": "https://scienceinsights.org/is-intermittent-fasting-worth-it-what-science-says/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "It can also improve metabolic health, reduce inflammation, and increase longevity [4].",
+  "source_url": "https://collectedmed.com/nutrition/intermittent-fasting/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "Additionally, some studies suggest that intermittent fasting may lead to easier weight loss and better compliance rates compared to other weight loss methods [3].",
+  "source_url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/intermittent-fasting/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "Additionally, intermittent fasting may not be suitable for everyone, particularly those with a history of eating disorders or certain medical conditions [5].",
+  "source_url": "https://www.verywellhealth.com/intermittent-fasting-12012193",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "Furthermore, the evidence suggests that intermittent fasting may not be superior to other weight loss methods in terms of weight loss, biological changes, and compliance rates [3].",
+  "source_url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/intermittent-fasting/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "[4] (Note: The article \"Intermittent Fasting: Benefits, Risks, and What the Evidence Says\" was not fully available, so I did not include it in the references.)",
+  "source_url": "https://collectedmed.com/nutrition/intermittent-fasting/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q2",
+  "system": "baseline",
+  "claim": "[5] A Dietitian Shares What to Know Before Trying Intermittent Fasting.",
+  "source_url": "https://www.verywellhealth.com/intermittent-fasting-12012193",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "multi-agent",
+  "claim": "The Model Context Protocol (MCP) follows a client-host-server architecture.",
+  "source_url": "https://modelcontextprotocol.io/specification/draft/architecture",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q3",
+  "system": "multi-agent",
+  "claim": "MCP is a stateless protocol.",
+  "source_url": "https://modelcontextprotocol.io/specification/draft/architecture",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q3",
+  "system": "multi-agent",
+  "claim": "MCP enables users to integrate AI capabilities across applications while maintaining clear security boundaries and isolating concerns.",
+  "source_url": "https://modelcontextprotocol.io/specification/draft/architecture",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "multi-agent",
+  "claim": "The MCP addresses the problem of integrating and sharing data with external tools, systems, and data sources in a standardized way.",
+  "source_url": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "multi-agent",
+  "claim": "The MCP has limitations, including stateful communication requirements and potential context window overload.",
+  "source_url": "https://dev.to/ramkey982/beyond-the-hype-understanding-the-limitations-of-anthropics-model-context-protocol-for-tool-48kk",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "multi-agent",
+  "claim": "The MCP is an open standard and open-source framework introduced by Anthropic to standardize the way AI systems integrate and share data with external tools, systems, and data sources.",
+  "source_url": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "The Model Context Protocol (MCP) is an open standard and open-source framework introduced by Anthropic in November 2024 to standardize the way artificial intelligence (AI) systems like large language models (LLMs) integrate and share data with external tools, systems, and data sources [1].",
+  "source_url": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "MCP is a standard that enables AI systems, such as LLMs and AI agents, to use external tools, data sources, and services [3].",
+  "source_url": "https://www.oracle.com/database/model-context-protocol-mcp/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "It provides a standards-based way for AI applications to access data, execute functions, and receive feedback [3].",
+  "source_url": "https://www.oracle.com/database/model-context-protocol-mcp/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "MCP is supported across a wide range of clients and servers, including AI assistants like Claude and ChatGPT, and development tools like Visual Studio Code [2].",
+  "source_url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "MCP consists of three primitives: Tools (actions), Resources (context data), and Prompts (templates) [5].",
+  "source_url": "https://atlan.com/know/what-is-model-context-protocol/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "This allows MCP to connect AI to external tools and data, making it a universal connector between AI agents and external systems [5].",
+  "source_url": "https://atlan.com/know/what-is-model-context-protocol/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "* Standardizing the way AI systems integrate and share data with external tools, systems, and data sources [1]",
+  "source_url": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "* Enabling AI systems to use external tools, data sources, and services [3]",
+  "source_url": "https://www.oracle.com/database/model-context-protocol-mcp/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "* Providing a standards-based way for AI applications to access data, execute functions, and receive feedback [3]",
+  "source_url": "https://www.oracle.com/database/model-context-protocol-mcp/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "[1] Model Context Protocol - Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "[3] Model Context Protocol (MCP) Explained - Oracle",
+  "source_url": "https://www.oracle.com/database/model-context-protocol-mcp/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "[4] What Is Model Context Protocol (MCP)?",
+  "source_url": "https://www.eweek.com/artificial-intelligence/model-context-protocol/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q3",
+  "system": "baseline",
+  "claim": "[5] What Is MCP (Model Context Protocol)?",
+  "source_url": "https://atlan.com/know/what-is-model-context-protocol/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "Habitat loss is a significant driver of pollinator decline.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2214574521000572",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "Bee-friendly agriculture is a key strategy for bee conservation.",
+  "source_url": "https://beekeepercorner.com/bee-conservation-strategies-for-sustainable-future/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "Significant gaps in our knowledge exist regarding the drivers of pollinator declines.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2214574521000572",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "Pesticide exposure, heavy metal pollution, and biological stressors drive a worldwide, ongoing, and rapid population decline of the crucial pollinator honeybee.",
+  "source_url": "https://www.researchgate.net/publication/367239943_Global_honeybee_health_decline_factors_and_potential_conservation_techniques",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "multi-agent",
+  "claim": "The issues identified here highlight research gaps which could aid conservation efforts to prevent serious future pollinator declines.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2530064426000350",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "baseline",
+  "claim": "**Habitat loss**: The loss of native flora due to extreme weather events and changing seasonal cycles limits forage availability, creating long-term challenges for bee populations [2].",
+  "source_url": "https://www.btrace.com.au/the-declining-bee-population-in-australia/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "baseline",
+  "claim": "**Pesticide use**: The use of pesticides has been linked to bee decline, as it can harm bees and disrupt their colonies [4].",
+  "source_url": "https://iere.org/why-are-bees-disappearing/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "baseline",
+  "claim": "**Climate change**: Climate change is altering seasonal cycles, making it difficult for beekeepers to adapt their management strategies and support hive health [2].",
+  "source_url": "https://www.btrace.com.au/the-declining-bee-population-in-australia/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "baseline",
+  "claim": "**Diseases and parasites**: The spread of diseases and parasites is also contributing to bee decline [4].",
+  "source_url": "https://iere.org/why-are-bees-disappearing/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "baseline",
+  "claim": "The statistics behind global bee population decline are alarming, with drivers affecting both wild species and managed agricultural hives [3].",
+  "source_url": "https://scienceinsights.org/bee-population-decline-the-statistics-and-causes/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q4",
+  "system": "baseline",
+  "claim": "The decline of bee populations poses a severe threat to global food security and ecosystem stability [4].",
+  "source_url": "https://iere.org/why-are-bees-disappearing/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "Solid-state batteries employ a solid electrolyte, while lithium-ion batteries use a liquid electrolyte.",
+  "source_url": "https://nexusvolt.com/post/solid-state-battery-vs-lithium-ion-2026-ultimate-guide",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "Material science limitations are a major challenge hindering commercialization of solid-state batteries.",
+  "source_url": "https://www.geeky-gadgets.com/why-solid-state-batteries-delayed/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "Interfacial stability, insufficient mechanical attributes, and weak ionic conductivity at ambient temperature are challenges faced by solid-state batteries.",
+  "source_url": "https://link.springer.com/chapter/10.1007/978-981-96-7295-0_2",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "multi-agent",
+  "claim": "Solid-state batteries are theoretically expected to improve battery safety.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2095809922006282",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "Lithium-ion batteries currently dominate the market due to their lower cost and established manufacturing processes [2].",
+  "source_url": "https://nexusvolt.com/post/solid-state-battery-vs-lithium-ion-2026-ultimate-guide",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "* Energy density: Solid-state batteries outperform lithium-ion batteries on this metric, bringing a transformative advantage to the table [3].",
+  "source_url": "https://www.intelligentliving.co/solid-state-battery-vs-lithium-ion/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "* Safety: Solid-state batteries offer improved safety due to the replacement of liquid electrolytes with solid lithium-ion conductors [1].",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0378775325021913",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "* Longevity: Solid-state batteries have a longer lifespan compared to lithium-ion batteries [4].",
+  "source_url": "https://www.techtimes.com/articles/313774/20260106/solid-state-vs-lithium-ion-future-energy-storage-battery-technology.htm",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "* Cost: Solid-state batteries are currently more expensive to manufacture, making them less competitive with lithium-ion batteries [3].",
+  "source_url": "https://www.intelligentliving.co/solid-state-battery-vs-lithium-ion/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "* Manufacturing complexity: The production of solid-state batteries is more complex compared to lithium-ion batteries, which is a significant barrier to widespread adoption [3].",
+  "source_url": "https://www.intelligentliving.co/solid-state-battery-vs-lithium-ion/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "[1] Challenges ahead in the development of solid-state batteries",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0378775325021913",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "[2] How Solid-State Batteries Differ From Lithium-Ion \u2013 NexusVolt",
+  "source_url": "https://nexusvolt.com/post/solid-state-battery-vs-lithium-ion-2026-ultimate-guide",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "[4] Solid State vs Lithium Ion: The Future of Energy Storage and...",
+  "source_url": "https://www.techtimes.com/articles/313774/20260106/solid-state-vs-lithium-ion-future-energy-storage-battery-technology.htm",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q5",
+  "system": "baseline",
+  "claim": "[5] Advancements and challenges in solid-state lithium-ion batteries:...",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2214785324003663",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q6",
+  "system": "multi-agent",
+  "claim": "Prompt injection is the #1 security vulnerability in LLM applications.",
+  "source_url": "https://aisecurityandsafety.org/en/guides/prompt-injection/",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q6",
+  "system": "multi-agent",
+  "claim": "Prompt injection exploits the common design of most LLMs where natural language instructions and data are processed together without clear separation.",
+  "source_url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q6",
+  "system": "multi-agent",
+  "claim": "Prompt injection attacks can be classified into adversarial prompt attacks, optimized attacks, model theft, and attacks on LLM applications.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0893608025012699",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q6",
+  "system": "multi-agent",
+  "claim": "Input sanitization can significantly reduce the impact of attacks.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2667345226000015",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q6",
+  "system": "multi-agent",
+  "claim": "Input sanitization can lower the attack success rate to near zero.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2667345226000015",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q6",
+  "system": "multi-agent",
+  "claim": "Adversarial training can be used to enhance the robustness of LLM agents.",
+  "source_url": "https://link.springer.com/article/10.1007/s10462-026-11558-x",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q6",
+  "system": "multi-agent",
+  "claim": "AdversariaLLM is a toolbox for LLM robustness research that includes adversarial training.",
+  "source_url": "https://arxiv.org/html/2511.04316v1",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q6",
+  "system": "multi-agent",
+  "claim": "Adversarial training can be used to enhance the robustness of LLM agents, and can be combined with other techniques such as data augmentation.",
+  "source_url": "https://link.springer.com/article/10.1007/s10462-026-11558-x",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q6",
+  "system": "baseline",
+  "claim": "Prompt injection attacks can be categorized into direct and indirect attacks, with the latter achieving high success rates against unprotected systems [2].",
+  "source_url": "https://www.sciencedirect.com/org/science/article/pii/S1546221826001384",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q6",
+  "system": "baseline",
+  "claim": "**Training-based Defences**: These approaches attempt to internalize safety constraints within the model during optimization, making it more robust against attacks [3].",
+  "source_url": "https://dl.acm.org/doi/full/10.1145/3803628.3807972",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q6",
+  "system": "baseline",
+  "claim": "**Inference-time Approaches**: These methods operate on the model's output, detecting and mitigating attacks in real-time [3].",
+  "source_url": "https://dl.acm.org/doi/full/10.1145/3803628.3807972",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q6",
+  "system": "baseline",
+  "claim": "**Machine Learning-based Approaches**: These methods use machine learning techniques to detect and classify attacks, demonstrating high effectiveness in detecting prompt injection attacks [4].",
+  "source_url": "https://link.springer.com/article/10.1007/s10207-026-01264-8",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q6",
+  "system": "baseline",
+  "claim": "**JailGuard**: A universal detection framework that operates on the principle that attacks are inherently less robust than benign ones, regardless of method or modality [1].",
+  "source_url": "https://github.com/tldrsec/prompt-injection-defenses",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q6",
+  "system": "baseline",
+  "claim": "[2] Prompt Injection Attacks on Large Language Models: A ...",
+  "source_url": "https://www.sciencedirect.com/org/science/article/pii/S1546221826001384",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q6",
+  "system": "baseline",
+  "claim": "[3] Analysis of LLMs Against Prompt Injection and Jailbreak Attacks",
+  "source_url": "https://dl.acm.org/doi/full/10.1145/3803628.3807972",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q6",
+  "system": "baseline",
+  "claim": "[4] Comparative evaluation of machine learning methods for ...",
+  "source_url": "https://link.springer.com/article/10.1007/s10207-026-01264-8",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "multi-agent",
+  "claim": "Task completion time is a common metric used to measure employee productivity in remote work studies.",
+  "source_url": "https://www.researchgate.net/publication/381254965_Managing_Productivity_in_Remote_Work_Measurement_Approaches_and_Obstacles",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "multi-agent",
+  "claim": "Employee productivity benchmarks vary by industry.",
+  "source_url": "https://www.employee-monitoring.net/resources/employee-productivity-benchmarks-2026",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "multi-agent",
+  "claim": "A BPO agent handling tickets for 7 hours has a different productive-time profile than a financial analyst preparing quarterly reports.",
+  "source_url": "https://www.employee-monitoring.net/resources/employee-productivity-benchmarks-2026",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "multi-agent",
+  "claim": "The impact and effect of training practices on employee productivity varies for different industry.",
+  "source_url": "https://www.researchgate.net/publication/363919302_Employee_Productivity_An_Analysis_of_Dimensions_and_Methodology_through_Systematic_Literature_Review",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "baseline",
+  "claim": "A meta-analysis of 82 studies involving 3,574 estimates found a small but positive average effect of working from home (WFH) on employee productivity [1].",
+  "source_url": "https://journals.sagepub.com/doi/10.1177/00197939261456260",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "baseline",
+  "claim": "However, the review notes that the psychological impacts of working from home remain unaddressed [3].",
+  "source_url": "https://www.researchgate.net/publication/386248972_Exploring_the_Impact_of_Remote_Work_on_Productivity_A_Systematic_Review",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "baseline",
+  "claim": "A review of the literature emphasizes the importance of productivity determinants for remote workers, but acknowledges that the effect of remote work on productivity is still a topic of debate [3].",
+  "source_url": "https://www.researchgate.net/publication/386248972_Exploring_the_Impact_of_Remote_Work_on_Productivity_A_Systematic_Review",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "baseline",
+  "claim": "A remote work productivity study found that productivity remains strong when working from home, but the study does not provide a clear explanation for this finding [4].",
+  "source_url": "https://www.greatplacetowork.com/resources/blog/remote-work-productivity-study-finds-surprising-reality-2-year-study",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "baseline",
+  "claim": "The evidence suggests that remote work has a positive effect on employee productivity, driven by gains in hourly productivity and increased hours worked [1].",
+  "source_url": "https://journals.sagepub.com/doi/10.1177/00197939261456260",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "baseline",
+  "claim": "However, the effect of remote work on productivity is influenced by various factors, including clear policies, robust digital tools, and ongoing managerial support [5].",
+  "source_url": "https://ijrti.org/papers/IJRTI2507097.pdf",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "baseline",
+  "claim": "[1] Does Working from Home Improve Employees' Productivity?",
+  "source_url": "https://journals.sagepub.com/doi/10.1177/00197939261456260",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "baseline",
+  "claim": "[2] The Effect of Remote Working on Employee Productivity",
+  "source_url": "https://www.researchgate.net/publication/358343640_The_Effect_of_Remote_Working_on_Employee_Productivity",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "baseline",
+  "claim": "[3] Exploring the Impact of Remote Work on Productivity: A ...",
+  "source_url": "https://www.researchgate.net/publication/386248972_Exploring_the_Impact_of_Remote_Work_on_Productivity_A_Systematic_Review",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "baseline",
+  "claim": "[4] Remote Work Productivity Study: Surprising Findings From a 4-Year ...",
+  "source_url": "https://www.greatplacetowork.com/resources/blog/remote-work-productivity-study-finds-surprising-reality-2-year-study",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q7",
+  "system": "baseline",
+  "claim": "[5] PDF The Impact of Remote Work on Employee Productivity and Engagement: A ...",
+  "source_url": "https://ijrti.org/papers/IJRTI2507097.pdf",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "multi-agent",
+  "claim": "The CRISPR-Cas9 system comprises two fundamental components: the Cas9 protein and the guide RNA (gRNA).",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S1773224724000066",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "multi-agent",
+  "claim": "The mechanism of CRISPR/Cas-9 genome editing contains three steps, recognition, cleavage, and repair.",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388126/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "multi-agent",
+  "claim": "The designed sgRNA recognizes the target sequence in the gene of interest through a complementary base pair.",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388126/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "multi-agent",
+  "claim": "CRISPR-Cas9 enables precise gene editing, correcting disease-causing mutations and offering hope for previously incurable genetic conditions.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2699940425000116",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "multi-agent",
+  "claim": "CRISPR-Cas9 has emerged as a revolutionary tool that enables precise and efficient modifications of the genetic material.",
+  "source_url": "https://www.nature.com/articles/s41392-023-01309-7",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q8",
+  "system": "multi-agent",
+  "claim": "CRISPR-Cas9 holds the key to elevating crop yields, enhancing nutritional content, and fortifying crops against the onslaught of diseases.",
+  "source_url": "https://www.nature.com/articles/s41392-023-01309-7",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q8",
+  "system": "multi-agent",
+  "claim": "Off-target effects can result in mutations such as deletions or frameshift errors.",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2162253125002872",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "multi-agent",
+  "claim": "Unequal access to the technology is a concern.",
+  "source_url": "https://www.researchgate.net/publication/374529805_ETHICAL_ISSUES_CONCERNED_WITH_CRISPR-_CAS9_SYSTEM",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q8",
+  "system": "baseline",
+  "claim": "The mechanism of CRISPR-Cas9 involves three steps: recognition, cleavage, and repair [3].",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388126/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "baseline",
+  "claim": "While CRISPR-Cas9 has shown great promise in the laboratory, there are still many unknowns about its use in humans [5].",
+  "source_url": "https://innovativegenomics.org/crisprpedia/crispr-ethics/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "baseline",
+  "claim": "Another concern is the potential for \"designer babies,\" where parents use CRISPR-Cas9 to select for desirable traits in their children [2].",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7129066/",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q8",
+  "system": "baseline",
+  "claim": "CRISPR-Cas9 has a wide range of applications, including gene therapy and agriculture [1].",
+  "source_url": "https://www.bing.com/aclick?ld=e8snMcdZ_w4EP9tHcjUHBMnzVUCUyaJiqJlszdGxI3ROckVu6AFpa5qwoStE-4zGeL1BJr_Yw3w8PwUuYQ-DKzGow1Aw-lQ9kTYFJ6jhndRdfpwWc7gwAXki3FoL9AKPljAhUwRbcPiZNuymLYz1WbdWO4D1MnwfiMsc9-ikl9srOpYaK4zkEhvav4PANoHpNiOWcgosgoDF3U1MC8JqHCRAojfmc&u=aHR0cHMlM2ElMmYlMmZ3d3cuY3l0ZW5hLmNvbSUyZnJlc291cmNlLWh1YiUyZmJsb2clMmZnZW5lLWVkaXRpbmctaW4tY2VsbC1saW5lLWRldmVsb3BtZW50LWN1dHRpbmctZWRnZS1hcHByb2FjaGVzJTJmJTNmZ2NsaWQlM2QlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RwcGMlMjZ1dG1fY2FtcGFpZ24lM2QwMlNDRCUyNnV0bV9jb250ZW50JTNkJTI2dXRtX3Rlcm0lM2RHZW5lJTI1MjBlZGl0aW5nJTI2aHNhX2NhbSUzZDIxNDgyODIxMzY0JTI2aHNhX2dycCUzZDExNzg2Nzg3MDE2MjU1NzQlMjZoc2FfYWQlM2QlMjZoc2FfbmV0JTNkYWR3b3JkcyUyNmhzYV90Z3QlM2Rrd2QtNzM2NjgwMTU5MjY2MDMlM2Fsb2MtOSUyNmhzYV9rdyUzZEdlbmUlMjUyMGVkaXRpbmclMjZoc2FfbXQlM2RwJTI2aHNhX2FjYyUzZDM3MjIyNDU2MTUlMjZoc2Ffc3JjJTNkbyUyNmhzYV92ZXIlM2QzJTI2bXNjbGtpZCUzZDJhMjUxMjhiYzBiZjFkN2Q5ODgxNzg2Nzk0YTkzZTQz&rlid=2a25128bc0bf1d7d9881786794a93e43",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "baseline",
+  "claim": "However, its use also raises risks, such as the potential for off-target effects and mosaicism [4].",
+  "source_url": "https://www.britannica.com/technology/CRISPR",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q8",
+  "system": "baseline",
+  "claim": "[1] AdGene Editing BioTools - Gene editing - Cell Line Developement",
+  "source_url": "https://www.bing.com/aclick?ld=e8snMcdZ_w4EP9tHcjUHBMnzVUCUyaJiqJlszdGxI3ROckVu6AFpa5qwoStE-4zGeL1BJr_Yw3w8PwUuYQ-DKzGow1Aw-lQ9kTYFJ6jhndRdfpwWc7gwAXki3FoL9AKPljAhUwRbcPiZNuymLYz1WbdWO4D1MnwfiMsc9-ikl9srOpYaK4zkEhvav4PANoHpNiOWcgosgoDF3U1MC8JqHCRAojfmc&u=aHR0cHMlM2ElMmYlMmZ3d3cuY3l0ZW5hLmNvbSUyZnJlc291cmNlLWh1YiUyZmJsb2clMmZnZW5lLWVkaXRpbmctaW4tY2VsbC1saW5lLWRldmVsb3BtZW50LWN1dHRpbmctZWRnZS1hcHByb2FjaGVzJTJmJTNmZ2NsaWQlM2QlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RwcGMlMjZ1dG1fY2FtcGFpZ24lM2QwMlNDRCUyNnV0bV9jb250ZW50JTNkJTI2dXRtX3Rlcm0lM2RHZW5lJTI1MjBlZGl0aW5nJTI2aHNhX2NhbSUzZDIxNDgyODIxMzY0JTI2aHNhX2dycCUzZDExNzg2Nzg3MDE2MjU1NzQlMjZoc2FfYWQlM2QlMjZoc2FfbmV0JTNkYWR3b3JkcyUyNmhzYV90Z3QlM2Rrd2QtNzM2NjgwMTU5MjY2MDMlM2Fsb2MtOSUyNmhzYV9rdyUzZEdlbmUlMjUyMGVkaXRpbmclMjZoc2FfbXQlM2RwJTI2aHNhX2FjYyUzZDM3MjIyNDU2MTUlMjZoc2Ffc3JjJTNkbyUyNmhzYV92ZXIlM2QzJTI2bXNjbGtpZCUzZDJhMjUxMjhiYzBiZjFkN2Q5ODgxNzg2Nzk0YTkzZTQz&rlid=2a25128bc0bf1d7d9881786794a93e43",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "baseline",
+  "claim": "[2] PMC7129066Bioethical issues in genome editing by CRISPR-Cas9 technology",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7129066/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "baseline",
+  "claim": "[3] PMC8388126Mechanism and Applications of CRISPR/Cas-9-Mediated Genome...",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388126/",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q8",
+  "system": "baseline",
+  "claim": "[4] CRISPR-Cas9_inCRISPR-Cas9 in Gene Therapy Opportunities and Ethical Challenges",
+  "source_url": "https://www.britannica.com/technology/CRISPR",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q8",
+  "system": "baseline",
+  "claim": "[5] CRISPR & Ethics - Innovative Genomics Institute (IGI)",
+  "source_url": "https://innovativegenomics.org/crisprpedia/crispr-ethics/",
+  "verdict": "not supported",
+  "raw": "{\"verdict\": \"not supported\"}"
+ },
+ {
+  "question": "Q9",
+  "system": "multi-agent",
+  "claim": "State Space Models have linear O(N) computational complexity compared to the Transformer's quadratic O(N2) scaling.",
+  "source_url": "https://arxiv.org/abs/2601.01237",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q9",
+  "system": "multi-agent",
+  "claim": "Transformers suffer from quadratic complexity in both memory and computation with respect to sequence length.",
+  "source_url": "https://arxiv.org/html/2601.01237v1",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q9",
+  "system": "baseline",
+  "claim": "* **Scalability**: State-space models, such as Mamba, scale linearly with sequence length, whereas the Transformer architecture does not [2].",
+  "source_url": "https://mljourney.com/mamba-and-state-space-models-how-they-work-and-how-they-compare-to-transformers/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q9",
+  "system": "baseline",
+  "claim": "* **Architecture**: State-space models are based on three paradigms: Gating architectures, Structural architectures, and Recurrent architectures [3].",
+  "source_url": "https://arxiv.org/abs/2404.16112",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q9",
+  "system": "baseline",
+  "claim": "* **Performance**: State-space models, such as Mamba, have been shown to be competitive with the Transformer architecture on language tasks [2].",
+  "source_url": "https://mljourney.com/mamba-and-state-space-models-how-they-work-and-how-they-compare-to-transformers/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q9",
+  "system": "baseline",
+  "claim": "* **Mechanisms**: State-space models, such as Mamba, have a fundamentally different underlying mechanism compared to the Transformer architecture [4].",
+  "source_url": "https://proceedings.scipy.org/articles/XHDR4700",
+  "verdict": "not supported",
+  "raw": "{\n  \"verdict\": \"not supported\"\n}"
+ },
+ {
+  "question": "Q9",
+  "system": "baseline",
+  "claim": "[1] A practical breakdown of state space models, Mamba-3, and hybrid architectures \u2014 what works and when to use them over transformers.",
+  "source_url": "https://datadaily.news/state-space-models-mamba-transformer-alternatives/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q9",
+  "system": "baseline",
+  "claim": "[2] State space models (SSMs), and Mamba in particular, address this with a fundamentally different approach that scales linearly with sequence length while maintaining competitive performance on language tasks.",
+  "source_url": "https://mljourney.com/mamba-and-state-space-models-how-they-work-and-how-they-compare-to-transformers/",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q9",
+  "system": "baseline",
+  "claim": "[3] In this survey, we categorize the foundational SSMs based on three paradigms namely, Gating architectures, Structural architectures, and Recurrent architectures.",
+  "source_url": "https://arxiv.org/abs/2404.16112",
+  "verdict": "supported",
+  "raw": "{\"verdict\": \"supported\"}"
+ },
+ {
+  "question": "Q9",
+  "system": "baseline",
+  "claim": "[4] We provide a comprehensive comparison between the recently developed Mamba model, based on SSMs, and the widely adopted Transformer architecture, highlighting their architectural differences, performance characteristics, and underlying mechanisms.",
+  "source_url": "https://proceedings.scipy.org/articles/XHDR4700",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ },
+ {
+  "question": "Q9",
+  "system": "baseline",
+  "claim": "[5] This paper has provided a survey of state space models for sequence processing \u2014 how they evolved from RNNs and how they are now competing with transformers on several language, vision, time series, video, audio tasks, and benchmarks.",
+  "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0952197625012801",
+  "verdict": "supported",
+  "raw": "{\n  \"verdict\": \"supported\"\n}"
+ }
+]

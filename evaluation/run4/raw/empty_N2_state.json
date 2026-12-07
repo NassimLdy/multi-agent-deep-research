@@ -1,0 +1,13 @@
+{
+ "question": "How is memory used in multi-agent LLM systems?",
+ "plan": [
+  "What are the primary memory architectures used in multi-agent LLM systems?",
+  "How do multi-agent LLM systems manage memory allocation and deallocation?",
+  "What are the trade-offs between memory usage and performance in multi-agent LLM systems?"
+ ],
+ "sources": [],
+ "verdict": "ok",
+ "feedback": "No usable sources found. Search for sources from reliable sites.",
+ "retry_count": 3,
+ "final_report": "# Research report: How is memory used in multi-agent LLM systems?\n\nNo usable sources were found, so no findings can be reported.\n\n## References\nNo sources were cited."
+}

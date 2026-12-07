@@ -1,0 +1,89 @@
+{
+ "question": "What are the main strategies used to reduce the energy consumption of training large language models?",
+ "plan": [
+  "What are the current energy consumption estimates for training large language models, and how do they compare to other machine learning tasks?",
+  "What are the most effective techniques for reducing energy consumption during the training process, such as model pruning, knowledge distillation, or quantization?",
+  "How do different hardware architectures, such as GPUs, TPUs, or cloud-based services, impact the energy efficiency of training large language models?"
+ ],
+ "sources": [
+  {
+   "title": "A systematic review of electricity demand for large language...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1364032125008329",
+   "snippet": "Jan 1, 2026 \u00b7 Chip manufacturers' relentless pursuit of efficiency continues, as they introduce new accelerators tailored specifically for LLM applications, reducing the electrical energy required for training and inference of comparable-sized models [24]."
+  },
+  {
+   "title": "AI Model Training Statistics:Compute Cost,Energy Consumption",
+   "url": "https://stats.web2ai.eu/ai-model-training-statistics",
+   "snippet": "1 day ago \u00b7 Training frontier AI models demands massive resources. $100M+ compute budgets, thousands of GPUs, and significant carbon footprints define the current landscape. This report analyzes training costs, energy consumption, efficiency techniques, and the emerging \"Green AI\" movement shaping sustainable model development."
+  },
+  {
+   "title": "The Environmental Cost of AI: What We Actually Know About...",
+   "url": "https://thefocusdigital.com/posts/environmental-cost-training-llms-2026/",
+   "snippet": "May 21, 2026 \u00b7 The Environmental Cost of AI: What We Actually Know About Training Large Language Models Training frontier AI models consumes enormous amounts of energy. But how much, exactly? And how does it compare to other human activities? Here's what the data actually shows about AI's environmental impact and what the industry is doing about it."
+  },
+  {
+   "title": "Optimizing Large Language Models: Metrics, Energy Efficiency, and...",
+   "url": "https://arxiv.org/html/2504.06307",
+   "snippet": "Apr 11, 2026 \u00b7 Abstract The rapid adoption of large language models (LLMs) has led to significant energy consumption and carbon emissions, posing a critical challenge to the sustainability of generative AI technologies. This paper explores the integration of energy-efficient optimization techniques in the deployment of LLMs to address these environmental concerns. We present a case study on sentiment ..."
+  },
+  {
+   "title": "Optimizing Large Language Models: Metrics, Energy Efficiency, and...",
+   "url": "https://arxiv.org/html/2504.06307v1",
+   "snippet": "Apr 7, 2025 \u00b7 Understanding the full lifecycle of emissions for machine learning models is therefore essential for tackling these environmental challenges [2]. Strategies aimed at lowering energy demands across this lifecycle\u2014ranging from pre-training to inference\u2014represent a critical step in achieving sustainable generative AI solutions [2]."
+  },
+  {
+   "title": "Green AI techniques for reducing energy consumption in AI systems",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590005625002796",
+   "snippet": "Mar 1, 2026 \u00b7 As a result, AI energy efficiency\u2014reducing power use while maintaining or improving performance\u2014has become a central design objective. Recent work highlights Green AI as a key pillar of sustainable AI, emphasizing techniques such as pruning, quantization, and energy-efficient hardware to lower energy use."
+  },
+  {
+   "title": "Eco-conscious green AI: Reviewing sustainability approaches to...",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2949823626000668",
+   "snippet": "Jun 1, 2026 \u00b7 While pruning, quantization, and knowledge distillation each contribute to improving energy efficiency and reducing model complexity, they offer different trade-offs in scalability, accuracy, and implementation."
+  },
+  {
+   "title": "SUSTAINABLE MACHINE LEARNING: REDUCING ENERGY CONSUMPTION IN...",
+   "url": "https://www.researchgate.net/publication/387790479_SUSTAINABLE_MACHINE_LEARNING_REDUCING_ENERGY_CONSUMPTION_IN_MODEL_TRAINING_Background_Sustainable_Machine_Learning_and_Energy_Consumption",
+   "snippet": "Jan 7, 2025 \u00b7 Strategies including model pruning, quantization, transfer learning, and the adoption of energy-efficient hardware are evaluated for their potential to reduce carbon emissions."
+  },
+  {
+   "title": "Frugal Machine Learning for Energy-efficient, and Resource-aware...",
+   "url": "https://arxiv.org/html/2506.01869v1",
+   "snippet": "Jun 2, 2025 \u00b7 Techniques such as model pruning [9], quantization [10], and knowledge distillation [11] have enabled significant reductions in model size with minimal performance loss, making them suitable for embedded systems."
+  },
+  {
+   "title": "Energy-Efficient Machine Learning: Strategies for Reducing ...",
+   "url": "https://www.researchgate.net/publication/386451888_Energy-Efficient_Machine_Learning_Strategies_for_Reducing_Computational_Costs_in_AI_Applications",
+   "snippet": "Dec 5, 2024 \u00b7 We explore various energy-efficient machine learning techniques, including model pruning and quantization, knowledge distillation, efficient neural network architectures, and energy-aware ..."
+  },
+  {
+   "title": "Energy efficiency of AI hardware: a systematic review of GPU ... - Springer",
+   "url": "https://link.springer.com/article/10.1007/s44443-026-00900-6",
+   "snippet": "The rapid proliferation of artificial intelligence (AI) systems has fundamentally transformed computational demands across industries, driving an unprecedented surge in energy consumption associated with AI hardware infrastructure. Training large language models (LLMs) such as GPT-4 and Gemini Ultra requires computational resources that consume energy equivalent to the lifetime carbon ..."
+  },
+  {
+   "title": "Energy-Efficient Training and Inference in Large Language Models ...",
+   "url": "https://www.researchgate.net/publication/392908333_Energy-Efficient_Training_and_Inference_in_Large_Language_Models_Optimizing_Computational_and_Energy_Costs",
+   "snippet": "These findings suggest that energy-efficient Large Language Model (LLM) training and inference methods can significantly reduce the environmental impact of large-scale AI models, making them more ..."
+  },
+  {
+   "title": "PDF Energy efficiency of AI hardware: a systematic review of GPU, TPU, and ...",
+   "url": "https://link.springer.com/content/pdf/10.1007/s44443-026-00900-6_reference.pdf",
+   "snippet": "1. Introduction The rapid proliferation of artificial intelligence (AI) systems has fundamentally transformed computational demands across industries, driving an unprecedented surge in energy consumption associated with AI hardware infrastructure. Training large language models (LLMs) such as GPT-4 and Gemini Ultra requires computational resources that consume energy equivalent to the lifetime ..."
+  },
+  {
+   "title": "(PDF) Powering Intelligence The Future of AI Hardware for Training ...",
+   "url": "https://www.researchgate.net/publication/388454770_Powering_Intelligence_The_Future_of_AI_Hardware_for_Training_Inference_and_Innovation",
+   "snippet": "AI training demands high compute throughput, memory bandwidth, and energy efficiency to support the development of complex models like GPT-4 and Google Gemini."
+  },
+  {
+   "title": "Benchmarking the Performance and Energy Efficiency of AI Accelerators ...",
+   "url": "https://arxiv.org/pdf/1909.06842v6",
+   "snippet": "ABSTRACT Deep learning has become widely used in complex AI applications. Yet, training a deep neural network (DNNs) model requires a considerable amount of calculations, long running time, and much energy. Nowadays, many-core AI accelerators (e.g., GPUs and TPUs) are designed to improve the performance of AI training. However, processors from different vendors perform dissimilarly in terms of ..."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 0,
+ "final_report": "# Research report: What are the main strategies used to reduce the energy consumption of training large language models?\n\n## Summary\nThese strategies can help reduce the electrical energy required for training and inference of comparable-sized models [1]. Training large language models consumes enormous amounts of energy [2], which is comparable to the lifetime carbon footprint of other human activities [3].\n\n## Findings\n\n### What are the current energy consumption estimates for training large language models, and how do they compare to other machine learning tasks?\n- Training large language models consumes enormous amounts of energy. [2]\n- The energy consumption of training large language models is comparable to the lifetime carbon footprint of other human activities. [3]\n- The energy consumption of training large language models is significant, with some models requiring thousands of GPUs and $100M+ compute budgets. [4]\n\n### What are the most effective techniques for reducing energy consumption during the training process, such as model pruning, knowledge distillation, or quantization?\n- Quantization is a technique for reducing energy consumption in AI systems. [5]\n- Knowledge distillation is a technique for reducing energy consumption in AI systems. [6]\n\n### How do different hardware architectures, such as GPUs, TPUs, or cloud-based services, impact the energy efficiency of training large language models?\n- New accelerators tailored specifically for LLM applications can reduce the electrical energy required for training and inference of comparable-sized models. [1]\n\n## References\n[1] A systematic review of electricity demand for large language... - https://www.sciencedirect.com/science/article/pii/S1364032125008329\n[2] The Environmental Cost of AI: What We Actually Know About... - https://thefocusdigital.com/posts/environmental-cost-training-llms-2026/\n[3] Energy efficiency of AI hardware: a systematic review of GPU ... - Springer - https://link.springer.com/article/10.1007/s44443-026-00900-6\n[4] AI Model Training Statistics:Compute Cost,Energy Consumption - https://stats.web2ai.eu/ai-model-training-statistics\n[5] Green AI techniques for reducing energy consumption in AI systems - https://www.sciencedirect.com/science/article/pii/S2590005625002796\n[6] Eco-conscious green AI: Reviewing sustainability approaches to... - https://www.sciencedirect.com/science/article/pii/S2949823626000668"
+}

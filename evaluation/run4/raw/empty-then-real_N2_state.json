@@ -1,0 +1,84 @@
+{
+ "question": "How is memory used in multi-agent LLM systems?",
+ "plan": [
+  "What are the primary memory architectures used in multi-agent LLM systems?",
+  "How do multi-agent LLM systems manage memory allocation and deallocation?",
+  "What are the trade-offs between memory usage and performance in multi-agent LLM systems?"
+ ],
+ "sources": [
+  {
+   "title": "Memory - Multi-agent Reference ArchitectureAgentic Memory: Learning Unified Long-Term and Short-Term Memory A Survey on the Memory Mechanism of Large Language Model-based Agents How Memory Management Impacts LLM Agents: An Empirical Study of Memory in LLM-Based Multi-agent Systems: Mechanisms ... - Spri\u2026",
+   "url": "https://arxiv.org/abs/2601.01885",
+   "snippet": "Jan 5, 2026 \u00b7 Large language model (LLM) agents face fundamental limitations in long-horizon reasoning due to finite context windows, making effective memory management critical. Large language model (LLM) agents face fundamental limitations in long-horizon reasoning due to finite context windows, making effective memory management critical. Jun 9, 2026 \u00b7 Our survey reveals that memory in LLM-MAS is not a trivial extension of single-agent memory but a distinct research frontier\u2014with new challenges in synchronization, access control, scalability, alignment, and safety. Jul 11, 2025 \u00b7 Compared with original LLMs, LLM-based agents are featured in their self-evolving capability, which is the basis for solving real-world problems that need long-term and complex agent-environment interactions. The key component to support agent-environment interactions is the memory of the agents. ry (AgeMem), a unified framework that integrates LTM and STM management directly into the agent's policy. AgeMem exposes memory operations as tool-based actions, enabling the LLM. 5 days ago \u00b7 In this paper, we conduct an empirical study on how memory management choices impact the LLM agents\u2019 behavior, especially their long-term performance. Designing STM and LTM in multi-agent systems brings unique challenges around synchronization, ownership, privacy, and data consistency. The following sections outline key patterns and trade-offs for integrating effective memory into your architecture. What are the limitations of a large language model (LLM) agent? Large language model (LLM) agents face fundamental limitations in long-horizon reasoning due to finite context windows, making effective memory management critical. What is a large language model based agent? Large language model (LLM)-based agents have recently attracted much attention from the research and industry communities. Compared with original LLMs, LLM-based agents are featured in their self-evolving capability, which is the basis for solving real-world problems that need long-term and complex agent-environment interactions. Do memory management choices affect LLM agents' performance? Memory is a critical component in large language model (LLM)-based agents, enabling them to store and retrieve past executions to improve task performance over time. In this paper, we conduct an empirical study on how memory management choices impact the LLM agents\u2019 behavior, especially their long-term performance. Why is memory important in LLM-based multi-agent systems? Memory plays a central role in transforming Large Language Model (LLM)-based agents from reactive predictors into consistent, context-aware collaborators. While LLM-based single-agent memory has been extensively studied, memory in LLM-based Multi-Agent Systems (LLM-MAS) lacks a systematic taxonomy and review."
+  },
+  {
+   "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory...",
+   "url": "https://arxiv.org/html/2601.01885v1",
+   "snippet": "Large language model (LLM) agents face fundamental limitations in long-horizon reasoning due to finite context windows, making effective memory management critical."
+  },
+  {
+   "title": "Memory in LLM-Based Multi-agent Systems: Mechanisms ... -...",
+   "url": "https://link.springer.com/chapter/10.1007/978-981-92-1468-6_10",
+   "snippet": "Jun 9, 2026 \u00b7 Our survey reveals that memory in LLM-MAS is not a trivial extension of single-agent memory but a distinct research frontier\u2014with new challenges in synchronization, access control, scalability, alignment, and safety."
+  },
+  {
+   "title": "A Survey on the Memory Mechanism of Large Language Model-based...",
+   "url": "https://dl.acm.org/doi/10.1145/3748302",
+   "snippet": "Jul 11, 2025 \u00b7 Compared with original LLMs, LLM-based agents are featured in their self-evolving capability, which is the basis for solving real-world problems that need long-term and complex agent-environment interactions. The key component to support agent-environment interactions is the memory of the agents."
+  },
+  {
+   "title": "Agentic Memory: Learning Unied Long-Term and Short-Term Memory...",
+   "url": "https://aclanthology.org/2026.acl-long.981.pdf",
+   "snippet": "ry (AgeMem), a unified framework that integrates LTM and STM management directly into the agent's policy. AgeMem exposes memory operations as tool-based actions, enabling the LLM."
+  },
+  {
+   "title": "Memory for Autonomous LLM Agents: - arXiv.org",
+   "url": "https://arxiv.org/html/2603.07670v1",
+   "snippet": "Mar 8, 2026 \u00b7 On the evaluation side, we trace the shift from static recall benchmarks to multi-session agentic tests that interleave memory with decision-making, analyzing four recent benchmarks that expose stubborn gaps in current systems."
+  },
+  {
+   "title": "Shanglin-Wu-5MemoryinLLM-basedMulti-agentSystems: Mechanisms,Challenges ...Memory in LLM-Based Multi-agent Systems: Mechanisms ... - Spri\u2026Memory in LLM-Based Multi-agent Systems: Mechanisms ... - Spri\u2026MemoryinLLM-basedMulti-agentSystems: Mechanisms,Challenges Memory in LLM-Based Multi-agent Systems: Mechanisms ... - Spri\u2026",
+   "url": "https://arxiv.org/abs/2603.07670",
+   "snippet": "Mar 8, 2026 \u00b7 This survey offers a structured account of how memory is designed, implemented, and evaluated in modern LLM-based agents, covering work from 2022 through early 2026. Dec 5, 2025 \u00b7 By consolidating diverse literature, we aim to provide a foundation for future research in building intelligent, memory-augmented multi-agent systems. Jun 9, 2026 \u00b7 Our survey reveals that memory in LLM-MAS is not a trivial extension of single-agent memory but a distinct research frontier\u2014with new challenges in synchronization, access control, scalability, alignment, and safety. Jan 1, 2026 \u00b7 To explore the design space of memory in multi-agent systems, we use LEGOMem as a lens and conduct a systematic study of procedural memory in multi-agent systems, examining where memory should be placed, how it should be retrieved, and which agents benefit most. address the quirks of using LLMs with prompts and natural language traces as memory. In summary, our survey is the first to synthesize a view of memory in LLM-based multi-agent systems... Why is memory important in LLM-based multi-agent systems? Memory plays a central role in transforming Large Language Model (LLM)-based agents from reactive predictors into consistent, context-aware collaborators. While LLM-based single-agent memory has been extensively studied, memory in LLM-based Multi-Agent Systems (LLM-MAS) lacks a systematic taxonomy and review. What is LLM-based multi-agent memory? While LLM-based single-agent memory has been extensively studied, memory in LLM-based Multi-Agent Systems (LLM-MAS) lacks a systematic taxonomy and review. In multi-agent contexts, memory becomes a shared cognitive infrastructure enabling collective intelligence, long-term coordination, and team evolvement. Is memory a shared cognitive infrast in LLM-based multi-agent systems? ry in LLM-based Multi-Agent Systems (LLM-MAS) lacks a systematic taxonomy and review. In multi-agent contexts, memory becomes a shared cognitive infrast Is memory an extension of single-agent memory? Our survey reveals that memory in LLM-MAS is not a trivial extension of single-agent memory but a distinct research frontier\u2014with new challenges in synchronization, access control, scalability, alignment, and safety."
+  },
+  {
+   "title": "8(PDF) Memory in LLM-based Multi-agent Systems ... - ResearchGate",
+   "url": "https://www.researchgate.net/publication/398392208_Memory_in_LLM-based_Multi-agent_Systems_Mechanisms_Challenges_and_Collective_Intelligence",
+   "snippet": "Dec 5, 2025 \u00b7 By consolidating diverse literature, we aim to provide a foundation for future research in building intelligent, memory-augmented multi-agent systems."
+  },
+  {
+   "title": "Memory in LLM-Based Multi-agent Systems: Mechanisms, Challenges,...",
+   "url": "https://dl.acm.org/doi/10.1007/978-981-92-1468-6_10",
+   "snippet": "Jun 9, 2026 \u00b7 Our survey reveals that memory in LLM-MAS is not a trivial extension of single-agent memory but a distinct research frontier\u2014with new challenges in synchronization, access control, scalability, alignment, and safety."
+  },
+  {
+   "title": "Memory in the LLM Era: Modular Architectures and Strategies in a...",
+   "url": "https://arxiv.org/html/2604.01707v2",
+   "snippet": "Memory emerges as the core module in the large language model (LLM)-based agents for long-horizon complex tasks (e.g., multi-turn dialogue, game playing, scientific discovery), where memory can enable knowledge accumulation, iterative reasoning and self-evolution."
+  },
+  {
+   "title": "Memory in the LLM Era: Modular Architectures and Strategies in a...",
+   "url": "https://arxiv.org/pdf/2604.01707",
+   "snippet": "In this paper, we first summarize a unified framework that covers existing representative agent memory methods from a high-level perspective."
+  },
+  {
+   "title": "A Survey Of Architectures And Methodologies For Distributed LLM...",
+   "url": "https://www.tedtanner.org/a-survey-of-architectures-and-methodologies-for-distributed-llm-dissaggregation/",
+   "snippet": "Aug 3, 2025 \u00b7 Modern distributed Large Language Models serving platforms are moving beyond monolithic deployments to adopt disaggregated architectures. A common approach involves separating the computationally intensive prompt processing (prefill phase) from the memory-bound token generation (decode phase)."
+  },
+  {
+   "title": "Mist: Efficient Distributed Training of Large Language Models via...",
+   "url": "https://dl.acm.org/doi/10.1145/3689031.3717461",
+   "snippet": "Mar 30, 2025 \u00b7 Various parallelism, such as data, tensor, and pipeline parallelism, along with memory optimizations like activation checkpointing, redundancy elimination, and offloading, have been proposed to accelerate distributed training for Large Language Models."
+  },
+  {
+   "title": "Efficient LLM Serving Strategies - emergentmind.com",
+   "url": "https://www.emergentmind.com/topics/efficient-serving-of-large-language-models",
+   "snippet": "Efficient LLM serving is defined by integrated strategies that combine dynamic batching, memory management, and hardware adaptation to overcome inference bottlenecks."
+  }
+ ],
+ "verdict": "ok",
+ "feedback": "",
+ "retry_count": 1,
+ "final_report": "# Research report: How is memory used in multi-agent LLM systems?\n\n## Summary\nMemory is used as the core module in large language model (LLM)-based agents for long-horizon complex tasks [1]. The key component to support agent-environment interactions is the memory of the agents [2]. Effective memory management is critical for large language model (LLM) agents due to their limitations in long-horizon reasoning [3].\n\n## Findings\n\n### What are the primary memory architectures used in multi-agent LLM systems?\n- Memory emerges as the core module in the large language model (LLM)-based agents for long-horizon complex tasks. [1]\n- The key component to support agent-environment interactions is the memory of the agents. [2]\n\n### How do multi-agent LLM systems manage memory allocation and deallocation?\n- ry (AgeMem), a unified framework that integrates LTM and STM management directly into the agent's policy. [4]\n\n### What are the trade-offs between memory usage and performance in multi-agent LLM systems?\n- Memory management choices impact the LLM agents' behavior, especially their long-term performance. [3]\n- Effective memory management is critical for large language model (LLM) agents due to their limitations in long-horizon reasoning. [3]\n\n## References\n[1] Memory in the LLM Era: Modular Architectures and Strategies in a... - https://arxiv.org/html/2604.01707v2\n[2] A Survey on the Memory Mechanism of Large Language Model-based... - https://dl.acm.org/doi/10.1145/3748302\n[3] Memory - Multi-agent Reference ArchitectureAgentic Memory: Learning Unified Long-Term and Short-Term Memory A Survey on the Memory Mechanism of Large Language Model-based Agents How Memory Management Impacts LLM Agents: An Empirical Study of Memory in LLM-Based Multi-agent Systems: Mechanisms ... - Spri\u2026 - https://arxiv.org/abs/2601.01885\n[4] Agentic Memory: Learning Unied Long-Term and Short-Term Memory... - https://aclanthology.org/2026.acl-long.981.pdf"
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "node": "planner",
+  "seconds": 3.1,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the primary limitations of small open LLMs (around 8B parameters) in terms of their ability to understand and respond to complex user requests?",
+   "How do the limitations of small open LLMs impact the efficiency and effectiveness of agentic workflows, such as task automation and decision-making?",
+   "Can small open LLMs be fine-tuned or adapted to overcome their limitations in agentic workflows, and if so, what are the potential benefits and challenges?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 20.6,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 15,
+  "new_urls": [
+   "https://moto-westai.github.io/blog/2026/02/23/8b-parameter-reality-check/",
+   "https://hoop.dev/blog/the-core-limitations-of-small-language-models-and-how-to-overcome-them",
+   "https://www.promptquorum.com/local-llms/local-llm-limitations",
+   "https://www.analyticsvidhya.com/blog/2024/10/complex-reasoning-in-llms/",
+   "https://www.promptquorum.com/prompt-engineering/ai-limitations-what-llms-cant-do",
+   "https://arxiv.org/html/2601.19311v2",
+   "https://arxiv.org/pdf/2601.19311",
+   "https://www.ijcai.org/proceedings/2026/627",
+   "https://centricconsulting.com/blog/slm-or-llm-agents-the-trade-offs-the-risks-and-the-rewards/",
+   "https://www.forbes.com/councils/forbesbusinesscouncil/2026/03/06/how-narrow-llms-are-powering-agentic-ai-systems/",
+   "https://arxiv.org/html/2512.15943",
+   "https://www.sciencedirect.com/science/article/pii/S259019742500093X",
+   "https://arxiv.org/html/2412.13337v1",
+   "https://developer.nvidia.com/blog/how-small-language-models-are-key-to-scalable-agentic-ai/",
+   "https://www.tensorzero.com/blog/distillation-programmatic-data-curation-smarter-llms-5-30x-cheaper-inference/"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 10.1,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 15
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 22.9,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 15
+ }
+]

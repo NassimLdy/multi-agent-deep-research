@@ -1,0 +1,50 @@
+[planner] Generated 3 sub-questions
+[planner] 1. What are the key characteristics of static orchestration in multi-agent LLM systems?
+[planner] 2. How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?
+[planner] 3. What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?
+[orchestrator] planner finished in 1.7s
+[search] first run, 3 query(s) from the plan
+[run4] fake search (phase 0): cooking snippets for 'What are the key characteristics of static orchestration in '
+[run4] fake search (phase 0): cooking snippets for 'How do dynamic orchestration approaches differ from static o'
+[run4] fake search (phase 0): cooking snippets for 'What are the benefits and drawbacks of using static orchestr'
+[search] 9 source(s) in total (9 new)
+[orchestrator] search finished in 4.0s
+[verifier] sources: 0 trusted, 9 normal, 0 doubtful
+[verifier] not answered: 'What are the key characteristics of static orchestration in multi-agent LLM systems?'
+[verifier] not answered: 'How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?'
+[verifier] not answered: 'What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?'
+[verifier] Llama said sources 1 and 7 disagree, but on a second check they agree, ignoring
+[verifier] Llama said sources 2 and 8 disagree, but on a second check they agree, ignoring
+[verifier] Llama said sources 3 and 9 disagree, but on a second check they agree, ignoring
+[verifier] retry: 3 problem(s)
+[orchestrator] verifier finished in 7.7s
+[orchestrator] retry 1/3: No source answers: 'What are the key characteristics of static orchestration in multi-agent LLM systems?'; No source answers: 'How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?'; No source answers: 'What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?'
+[search] retry, 4 new query(s) from the verifier's feedback
+[search] searching: Characteristics of static orchestration in multi-agent LLM systems -site:reddit.com -site:quora.com
+[search] searching: Comparison of static and dynamic orchestration approaches in multi-agent systems scalability and adaptability -site:reddit.com -site:quora.com
+[search] search failed (DDGSException: No results found.)
+[search] searching: Comparison of static and dynamic orchestration approaches in multi-agent systems scalability and adaptability
+[search] searching: Benefits and drawbacks of static versus dynamic orchestration in multi-agent LLM systems -site:reddit.com -site:quora.com
+[search] search failed (DDGSException: No results found.)
+[search] searching: Benefits and drawbacks of static versus dynamic orchestration in multi-agent LLM systems
+[search] search failed (DDGSException: No results found.)
+[search] searching: What are the key characteristics of static orchestration in multi-agent LLM systems? explained -site:reddit.com -site:quora.com
+[search] 18 source(s) in total (9 new)
+[orchestrator] search finished in 37.7s
+[verifier] sources: 2 trusted, 14 normal, 0 doubtful
+[verifier] skipped 2 source(s) from blocked sites: www.bing.com
+[verifier] answered by source 12 (normal): 'What are the key characteristics of static orchestration in multi-agent LLM systems?' (quote: "Static orchestration means the execution path is fixed before the first agent runs.")
+[verifier] answered by source 12 (normal): 'How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?' (quote: "Static orchestration means the execution path is fixed before the first agent runs.")
+[verifier] answered by source 12 (normal): 'What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?' (quote: "Static orchestration means the execution path is fixed before the first agent runs.")
+[verifier] ok
+[orchestrator] verifier finished in 4.3s
+[synthesizer] 3 checked fact(s) for: 'What are the key characteristics of static orchestration in multi-agent LLM systems?'
+[synthesizer] dropped, source 14 does not support it: "Dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability."
+[synthesizer] dropped, source 11 does not support it: "Dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability."
+[synthesizer] dropped, source 10 does not support it: "Dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability."
+[synthesizer] 0 checked fact(s) for: 'How do dynamic orchestration approaches differ from static orchestration in terms of scalability and adaptability?'
+[synthesizer] 1 checked fact(s) for: 'What are the benefits and drawbacks of using static orchestration versus dynamic orchestration in multi-agent LLM systems?'
+[synthesizer] summary sentence dropped: "The main differences between static and dynamic orchestration in multi-agent LLM systems are that static orchestration has a fixed execution path before the first agent runs [10], whereas dynamic orchestration determines the relevant agents at runtime [14]."
+[synthesizer] summary sentence dropped: "In contrast, dynamic orchestration allows for flexibility in the execution path [14]."
+[synthesizer] report written: 4 fact(s), 2 source(s) cited
+[orchestrator] synthesizer finished in 14.9s

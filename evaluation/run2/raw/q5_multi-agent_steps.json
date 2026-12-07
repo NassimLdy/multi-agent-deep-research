@@ -1,0 +1,52 @@
+[
+ {
+  "node": "planner",
+  "seconds": 1.6,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the primary memory architectures used in multi-agent LLM systems?",
+   "How do multi-agent LLM systems manage memory allocation and deallocation?",
+   "What are the trade-offs between memory usage and performance in multi-agent LLM systems?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 13.3,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 11,
+  "new_urls": [
+   "https://www.bing.com/aclick?ld=e82nO5SfMTNGzhgcv94KfD8TVUCUymOxXjJcEXVIlL39lUSKDSv4n-yCi9pke7fn0KdC9G7sEIiwQpzUXDQpWuzYhWdDklNfWCDYrleqMP0pZwX0wOXxunCcS7kwoIkRczfkqtYyWivyxROuEbGMd51COsSAttU1m3UGRSac9BlcEBj5w5yaduV8oQlrGvcGM1S-IQkw&u=aHR0cHMlM2ElMmYlMmZzb2xhY2UuY29tJTJmbHAlMmZwcmluY2lwbGVzLWFnZW50aWMtZGVzaWduJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX2NhbXBhaWduJTNkaW50ZWdyYXRpb25fcmVpbWFnaW5lZF9hZ2VudGljX2FpX2Z5MjclMjZ1dG1fY29udGVudCUzZGJpbmctc2VhcmNoLXdwLXByaW5jaXBsZXMtb2YtYWdlbnRpYy1kZXNpZ24tYXBhYyUyNnV0bV90ZXJtJTNkbXVsdGklMjUyMGFnZW50JTI1MjBzeXN0ZW0lMjZtc2Nsa2lkJTNkOGIyZmM4YmFjZjU3MTdjYzNkYjlhMjU2ZWVhZDg3NWU&rlid=8b2fc8bacf5717cc3db9a256eead875e",
+   "https://link.springer.com/chapter/10.1007/978-981-92-1468-6_10",
+   "https://arxiv.org/html/2603.07670v1",
+   "https://www.analyticsvidhya.com/blog/2026/04/memory-systems-in-ai-agents/",
+   "https://arxiv.org/abs/2412.15266",
+   "https://arxiv.org/abs/2404.09982",
+   "https://arxiv.org/html/2603.10062v1",
+   "https://publishingindia.com/archive/ijkbcs/the-systems-architecture-of-llm-multi-agent-systems-routing-memory-and-resource-optimisation",
+   "https://dl.acm.org/doi/full/10.1145/3748302",
+   "https://arxiv.org/html/2402.03578v2",
+   "https://michaeltshen.github.io/Files/AgenticCharacterizationFull.pdf"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 7.1,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 11
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 19.6,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 11
+ }
+]

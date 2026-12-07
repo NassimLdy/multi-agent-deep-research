@@ -1,0 +1,31 @@
+{
+ "question": "What are the main differences between static and dynamic orchestration in multi-agent LLM systems?",
+ "sources": [
+  {
+   "title": "Agent Orchestration Patterns: Static vs Dynamic - Agents Squads",
+   "url": "https://agents-squads.com/research/agent-orchestration-patterns/",
+   "snippet": "Jan 11, 2026 \u00b7 TL;DR \u2014 Static orchestration gives you predictability and lower cost; dynamic orchestration gives you adaptability. Most production systems end up hybrid \u2014 static for predictable workflows, dynamic only where measurements prove it\u2019s worth the 15-25% token overhead."
+  },
+  {
+   "title": "Dynamic Multi-Agent Orchestration Learns Task Routing",
+   "url": "https://blog.promptlayer.com/multi-agent-evolving-orchestration/",
+   "snippet": "Feb 27, 2026 \u00b7 Most multi-agent AI systems today follow rigid scripts: one agent handles step one, another handles step two, and the sequence never changes, regardless of what the task actually requires."
+  },
+  {
+   "title": "Orchestrating agentic systems. Static and dynamic execution of...",
+   "url": "https://medium.com/@raunak-jain/orchestrating-agentic-systems-eb945d305083",
+   "snippet": "Apr 14, 2024 \u00b7 In NLP or LLM driven pipelines, we are used to the idea of chaining the output of one LLM call with the other in a defined order and sequence. With reasoning and planning capabilities improving..."
+  },
+  {
+   "title": "Multi-Agent Collaboration via Evolving Orchestration - OpenReview",
+   "url": "https://openreview.net/forum?id=L0xZPXT3le",
+   "snippet": "Sep 18, 2025 \u00b7 While recent research explores multi-agent collaboration among LLMs, most approaches rely on static organizational structures that struggle to adapt as task complexity and agent numbers grow, resulting in coordination overhead and inefficiencies."
+  },
+  {
+   "title": "Multi-Agent Collaboration & Evolving Orchestration | Kestra",
+   "url": "https://kestra.io/resources/ai/multi-agent-collaboration-evolving-orchestration",
+   "snippet": "May 9, 2026 \u00b7 This article will explore how such a \u201cpuppeteer-style paradigm\u201d can unlock the full potential of LLM-based multi-agent systems, and how a platform like Kestra provides the declarative control plane to govern these adaptive workflows."
+  }
+ ],
+ "body": "Title: Main Differences between Static and Dynamic Orchestration in Multi-Agent LLM Systems\n\nAbstract:\nThis report highlights the key differences between static and dynamic orchestration in multi-agent Large Language Model (LLM) systems. The main distinction lies in their ability to adapt to changing task requirements and agent numbers.\n\nIntroduction:\nMulti-agent LLM systems have gained significant attention in recent years due to their potential to tackle complex tasks. However, most current systems rely on rigid scripts, which can lead to inefficiencies and coordination overhead [2]. To address this, researchers have explored dynamic orchestration, which enables adaptive workflows and task routing.\n\nStatic Orchestration:\nStatic orchestration provides predictability and lower costs, making it suitable for predictable workflows [1]. However, it can struggle to adapt to changing task requirements and agent numbers, leading to inefficiencies [4].\n\nDynamic Orchestration:\nDynamic orchestration, on the other hand, offers adaptability and can learn task routing [2]. This approach enables the system to adjust to changing task requirements and agent numbers, reducing coordination overhead and inefficiencies [4].\n\nComparison:\nThe main differences between static and dynamic orchestration lie in their ability to adapt to changing task requirements and agent numbers. Dynamic orchestration provides adaptability, while static orchestration offers predictability and lower costs. Most production systems end up being hybrid, using static orchestration for predictable workflows and dynamic orchestration where measurements prove it's worth the additional cost [1].\n\nConclusion:\nIn conclusion, the choice between static and dynamic orchestration in multi-agent LLM systems depends on the specific requirements of the task and the system. While static orchestration provides predictability and lower costs, dynamic orchestration offers adaptability and can learn task routing. As research continues to explore the potential of multi-agent LLM systems, understanding the differences between static and dynamic orchestration is crucial for developing efficient and effective systems."
+}

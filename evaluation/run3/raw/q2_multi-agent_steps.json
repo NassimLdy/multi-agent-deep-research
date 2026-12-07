@@ -1,0 +1,55 @@
+[
+ {
+  "node": "planner",
+  "seconds": 1.6,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 0,
+  "plan": [
+   "What are the key differences in contradiction detection capabilities between Llama 3.1 8B and larger models?",
+   "How do the performance metrics of Llama 3.1 8B compare to those of larger models in detecting contradictions between web search snippets?",
+   "Can the performance of Llama 3.1 8B be improved by fine-tuning or adapting it to specific domains or tasks related to contradiction detection?"
+  ]
+ },
+ {
+  "node": "search",
+  "seconds": 13.2,
+  "retry_count": 0,
+  "verdict": "",
+  "feedback": "",
+  "n_sources": 14,
+  "new_urls": [
+   "https://huggingface.co/blog/llama31",
+   "https://arxiv.org/html/2504.00180v1",
+   "https://blog.promptlayer.com/meta-model-analysis-llama-3-vs-3-1/",
+   "https://artificial-intelligence-wiki.com/generative-ai/large-language-models/llama-models-comparison/",
+   "https://www.researchgate.net/publication/382494872_Llama_31_An_In-Depth_Analysis_of_the_Next_Generation_Large_Language_Model",
+   "https://www.generalcompute.com/blog/the-7-8b-battle-llama-3-1-8b-vs-mistral-7b-vs-qwen-2-5-7b-vs-gemma-2-9b",
+   "https://www.truefoundry.com/blog/vllm-benchmark",
+   "https://openrouter.ai/compare/meta-llama/llama-3.1-8b-instruct",
+   "https://llm-stats.com/models/compare/gpt-oss-20b-vs-llama-3.1-8b-instruct",
+   "https://dev.meta.ai/llama/docs/how-to-guides/fine-tuning",
+   "https://docs.impulselabs.ai/llama_3.1_8b",
+   "https://dev.to/dharshan_a_23835c7dc05682/how-to-fine-tune-llama-31-8b-for-under-5-using-qlora-in-2026-a-practical-guide-kj7",
+   "https://kickitlikeshika.github.io/2024/07/24/how-to-fine-tune-llama-3-models-with-LoRA.html",
+   "https://www.seaflux.tech/blogs/llama-3.1-fine-tuning-supervised-technique/"
+  ]
+ },
+ {
+  "node": "verifier",
+  "seconds": 5.3,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 14
+ },
+ {
+  "node": "synthesizer",
+  "seconds": 19.8,
+  "retry_count": 0,
+  "verdict": "ok",
+  "feedback": "",
+  "n_sources": 14
+ }
+]

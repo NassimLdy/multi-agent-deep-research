@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+ollama/
+ollama_url.txt
+.ollama_renew_marker
+.env
+jobs/
+logs/
